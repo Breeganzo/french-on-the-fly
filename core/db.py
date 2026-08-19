@@ -95,7 +95,7 @@ def conn():
         c.close()
 
 
-def init_db():
+def _init_schema():
     with conn() as c:
         c.executescript(SCHEMA)
         # migrate pre-existing databases that lack the newer columns
@@ -107,6 +107,23 @@ def init_db():
         # index must come AFTER the migration so the column always exists
         c.execute("CREATE UNIQUE INDEX IF NOT EXISTS idx_users_email"
                   " ON users(email) WHERE email IS NOT NULL")
+
+
+def init_db():
+    try:
+        _init_schema()
+    except sqlite3.Error:
+        # A locked/corrupt DB (e.g. left by a crashed deploy) — move it aside
+        # together with its journal files and start fresh.
+        import os as _os
+        for suffix in ("", "-journal", "-wal", "-shm"):
+            p = DB_PATH.parent / (DB_PATH.name + suffix)
+            if p.exists():
+                try:
+                    _os.replace(p, p.with_name(p.name + ".broken"))
+                except OSError:
+                    p.unlink(missing_ok=True)
+        _init_schema()
 
 
 # ---------------- auth ----------------

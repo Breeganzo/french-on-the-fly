@@ -1,5 +1,6 @@
 """Central configuration for French on the Fly."""
 import os
+import tempfile
 from pathlib import Path
 
 APP_NAME = "French on the Fly"
@@ -12,8 +13,28 @@ AVATAR_DIR = DATA_DIR / "avatars"
 DB_PATH = DATA_DIR / "frenchonthefly.db"
 CONTENT_DIR = ROOT / "content"
 
-for d in (DATA_DIR, TTS_CACHE_DIR, AVATAR_DIR):
-    d.mkdir(parents=True, exist_ok=True)
+def _prepare_dirs():
+    """Create data dirs; if the preferred location isn't writable (some hosts
+    mount the app folder read-only), fall back to the system temp dir."""
+    global DATA_DIR, TTS_CACHE_DIR, AVATAR_DIR, DB_PATH
+    for candidate in (DATA_DIR, Path(tempfile.gettempdir()) / "fof_data"):
+        try:
+            candidate.mkdir(parents=True, exist_ok=True)
+            probe = candidate / ".write_probe"
+            probe.write_text("ok")
+            probe.unlink()
+            DATA_DIR = candidate
+            break
+        except OSError:
+            continue
+    TTS_CACHE_DIR = DATA_DIR / "tts_cache"
+    AVATAR_DIR = DATA_DIR / "avatars"
+    DB_PATH = DATA_DIR / "frenchonthefly.db"
+    for d in (TTS_CACHE_DIR, AVATAR_DIR):
+        d.mkdir(parents=True, exist_ok=True)
+
+
+_prepare_dirs()
 
 # ---- Groq models ----
 CHAT_MODEL = "openai/gpt-oss-120b"          # conversation, coaching
