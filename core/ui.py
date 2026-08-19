@@ -38,22 +38,87 @@ def badge_shelf(badges: list[dict]):
     st.markdown(f"<div>{tiles}</div>", unsafe_allow_html=True)
 
 
-def header(user: dict | None = None):
-    userbox = ""
-    if user:
-        lvl = user.get("level", "A0")
-        userbox = (
-            f'<div class="userbox"><span class="fof-badge">{lvl}</span>'
-            f'<span>{user.get("display_name") or user["username"]}</span>'
-            f"{_avatar_html(user)}</div>"
+def _brand_html() -> str:
+    return (f'<div class="fof-header"><div class="brand">'
+            f'<span class="flag">🇫🇷</span> {APP_NAME}</div></div>')
+
+
+def profile_menu(user: dict, key: str = "profile_menu"):
+    """The avatar menu. A real popover — the old version was static HTML, so it
+    looked clickable but did nothing."""
+    name = user.get("display_name") or user["username"]
+    with st.popover(f"👤 {name}", use_container_width=True):
+        st.markdown(
+            f'<div style="display:flex;align-items:center;gap:10px;margin-bottom:6px">'
+            f'{_avatar_html(user)}<div><b>{name}</b><br/>'
+            f'<span class="fof-badge">{user.get("level", "A0")}</span> '
+            f'<span style="font-size:0.8rem;color:#6b7280">🔥 {db.streak(user["id"])}-day streak</span>'
+            f'</div></div>',
+            unsafe_allow_html=True,
         )
-    st.markdown(
-        f"""<div class="fof-header">
-              <div class="brand"><span class="flag">🇫🇷</span> {APP_NAME}</div>
-              {userbox}
-            </div>""",
-        unsafe_allow_html=True,
+        if user.get("premium"):
+            st.caption("⭐ Premium — full curriculum unlocked")
+        st.divider()
+        st.page_link("views/dashboard.py", label="Dashboard", icon="🏠")
+        st.page_link("views/progress.py", label="My progress", icon="📊")
+        st.page_link("views/settings.py", label="Settings", icon="⚙️")
+        dark = st.toggle("🌙 Dark mode", value=user.get("theme") == "dark", key=f"{key}_dark")
+        if dark != (user.get("theme") == "dark"):
+            db.update_user(user["id"], theme="dark" if dark else "light")
+            st.session_state["user"] = db.get_user(user["id"])
+            st.rerun()
+        st.divider()
+        if st.button("Log out", icon="🚪", use_container_width=True, key=f"{key}_logout"):
+            logout()
+
+
+def header(user: dict | None = None):
+    if not user:
+        st.markdown(_brand_html(), unsafe_allow_html=True)
+        return
+    left, right = st.columns([3, 1], vertical_alignment="center")
+    with left:
+        st.markdown(_brand_html(), unsafe_allow_html=True)
+    with right:
+        profile_menu(user, key="hdr")
+
+
+def store_token_js(token: str):
+    """Persist the device token as a cookie — the server sees it on every request
+    (st.context.cookies), so sessions survive refreshes, new tabs and navigation."""
+    import streamlit.components.v1 as components
+    components.html(
+        f"<script>try{{window.parent.document.cookie = "
+        f"'fof_token={token}; path=/; max-age=2592000; SameSite=Lax';}}catch(e){{}}</script>",
+        height=0,
     )
+
+
+def clear_token_js():
+    import streamlit.components.v1 as components
+    components.html(
+        "<script>try{window.parent.document.cookie = "
+        "'fof_token=; path=/; max-age=0; SameSite=Lax';}catch(e){}</script>",
+        height=0,
+    )
+
+
+def logout():
+    """Full logout: revoke the device token, clear the session, back to login.
+
+    The server-side revoke is the important half. The browser keeps sending the
+    old `fof_token` cookie until the clearing script actually runs, so without
+    revoking it the very next rerun would silently sign the user back in."""
+    try:
+        tok = st.context.cookies.get("fof_token")
+    except Exception:
+        tok = None
+    if tok:
+        db.revoke_token(tok)
+    st.query_params.clear()
+    st.session_state.clear()
+    st.session_state.do_logout = True
+    st.rerun()
 
 
 def back_home():
@@ -95,6 +160,26 @@ def auto_audio(text: str, voice: str):
     audio = tts.speak(text, voice)
     if audio:
         st.audio(audio, format="audio/mp3")
+
+
+@st.cache_data(show_spinner=False)
+def upi_qr_png(amount: int) -> bytes | None:
+    """Generate a UPI payment QR with the amount pre-filled, so nobody pays the
+    wrong number. Falls back to None if the qrcode lib isn't available."""
+    try:
+        import qrcode
+        from core.config import upi_uri
+        img = qrcode.make(upi_uri(amount))
+        buf = io.BytesIO()
+        img.save(buf, format="PNG")
+        return buf.getvalue()
+    except Exception:
+        return None
+
+
+def payment_qr(amount: int) -> bytes | None:
+    """Owner-uploaded QR wins; otherwise generate one from the configured UPI id."""
+    return db.get_kv("payment_qr") or upi_qr_png(amount)
 
 
 def process_avatar(uploaded_file) -> bytes | None:

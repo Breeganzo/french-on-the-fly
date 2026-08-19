@@ -14,6 +14,23 @@ footer {
     display: none !important;
     visibility: hidden !important;
 }
+
+/* ---- hide the Community Cloud "Created by … / Hosted with Streamlit" badge ----
+   Streamlit hashes these class names per release, so match on substrings and on
+   the outbound link. Re-check after a Streamlit upgrade. ---- */
+[class*="viewerBadge"],
+[class*="_viewerBadge"],
+[class*="_profileContainer"],
+[class*="_profilePreview"],
+[data-testid="stAppViewerBadge"],
+a[href*="streamlit.io/cloud"],
+a[href*="share.streamlit.io"],
+a[href*="streamlit.io"][target="_blank"] {
+    display: none !important;
+    visibility: hidden !important;
+    pointer-events: none !important;
+}
+
 header[data-testid="stHeader"] {
     background: transparent;
 }
