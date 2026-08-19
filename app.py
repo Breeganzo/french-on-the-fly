@@ -91,7 +91,8 @@ def login_screen():
         if st.session_state.get("otp_user"):
             _otp_challenge()
         elif not emailer.is_configured():
-            st.error("✉️ Email sign-in is temporarily unavailable. Use the password option below.")
+            st.error("✉️ Email sign-in is temporarily unavailable. Use the password "
+                     "option below — you can log in or create an account there.")
         else:
             st.subheader("Log in or sign up")
             st.caption("No password needed — we email you a 6-digit code. "
@@ -138,9 +139,15 @@ def login_screen():
                     del st.session_state["restore_candidate"]
                     st.rerun()
 
-        # ---- fallback: password login, kept so an SMTP outage can't lock everyone out ----
-        with st.expander("Trouble with email? Use a password instead"):
-            tab_in, tab_rst = st.tabs(["Log in", "🔑 Reset password"])
+        # ---- fallback: password login, kept so an SMTP outage can't lock everyone out.
+        # Sign-up lives here too: without it an SMTP outage leaves new visitors with no
+        # way at all to create an account, since the passwordless flow is the only other
+        # entry point. Opened by default when email is down so the way in is obvious. ----
+        mail_ok = emailer.is_configured()
+        with st.expander("Trouble with email? Use a password instead",
+                         expanded=not mail_ok):
+            tab_in, tab_new, tab_rst = st.tabs(
+                ["Log in", "🆕 Create account", "🔑 Reset password"])
             with tab_in:
                 u_ = st.text_input("Username or email", key="li_user")
                 p_ = st.text_input("Password", type="password", key="li_pass")
@@ -154,6 +161,30 @@ def login_screen():
                     else:
                         _finish_login(usr["id"])
                         st.rerun()
+            with tab_new:
+                st.caption("No email needed — pick a username and password. "
+                           "You'll get a recovery code to save.")
+                su_user = st.text_input("Username (3-24 characters)", key="su_user")
+                su_name = st.text_input("Your name", key="su_name",
+                                        placeholder="Optional")
+                su_mail = st.text_input("Email", key="su_mail",
+                                        placeholder="Optional — lets you use email sign-in later")
+                su_pw = st.text_input("Password (6+ chars)", type="password", key="su_pw")
+                su_pw2 = st.text_input("Confirm password", type="password", key="su_pw2")
+                if st.button("Create my account", type="primary",
+                             use_container_width=True, key="su_btn"):
+                    if su_pw != su_pw2:
+                        st.error("The two passwords don't match.")
+                    else:
+                        ok, msg, code = db.create_user(
+                            su_user, su_pw, su_name or None, su_mail or None)
+                        if not ok:
+                            st.error(msg)
+                        else:
+                            usr = db.verify_user(su_user, su_pw)
+                            st.session_state.new_recovery_code = code
+                            _finish_login(usr["id"])
+                            st.rerun()
             with tab_rst:
                 st.caption("Use the recovery code from Settings → Account.")
                 ri = st.text_input("Username or email", key="rst_user")
