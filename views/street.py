@@ -9,7 +9,6 @@ from core.content import street_french
 user = st.session_state["user"]
 voice = user.get("voice_pref", "Henri")
 
-ui.back_home()
 st.title("🗣️ Street French")
 
 data = street_french()

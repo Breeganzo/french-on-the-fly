@@ -2,7 +2,7 @@
 import streamlit as st
 
 from core import db, emailer, ui
-from core.config import APP_NAME, APP_TAGLINE
+from core.config import APP_NAME, APP_TAGLINE, is_admin
 
 st.set_page_config(
     page_title=APP_NAME,
@@ -213,6 +213,10 @@ pages = {
         st.Page("views/settings.py", title="Settings", icon="⚙️"),
     ],
 }
+
+# the payment test bench is the owner's only — never registered for learners
+if is_admin(user):
+    pages["Owner"] = [st.Page("views/billing.py", title="Payment test", icon="🧪")]
 
 # persist the device token in the browser (survives refreshes & new tabs)
 if st.session_state.get("pending_store_token"):

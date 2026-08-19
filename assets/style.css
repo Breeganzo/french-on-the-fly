@@ -4,8 +4,12 @@ html, body, [class*="css"] {
     font-family: 'Inter', -apple-system, sans-serif;
 }
 
-/* ---- hide Streamlit chrome: toolbar (share/star/github/edit), menu, footer ---- */
-[data-testid="stToolbar"],
+/* ---- hide Streamlit chrome: toolbar actions (share/star/github/edit), menu, footer ----
+   NB: do NOT hide [data-testid="stToolbar"] itself. Streamlit renders the
+   collapsed-sidebar reopen button inside it, and display:none on the parent
+   cannot be undone by the child — that is what left people stuck on a page
+   with the sidebar closed and no way to reopen it. ---- */
+[data-testid="stToolbarActions"],
 [data-testid="stDecoration"],
 [data-testid="stStatusWidget"],
 .stAppDeployButton,
@@ -33,6 +37,36 @@ a[href*="streamlit.io"][target="_blank"] {
 
 header[data-testid="stHeader"] {
     background: transparent;
+}
+
+/* ---- the sidebar reopen control ----
+   Streamlit renders stExpandSidebarButton (a real <button>) in the toolbar only
+   while the sidebar is collapsed. Make it unmissable: a solid blue pill in the
+   top-left corner, rather than a faint grey chevron on a transparent header. ---- */
+button[data-testid="stExpandSidebarButton"] {
+    display: inline-flex !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    z-index: 1000 !important;
+    background: #1d4ed8 !important;
+    border-radius: 10px !important;
+    padding: 6px !important;
+    box-shadow: 0 2px 8px rgba(29, 78, 216, .35) !important;
+}
+
+button[data-testid="stExpandSidebarButton"]:hover {
+    background: #1e40af !important;
+}
+
+button[data-testid="stExpandSidebarButton"] span {
+    color: #fff !important;
+}
+
+/* the matching close arrow inside the open sidebar */
+[data-testid="stSidebarCollapseButton"] {
+    display: flex !important;
+    visibility: visible !important;
+    opacity: 1 !important;
 }
 
 h1, h2, h3 {

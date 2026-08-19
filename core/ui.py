@@ -4,7 +4,7 @@ import io
 
 import streamlit as st
 
-from core.config import ROOT, APP_NAME, VOICES
+from core.config import ROOT, APP_NAME, VOICES, PRICE_NOW, PRICE_ORIGINAL, UPI_VPA
 from core import db, tts
 
 
@@ -76,7 +76,7 @@ def header(user: dict | None = None):
     if not user:
         st.markdown(_brand_html(), unsafe_allow_html=True)
         return
-    left, right = st.columns([3, 1], vertical_alignment="center")
+    left, right = st.columns([4, 1.2], vertical_alignment="center")
     with left:
         st.markdown(_brand_html(), unsafe_allow_html=True)
     with right:
@@ -121,9 +121,71 @@ def logout():
     st.rerun()
 
 
-def back_home():
-    """Consistent way home from every page — pairs with the sidebar drawer."""
-    st.page_link("views/dashboard.py", label="Back to Dashboard", icon="🏠")
+def paywall(user: dict, last_day: int, test_mode: bool = False):
+    """The ₹499 upgrade screen. Shared by the lesson gate and the owner's
+    payment-test page so both always show the identical flow."""
+    st.markdown("### 🌟 You've reached the premium journey")
+    st.markdown(
+        f'<div style="font-size:1.5rem;margin:-6px 0 10px 0">'
+        f'<span style="text-decoration:line-through;color:#9ca3af">₹{PRICE_ORIGINAL}</span> '
+        f'&nbsp;<b style="color:#15803d">₹{PRICE_NOW}</b> '
+        f'<span style="font-size:0.95rem;color:#6b7280">· one time · lifetime access</span></div>',
+        unsafe_allow_html=True,
+    )
+    card(
+        f"Days {db.PREMIUM_FROM_DAY} → {last_day} : the full path to fluency",
+        "Months of structured lessons, workplace French, street French deep-dives, regional "
+        "accents and the final 'project in France' simulation — everything stays unlocked "
+        "forever. No subscription, no renewals.",
+        accent="gold",
+    )
+
+    existing = db.my_payment_request(user["id"])
+    if existing and existing["status"] == "pending":
+        st.info("⏳ Your payment is being verified — you'll get an email with your unlock "
+                "code shortly. You can enter it below as soon as it arrives.")
+    elif existing and existing["status"] == "rejected":
+        st.error(f"We couldn't verify that transaction. {existing['note'] or ''} "
+                 "Please check the reference and submit again.")
+
+    sfx = "_test" if test_mode else ""
+    colq, colc = st.columns([1, 1.3])
+    with colq:
+        qr = payment_qr(PRICE_NOW)
+        if qr:
+            st.image(qr, caption=f"Scan & pay ₹{PRICE_NOW} — any UPI app", width=260)
+        st.caption(f"UPI ID: `{UPI_VPA}`")
+    with colc:
+        st.markdown(
+            f"**How it works**\n"
+            f"1. Scan the QR (the ₹{PRICE_NOW} amount is already filled in)\n"
+            "2. Copy the **transaction / UTR ID** from your UPI app\n"
+            "3. Paste it below — we verify and email your personal unlock code\n"
+            "4. Enter the code here and everything opens instantly"
+        )
+        if not (existing and existing["status"] == "pending"):
+            with st.form(f"pay_claim{sfx}"):
+                txn = st.text_input("UPI transaction / UTR ID",
+                                    placeholder="e.g. 412345678901")
+                if st.form_submit_button("✅ I've paid — verify me", type="primary",
+                                         use_container_width=True):
+                    ok, msg = db.create_payment_request(user["id"], txn, PRICE_NOW)
+                    (st.success if ok else st.error)(msg)
+                    if ok:
+                        st.rerun()
+
+        st.divider()
+        code_in = st.text_input("Already have an unlock code?",
+                                placeholder="FOF-XXXX-XXXX", key=f"unlock_in{sfx}")
+        if st.button("🔓 Unlock premium", type="primary", key=f"unlock_btn{sfx}") and code_in:
+            ok, msg = db.redeem_unlock_code(user["id"], code_in)
+            if ok:
+                st.session_state["user"] = db.get_user(user["id"])
+                st.success(msg)
+                st.balloons()
+                st.rerun()
+            else:
+                st.error(msg)
 
 
 def card(title: str, body: str, accent: str = "blue", sub: str = ""):

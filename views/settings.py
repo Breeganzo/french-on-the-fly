@@ -7,7 +7,6 @@ from core.config import (PRICE_NOW, UPI_VPA, VOICES, get_groq_key,
 
 user = st.session_state["user"]
 
-ui.back_home()
 st.title("⚙️ Settings")
 
 is_admin = _is_admin(user)

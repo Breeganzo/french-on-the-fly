@@ -8,7 +8,6 @@ from core.content import pronounce_phrases, phoneme_guide, minimal_pairs
 
 user = st.session_state["user"]
 
-ui.back_home()
 st.title("🎙️ Pronunciation Studio")
 
 tab_practice, tab_pairs, tab_sounds = st.tabs(

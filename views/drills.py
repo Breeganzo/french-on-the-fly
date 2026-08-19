@@ -9,7 +9,6 @@ from core.pronunciation import normalize, strip_accents
 user = st.session_state["user"]
 voice = user.get("voice_pref", "Henri")
 
-ui.back_home()
 st.title("🃏 Drills")
 
 counts = db.card_counts(user["id"])
@@ -92,8 +91,19 @@ with tab_conj:
         st.session_state.conj_q = random.choice(list(table))
         st.session_state.conj_score = [0, 0]
     pron = st.session_state.conj_q
+    sample_p, sample_v = next(iter(table.items()))
+    st.info(
+        f"Type **only the missing verb form** — not the pronoun.  \n"
+        f"Example: for *{sample_p} ______* you would type **{sample_v}**.  \n"
+        "Accents are optional, so *etes* is accepted for *êtes*.",
+        icon="⌨️",
+    )
     st.markdown(f"### {pron} ______")
-    ans = st.text_input("Type the form", key=f"conj_ans_{pron}_{verb}")
+    ans = st.text_input("Type the form", key=f"conj_ans_{pron}_{verb}",
+                        placeholder=f"the form that follows “{pron}”")
+    with st.expander("💡 Need a hint?"):
+        target = table[pron]
+        st.write(f"It starts with **{target[0]}** and has **{len(target)}** letters.")
     if ans:
         good = strip_accents(normalize(ans)) == strip_accents(normalize(table[pron]))
         st.session_state.conj_score[0] += int(good)
@@ -128,6 +138,8 @@ LISTEN_POOL = [
 
 with tab_listen:
     st.markdown("Listen **without reading**, then type (or say) what you heard.")
+    st.caption("Type the whole French sentence as best you can — partial answers still "
+               "score, and each word is colour-graded so you can see what you missed.")
     if "listen_target" not in st.session_state:
         st.session_state.listen_target = random.choice(LISTEN_POOL)
     lt = st.session_state.listen_target
@@ -154,6 +166,8 @@ with tab_listen:
 # ================= numbers drill =================
 with tab_num:
     st.markdown("The French number gauntlet — hear it, type the digits.")
+    st.caption("Press ▶ to hear a number, then type it using digits only — e.g. type "
+               "`42`, not *quarante-deux*.")
     hard_mode = st.toggle("Hard mode (70-99, prices, phone pairs)", value=False)
     if st.button("🎲 New number") or "num_target" not in st.session_state:
         if hard_mode:

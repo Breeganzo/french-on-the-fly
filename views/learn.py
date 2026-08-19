@@ -2,12 +2,10 @@
 import streamlit as st
 
 from core import db, ui
-from core.config import PRICE_NOW, PRICE_ORIGINAL, UPI_VPA
-from core.content import curriculum_index, lesson_by_day, month as month_data
+from core.content import curriculum_index, lesson_by_day, all_lessons, month as month_data
 
 user = st.session_state["user"]
 
-ui.back_home()
 st.title("📖 Learn")
 
 idx = curriculum_index()
@@ -17,19 +15,47 @@ if not idx:
 
 last_day = max(m["last_day"] for m in idx)
 done = db.completed_lessons(user["id"])
+done_days = {db.lesson_day_of(lid) for lid in done}
+lessons = sorted((l for l in all_lessons() if l.get("day")), key=lambda l: l["day"])
+days = [l["day"] for l in lessons]
+by_day = {l["day"]: l for l in lessons}
 
-# ---- day picker: default to user's current day, or a shared ?day= deep link ----
-default_day = int(user["curriculum_day"])
+
+def day_status(d: int) -> str:
+    """Dropdown icon for a day. Mirrors db.day_access so the list can never
+    promise access the lesson page then refuses."""
+    if d in done_days:
+        return "✅"
+    if d >= db.PREMIUM_FROM_DAY and not user.get("premium"):
+        return "⭐"
+    if d <= db.FREE_ROAM_DAYS or d <= int(user["curriculum_day"]) or (d - 1) in done_days:
+        return "🔓"
+    return "🔒"
+
+
+# ---- day picker: defaults to your current day, a ?day= deep link always wins ----
+if "day_pick" not in st.session_state:
+    st.session_state.day_pick = int(user["curriculum_day"])
 shared = st.query_params.get("day")
-if shared and shared.isdigit() and 1 <= int(shared) <= last_day:
-    default_day = int(shared)
+if shared and shared.isdigit() and st.session_state.get("day_link") != shared:
+    st.session_state.day_link = shared
+    if int(shared) in days:
+        st.session_state.day_pick = int(shared)
+if st.session_state.day_pick not in days:
+    st.session_state.day_pick = days[0]
 
-col1, col2 = st.columns([3, 1])
+col1, col2 = st.columns([3, 1], vertical_alignment="bottom")
 with col1:
-    day = st.number_input("Curriculum day", 1, last_day, default_day,
-                          help="6 lessons per week — your pace, your rhythm.")
+    day = st.selectbox(
+        f"Choose your day — {len(days)} in the whole course",
+        days,
+        key="day_pick",
+        format_func=lambda d: f"{day_status(d)}  Day {d} · Week {by_day[d]['week']} — {by_day[d]['title']}",
+        help="✅ completed · 🔓 open now · 🔒 finish the day before it first · ⭐ premium",
+    )
 with col2:
     st.metric("Lessons done", f"{len(done)} / {last_day}")
+st.progress(len(done) / last_day if last_day else 0.0)
 
 meta, lesson = lesson_by_day(int(day))
 if not lesson:
@@ -45,71 +71,12 @@ if access == "locked":
             "finish a day (✅ Mark lesson complete) to unlock the next one. Your current day is "
             f"<b>day {user['curriculum_day']}</b> — pick it below.", accent="blue")
     if st.button(f"➡️ Go to my current day ({user['curriculum_day']})", type="primary"):
-        st.query_params["day"] = str(user["curriculum_day"])
+        st.session_state.day_pick = int(user["curriculum_day"])
+        st.query_params.clear()
         st.rerun()
     st.stop()
 elif access == "paywall":
-    st.markdown("### 🌟 You've reached the premium journey")
-    st.markdown(
-        f'<div style="font-size:1.5rem;margin:-6px 0 10px 0">'
-        f'<span style="text-decoration:line-through;color:#9ca3af">₹{PRICE_ORIGINAL}</span> '
-        f'&nbsp;<b style="color:#15803d">₹{PRICE_NOW}</b> '
-        f'<span style="font-size:0.95rem;color:#6b7280">· one time · lifetime access</span></div>',
-        unsafe_allow_html=True,
-    )
-    ui.card(
-        f"Days {db.PREMIUM_FROM_DAY} → {last_day} : the full path to fluency",
-        "Months of structured lessons, workplace French, street French deep-dives, regional "
-        "accents and the final 'project in France' simulation — everything stays unlocked "
-        "forever. No subscription, no renewals.",
-        accent="gold",
-    )
-
-    existing = db.my_payment_request(user["id"])
-    if existing and existing["status"] == "pending":
-        st.info("⏳ Your payment is being verified — you'll get an email with your unlock "
-                "code shortly. You can enter it below as soon as it arrives.")
-    elif existing and existing["status"] == "rejected":
-        st.error(f"We couldn't verify that transaction. {existing['note'] or ''} "
-                 "Please check the reference and submit again.")
-
-    colq, colc = st.columns([1, 1.3])
-    with colq:
-        qr = ui.payment_qr(PRICE_NOW)
-        if qr:
-            st.image(qr, caption=f"Scan & pay ₹{PRICE_NOW} — any UPI app", width=260)
-        st.caption(f"UPI ID: `{UPI_VPA}`")
-    with colc:
-        st.markdown(
-            f"**How it works**\n"
-            f"1. Scan the QR (the ₹{PRICE_NOW} amount is already filled in)\n"
-            "2. Copy the **transaction / UTR ID** from your UPI app\n"
-            "3. Paste it below — we verify and email your personal unlock code\n"
-            "4. Enter the code here and everything opens instantly"
-        )
-        if not (existing and existing["status"] == "pending"):
-            with st.form("pay_claim"):
-                txn = st.text_input("UPI transaction / UTR ID",
-                                    placeholder="e.g. 412345678901")
-                if st.form_submit_button("✅ I've paid — verify me", type="primary",
-                                         use_container_width=True):
-                    ok, msg = db.create_payment_request(user["id"], txn, PRICE_NOW)
-                    (st.success if ok else st.error)(msg)
-                    if ok:
-                        st.rerun()
-
-        st.divider()
-        code_in = st.text_input("Already have an unlock code?",
-                                placeholder="FOF-XXXX-XXXX", key="unlock_in")
-        if st.button("🔓 Unlock premium", type="primary") and code_in:
-            ok, msg = db.redeem_unlock_code(user["id"], code_in)
-            if ok:
-                st.session_state["user"] = db.get_user(user["id"])
-                st.success(msg)
-                st.balloons()
-                st.rerun()
-            else:
-                st.error(msg)
+    ui.paywall(user, last_day)
     st.stop()
 
 voice = user.get("voice_pref", "Henri")
@@ -124,6 +91,54 @@ st.markdown(
 )
 st.header(lesson["title"])
 ui.card("🎯 Today's mission", lesson.get("mission", ""), accent="gold")
+
+# ---- what's in this day + the completion control, before the lesson body ----
+is_done = lesson["id"] in done
+
+
+def complete_day_button(key: str):
+    """Completing a day is what unlocks the next one, so the button has to be
+    reachable without scrolling past the entire lesson first."""
+    if st.button("✅ Mark day complete", type="primary",
+                 use_container_width=True, key=key):
+        db.complete_lesson(user["id"], lesson["id"])
+        db.log_activity(user["id"], "learn", minutes=45, detail=lesson["id"])
+        if int(day) >= int(user["curriculum_day"]):
+            db.update_user(user["id"], curriculum_day=int(day) + 1,
+                           level=lesson["cefr"].split("-")[-1])
+        st.balloons()
+        st.rerun()
+
+
+bits = []
+if lesson.get("grammar"):
+    bits.append("🧠 1 grammar point")
+if lesson.get("vocab"):
+    bits.append(f"📚 {len(lesson['vocab'])} new words")
+if lesson.get("phrases"):
+    bits.append(f"💬 {len(lesson['phrases'])} phrases")
+if lesson.get("dialogue"):
+    bits.append(f"🎭 dialogue · {len(lesson['dialogue']['lines'])} lines")
+if lesson.get("culture"):
+    bits.append("🧀 culture corner")
+if lesson.get("checkpoint"):
+    bits.append("🏁 checkpoint")
+n_due = len(db.due_cards(user["id"]))
+bits.append(f"🃏 {n_due} cards due for review")
+
+info_col, act_col = st.columns([3, 1], vertical_alignment="center")
+with info_col:
+    st.caption("In this day: " + " · ".join(bits))
+with act_col:
+    if is_done:
+        st.success("✅ Done", icon="✅")
+    else:
+        complete_day_button(f"done_top_{lesson['id']}")
+
+nxt = int(day) + 1
+if not is_done and nxt in by_day:
+    st.caption(f"🔒 Day {nxt} — *{by_day[nxt]['title']}* unlocks once you mark this day complete.")
+
 
 # ---- grammar ----
 if lesson.get("grammar"):
@@ -207,14 +222,12 @@ with st.expander("📤 Share this lesson"):
 
 # ---- completion ----
 st.divider()
-is_done = lesson["id"] in done
 if is_done:
-    st.success("✅ Lesson completed. Onwards!")
-else:
-    if st.button("✅ Mark lesson complete", type="primary", use_container_width=True):
-        db.complete_lesson(user["id"], lesson["id"])
-        db.log_activity(user["id"], "learn", minutes=45, detail=lesson["id"])
-        if int(day) >= int(user["curriculum_day"]):
-            db.update_user(user["id"], curriculum_day=int(day) + 1, level=lesson["cefr"].split("-")[-1])
-        st.balloons()
+    st.success("✅ Day completed. Onwards!")
+    if nxt in by_day and st.button(f"➡️ Start day {nxt} — {by_day[nxt]['title']}",
+                                   type="primary", use_container_width=True):
+        st.session_state.day_pick = nxt
+        st.query_params.clear()
         st.rerun()
+else:
+    complete_day_button(f"done_bottom_{lesson['id']}")
