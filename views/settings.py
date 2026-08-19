@@ -153,6 +153,18 @@ if is_admin:
         ui.stat(a3, stats["pending"], "awaiting review")
         ui.stat(a4, stats["codes_used"], "codes used")
 
+        hs = db.hf_status()
+        if hs["ok"]:
+            st.success(f"☁️ Backup healthy — `{hs['repo']}` · {hs['detail']}")
+        else:
+            st.error(f"☁️ Backup NOT working — {hs['detail']}")
+            if st.button("🔄 Run a backup now"):
+                if db.hf_backup():
+                    st.success("Backed up.")
+                    st.rerun()
+                else:
+                    st.error(db.hf_status()["detail"])
+
         st.markdown("#### 💰 Payments awaiting review")
         pend = db.pending_payments()
         if not pend:

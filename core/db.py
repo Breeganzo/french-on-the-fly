@@ -844,10 +844,15 @@ def _hf_cfg():
     return token, repo
 
 
+_LAST_BACKUP_ERROR = None  # surfaced on the admin tab so failures aren't silent
+
+
 def hf_backup():
     """Push the SQLite file to a private HF dataset. No-op unless configured."""
+    global _LAST_BACKUP_ERROR
     token, repo = _hf_cfg()
     if not (token and repo and DB_PATH.exists()):
+        _LAST_BACKUP_ERROR = "not configured (HF_TOKEN / FOF_BACKUP_REPO missing)"
         return False
     try:
         from huggingface_hub import HfApi
@@ -856,9 +861,32 @@ def hf_backup():
             repo_id=repo, repo_type="dataset",
         )
         _MARKER.write_text(str(time.time()))
+        _LAST_BACKUP_ERROR = None
         return True
-    except Exception:
+    except Exception as e:
+        _LAST_BACKUP_ERROR = f"{type(e).__name__}: {e}"
         return False
+
+
+def hf_status():
+    """Health of the cloud backup, for the owner dashboard."""
+    token, repo = _hf_cfg()
+    if not (token and repo):
+        missing = ", ".join(n for n, v in (("HF_TOKEN", token),
+                                           ("FOF_BACKUP_REPO", repo)) if not v)
+        return {"ok": False, "repo": repo, "last": None,
+                "detail": f"Not configured — missing {missing}. "
+                          "Users will be LOST on every restart."}
+    try:
+        last = float(_MARKER.read_text()) if _MARKER.exists() else 0.0
+    except Exception:
+        last = 0.0
+    if not last:
+        return {"ok": False, "repo": repo, "last": None,
+                "detail": _LAST_BACKUP_ERROR or "Configured, but no backup has run yet."}
+    mins = int((time.time() - last) / 60)
+    return {"ok": _LAST_BACKUP_ERROR is None, "repo": repo, "last": mins,
+            "detail": _LAST_BACKUP_ERROR or f"Last backup {mins} min ago."}
 
 
 def hf_backup_maybe():
