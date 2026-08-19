@@ -110,3 +110,5 @@ pages = [
 nav = st.navigation(pages, position="top")
 ui.header(user)
 nav.run()
+
+db.hf_backup_maybe()  # throttled cloud backup of the user database (if configured)

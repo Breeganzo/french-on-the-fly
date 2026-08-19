@@ -329,9 +329,26 @@ def import_progress(user_id: int, payload: str) -> tuple[bool, str]:
 
 # ---------------- Hugging Face backup (optional) ----------------
 
+BACKUP_EVERY_S = 600  # at most one upload per 10 minutes
+_MARKER = DB_PATH.with_suffix(".lastbackup")
+
+
+def _hf_cfg():
+    """Resolve HF token + backup repo from env or Streamlit secrets."""
+    token, repo = os.environ.get("HF_TOKEN"), os.environ.get("FOF_BACKUP_REPO")
+    if not (token and repo):
+        try:
+            import streamlit as st
+            token = token or st.secrets.get("HF_TOKEN")
+            repo = repo or st.secrets.get("FOF_BACKUP_REPO")
+        except Exception:
+            pass
+    return token, repo
+
+
 def hf_backup():
     """Push the SQLite file to a private HF dataset. No-op unless configured."""
-    token, repo = os.environ.get("HF_TOKEN"), os.environ.get("FOF_BACKUP_REPO")
+    token, repo = _hf_cfg()
     if not (token and repo and DB_PATH.exists()):
         return False
     try:
@@ -340,14 +357,30 @@ def hf_backup():
             path_or_fileobj=str(DB_PATH), path_in_repo="frenchonthefly.db",
             repo_id=repo, repo_type="dataset",
         )
+        _MARKER.write_text(str(time.time()))
         return True
     except Exception:
         return False
 
 
+def hf_backup_maybe():
+    """Throttled backup — call freely on any app rerun."""
+    token, repo = _hf_cfg()
+    if not (token and repo and DB_PATH.exists()):
+        return False
+    try:
+        last = float(_MARKER.read_text()) if _MARKER.exists() else 0.0
+    except Exception:
+        last = 0.0
+    if time.time() - last < BACKUP_EVERY_S:
+        return False
+    _MARKER.write_text(str(time.time()))  # claim the slot before the slow upload
+    return hf_backup()
+
+
 def hf_restore():
     """Pull the SQLite file from the HF dataset if the local DB is missing."""
-    token, repo = os.environ.get("HF_TOKEN"), os.environ.get("FOF_BACKUP_REPO")
+    token, repo = _hf_cfg()
     if not (token and repo) or DB_PATH.exists():
         return False
     try:
