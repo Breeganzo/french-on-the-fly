@@ -9,6 +9,14 @@ import os
 import smtplib
 from email.mime.text import MIMEText
 
+# Sending used to fail silently, which made "the code never arrived" impossible to
+# diagnose. Keep the last failure so the UI can say what actually went wrong.
+_LAST_ERROR = ""
+
+
+def last_error() -> str:
+    return _LAST_ERROR
+
 
 def _cfg():
     email, pw = os.environ.get("SMTP_EMAIL"), os.environ.get("SMTP_APP_PASSWORD")
@@ -28,8 +36,13 @@ def is_configured() -> bool:
 
 
 def send(to: str, subject: str, body: str) -> bool:
+    global _LAST_ERROR
     email, pw = _cfg()
-    if not (email and pw and to):
+    if not (email and pw):
+        _LAST_ERROR = "SMTP_EMAIL / SMTP_APP_PASSWORD are not set on this server."
+        return False
+    if not to:
+        _LAST_ERROR = "No recipient address."
         return False
     try:
         msg = MIMEText(body)
@@ -39,9 +52,16 @@ def send(to: str, subject: str, body: str) -> bool:
         with smtplib.SMTP_SSL("smtp.gmail.com", 465, timeout=20) as s:
             s.login(email, pw)
             s.sendmail(email, [to], msg.as_string())
+        _LAST_ERROR = ""
         return True
-    except Exception:
-        return False
+    except smtplib.SMTPAuthenticationError:
+        _LAST_ERROR = ("Gmail rejected the login. The app password is wrong or was "
+                       "revoked — generate a new one and update SMTP_APP_PASSWORD.")
+    except smtplib.SMTPException as e:
+        _LAST_ERROR = f"SMTP error: {type(e).__name__}: {e}"
+    except OSError as e:
+        _LAST_ERROR = f"Could not reach smtp.gmail.com: {e}"
+    return False
 
 
 def send_otp(to: str, code: str) -> bool:

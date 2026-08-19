@@ -9,6 +9,8 @@ font = "sans serif"
 [server]
 maxUploadSize = 10
 enableXsrfProtection = true
+# serves static/ at /app/static/... — used for the PWA manifest and icons
+enableStaticServing = true
 
 [browser]
 gatherUsageStats = false

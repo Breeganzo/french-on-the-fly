@@ -1,7 +1,7 @@
 """French on the Fly — entry point: auth gate + navigation."""
 import streamlit as st
 
-from core import db, emailer, ui
+from core import db, emailer, pwa, ui
 from core.config import APP_NAME, APP_TAGLINE, is_admin
 
 st.set_page_config(
@@ -15,6 +15,7 @@ db.hf_restore()   # restore DB from HF dataset backup if fresh container
 db.init_db()
 db.purge_expired_accounts()   # hard-delete accounts past the 7-day retention
 ui.inject_css()
+pwa.inject_head()   # manifest + icons, so phones can install this to the home screen
 
 
 # ---------------- auth gate ----------------
@@ -120,8 +121,11 @@ def login_screen():
                             u["email"][:2] + "•••" + u["email"][u["email"].index("@"):]
                         st.rerun()
                     else:
-                        st.error("We couldn't send the email just now. Please try again "
-                                 "in a moment.")
+                        st.error("We couldn't send the email just now. Use the password "
+                                 "option below, or try again in a moment.")
+                        why = emailer.last_error()
+                        if why:
+                            st.caption(f"Reason: {why}")
 
         # deleted-account restore prompt (7-day retention window)
         if st.session_state.get("restore_candidate"):
@@ -203,6 +207,7 @@ def login_screen():
             "Free to start — days 1 to 19 are on the house. Your progress is saved to your "
             "account. À bientôt !"
         )
+        pwa.install_expander()
 
 
 _login_from_token()
@@ -258,6 +263,7 @@ nav = st.navigation(pages, position="sidebar")
 
 with st.sidebar:
     st.divider()
+    pwa.install_expander()
     ui.profile_menu(user, key="sb")
 
 ui.apply_theme(user)
