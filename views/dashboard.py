@@ -77,8 +77,20 @@ with right:
 
     st.markdown("")
     st.subheader("🗺️ The road to fluency")
+    if int(user["curriculum_day"]) <= 2 and not done:
+        st.info("🧭 Already know some French? Take the **Placement test** (in the menu) "
+                "to skip ahead to your real level.")
     for m in idx:
         month_done = sum(1 for lid in done if m["first_day"] <= _lesson_day(lid) <= m["last_day"])
         pct = month_done / max(1, m["n_lessons"])
         icon = "✅" if pct >= 1 else "🔵" if pct > 0 else "⚪"
         st.caption(f"{icon} **Month {m['month']}** ({m['cefr']}) — {', '.join(m['themes'][:2])}…")
+
+# ---- trophy shelf ----
+from core import achievements
+
+st.divider()
+badges = achievements.for_user(user["id"])
+earned = sum(1 for b in badges if b["earned"])
+st.subheader(f"🏆 Achievements — {earned}/{len(badges)}")
+ui.badge_shelf(badges)

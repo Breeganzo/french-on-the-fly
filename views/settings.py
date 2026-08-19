@@ -24,6 +24,12 @@ with tab_profile:
         photo = st.file_uploader("Upload a new photo (optional — cropped to a circle)",
                                  type=["png", "jpg", "jpeg", "webp"])
         remove = st.checkbox("Remove current photo")
+        dark = st.toggle("🌙 Dark mode", value=user.get("theme") == "dark",
+                         help="Deep navy theme — easier on the eyes at night.")
+        if dark != (user.get("theme") == "dark"):
+            db.update_user(user["id"], theme="dark" if dark else "light")
+            st.session_state["user"] = db.get_user(user["id"])
+            st.rerun()
         if st.button("💾 Save profile", type="primary"):
             updates = {"display_name": new_name.strip() or user["username"]}
             if photo is not None:

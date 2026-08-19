@@ -153,10 +153,12 @@ pages = [
     st.Page("views/drills.py", title="Drills", icon="🃏"),
     st.Page("views/street.py", title="Street French", icon="🗣️"),
     st.Page("views/progress.py", title="Progress", icon="📊"),
+    st.Page("views/placement.py", title="Placement test", icon="🧭"),
     st.Page("views/settings.py", title="Settings", icon="⚙️"),
 ]
 
 nav = st.navigation(pages, position="top")
+ui.apply_theme(user)
 ui.header(user)
 nav.run()
 

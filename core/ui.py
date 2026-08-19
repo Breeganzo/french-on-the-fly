@@ -21,6 +21,23 @@ def _avatar_html(user: dict) -> str:
     return f'<div class="fof-avatar-initial">{initial}</div>'
 
 
+def apply_theme(user: dict | None):
+    """Inject the dark stylesheet when the user has dark mode on."""
+    if user and user.get("theme") == "dark":
+        css = (ROOT / "assets" / "dark.css").read_text(encoding="utf-8")
+        st.markdown(f"<style>{css}</style>", unsafe_allow_html=True)
+
+
+def badge_shelf(badges: list[dict]):
+    tiles = "".join(
+        f'<div class="fof-badge-tile{"" if b["earned"] else " locked"}">'
+        f'<div class="bicon">{b["icon"]}</div><div class="bname">{b["name"]}</div>'
+        f'<div class="bdesc">{b["desc"]}</div></div>'
+        for b in badges
+    )
+    st.markdown(f"<div>{tiles}</div>", unsafe_allow_html=True)
+
+
 def header(user: dict | None = None):
     userbox = ""
     if user:

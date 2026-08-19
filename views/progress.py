@@ -59,6 +59,58 @@ if ph:
 else:
     st.caption("Record yourself in the Pronunciation Studio to see your accent improve over time.")
 
+# ---- weekly report card ----
+st.subheader("📋 This week's report card")
+stats = db.user_stats(user["id"])
+wm = stats["week_minutes"]
+week_total = sum(wm.values())
+target_week = 7 * 210  # the 3.5h/day plan
+
+rc1, rc2, rc3, rc4 = st.columns(4)
+ui.stat(rc1, f"{week_total/60:.1f}h", "studied this week")
+ui.stat(rc2, stats["week_lessons"], "lessons done")
+pron_avg = stats["week_pron_avg"]
+ui.stat(rc3, f"{pron_avg:.0f}" if pron_avg else "—", "avg pron score")
+delta = None
+if pron_avg and stats["prev_week_pron_avg"]:
+    delta = pron_avg - stats["prev_week_pron_avg"]
+ui.stat(rc4, f"{delta:+.0f}" if delta is not None else "—", "vs last week")
+
+# rule-based focus plan (token-free)
+focus = []
+kind_names = {"learn": "📖 Learn", "drill": "🃏 Drills", "talk": "💬 Talk",
+              "pronounce": "🎙️ Pronounce", "street": "🗣️ Street French"}
+if week_total < target_week * 0.5:
+    focus.append("**Consistency first** — you're under half the weekly target. One full daily "
+                 "mission beats three marathon Sundays.")
+if wm.get("talk", 0) < week_total * 0.3 and week_total > 0:
+    focus.append("**Talk more** — conversation is under 30% of your time, and it's the part "
+                 "that makes you fluent. Aim for 60+ min/day in Talk.")
+if pron_avg and pron_avg < 70:
+    focus.append("**Accent bootcamp** — your pronunciation average is below 70. Do the Sound "
+                 "guide's nasals + French R, then re-attack your worst phrases below.")
+if delta is not None and delta > 3:
+    focus.append(f"**Your accent improved {delta:+.0f} points** this week — whatever you're "
+                 "doing in the Studio, keep doing it. 📈")
+if stats["week_lessons"] < 4 and week_total > 0:
+    focus.append("**Curriculum pace** — fewer than 4 lessons this week. The rhythm that works: "
+                 "one lesson-day per day, six days a week.")
+missing = [n for k, n in kind_names.items() if wm.get(k, 0) == 0]
+if missing and week_total > 0:
+    focus.append(f"**Untouched this week:** {', '.join(missing)} — every block trains a "
+                 "different muscle.")
+if not focus:
+    focus.append("**Nickel !** Balanced week, solid pace — keep the streak alive and raise the "
+                 "correction intensity a notch in Talk.")
+for f in focus:
+    st.markdown(f"- {f}")
+
+if stats["week_worst_words"]:
+    st.caption("🎯 Hardest phrases this week — retry them in the Studio: " +
+               " · ".join(f"« {t} » ({s:.0f})" for t, s in stats["week_worst_words"]))
+
+st.divider()
+
 # ---- level self-assessment log ----
 st.subheader("🏁 Checkpoints & level")
 st.markdown(

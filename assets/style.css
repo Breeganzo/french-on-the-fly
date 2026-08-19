@@ -211,6 +211,24 @@ h1, h2, h3 {
 /* buttons a touch rounder */
 .stButton button { border-radius: 10px !important; font-weight: 600; }
 
+/* ---- badge shelf ---- */
+.fof-badge-tile {
+    display: inline-block;
+    text-align: center;
+    width: 104px;
+    padding: 10px 6px;
+    margin: 4px;
+    border-radius: 14px;
+    background: #fff;
+    border: 1px solid #e7e0d2;
+    box-shadow: 0 2px 6px rgba(31,41,55,0.05);
+    vertical-align: top;
+}
+.fof-badge-tile .bicon { font-size: 1.7rem; }
+.fof-badge-tile .bname { font-weight: 700; font-size: 0.72rem; margin-top: 2px; }
+.fof-badge-tile .bdesc { font-size: 0.62rem; color: #6b7280; line-height: 1.25; margin-top: 2px; }
+.fof-badge-tile.locked { opacity: 0.35; filter: grayscale(1); }
+
 /* dialogue lines in Learn */
 .fof-line {
     display: flex;

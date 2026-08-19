@@ -13,7 +13,10 @@ A free, beautiful French-learning companion built for people who want to *speak*
 | 📖 **Learn** | 216 daily lessons across 9 months (A0 → B2): grammar that talks like a human, vocab with audio, dialogues voiced by male & female speakers |
 | 🃏 **Drills** | Spaced-repetition flashcards (SM-2), conjugation sprints, listening drills, the French number gauntlet |
 | 🗣️ **Street French** | The French they *actually* speak: "chais pas", "du coup", verlan, slang, regional accents — so real France doesn't sound like static |
-| 📊 **Progress** | Streaks, study-time charts, pronunciation trend, export/import |
+| 📊 **Progress** | Streaks, study-time charts, pronunciation trend, weekly report card with a personalized focus plan, export/import |
+| 🏆 **Achievements** | 15 badges — streaks, vocabulary milestones, pronunciation mastery, curriculum progress |
+| 🧭 **Placement test** | 16-question adaptive quiz that places experienced learners at the right curriculum day |
+| 🌙 **Dark mode** | Deep-navy night theme, toggle in Settings |
 
 ## 🆓 100% free stack
 

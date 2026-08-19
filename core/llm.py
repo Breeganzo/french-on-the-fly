@@ -117,6 +117,21 @@ def pronunciation_coach(target: str, heard: str, metrics: dict) -> dict:
 
 # ---------------- talk-page voice analysis (conversational) ----------------
 
+def corrected_sentence(original: str, corrections: list[dict]) -> str:
+    """Apply the partner's corrections to the learner's sentence (cheap model)."""
+    if not corrections:
+        return original
+    fixes = "; ".join(f"'{c['you_said']}' -> '{c['better']}'" for c in corrections)
+    out = chat(
+        [{"role": "system",
+          "content": "Apply the corrections to the learner's French sentence. "
+                     "Output ONLY the corrected French sentence, nothing else."},
+         {"role": "user", "content": f"Sentence: {original}\nCorrections: {fixes}"}],
+        model=UTILITY_MODEL, temperature=0.1, max_tokens=150,
+    )
+    return out.strip().strip('"') if isinstance(out, str) and out.strip() else original
+
+
 def quick_hint(question: str, level: str) -> str:
     out = chat(
         [{"role": "system",

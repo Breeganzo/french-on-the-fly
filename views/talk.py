@@ -3,7 +3,7 @@ import time
 
 import streamlit as st
 
-from core import db, llm, stt, tts, ui
+from core import db, llm, pronunciation, stt, tts, ui
 from core.config import VOICES
 
 user = st.session_state["user"]
@@ -79,10 +79,49 @@ for i, turn in enumerate(st.session_state.talk_rich):
             f'<div class="fof-bubble-user">{turn["fr"]}</div>',
             unsafe_allow_html=True,
         )
+        # live voice analysis: pace & intonation of what they actually said
+        m = turn.get("metrics") or {}
+        if m.get("syllables_per_s") is not None:
+            pace = m["syllables_per_s"]
+            pace_note = ("🐢 slow — aim 4-7 syll/s" if pace < 3.5
+                         else "🚀 very fast" if pace > 7.5 else "✅ natural pace")
+            liveliness = m.get("pitch_variation")
+            tone_note = ""
+            if liveliness is not None:
+                tone_note = (" · intonation: 📉 flat — let it sing a little"
+                             if liveliness < 0.08 else " · intonation: ✅ lively")
+            st.caption(f"🎙️ {pace} syll/s ({pace_note}){tone_note}")
         if turn.get("corrections"):
             with st.expander(f"✏️ {len(turn['corrections'])} correction(s)", expanded=intensity >= 7):
                 for c in turn["corrections"]:
                     st.markdown(f"- ~~{c['you_said']}~~ → **{c['better']}** — {c['why']}")
+        # perfect-this-sentence loop (latest voice turn only)
+        if turn.get("practice") and i == len(st.session_state.talk_rich) - 2:
+            target = turn["practice"]
+            with st.expander(f"🎯 Practice it properly: « {target} »", expanded=False):
+                pc1, pc2, _ = st.columns([1, 1, 2])
+                with pc1:
+                    ui.play_audio(target, persona, key=f"prac_n_{i}")
+                with pc2:
+                    ui.play_audio(target, persona, key=f"prac_s_{i}", slow=True)
+                prec = st.audio_input("Record the corrected sentence",
+                                      key=f"prac_rec_{i}_{len(st.session_state.talk_rich)}")
+                if prec is not None:
+                    pwav = prec.getvalue()
+                    with st.spinner("Analyzing..."):
+                        pheard = stt.transcribe(pwav)
+                        if not pheard.get("error"):
+                            pres = pronunciation.analyze(target, pheard["text"], pwav)
+                            pcoach = llm.pronunciation_coach(target, pheard["text"], pres["metrics"])
+                    if not pheard.get("error"):
+                        chips = "".join(f'<span class="fof-word {w["grade"]}">{w["word"]}</span>'
+                                        for w in pres["words"])
+                        st.markdown(chips, unsafe_allow_html=True)
+                        score = pcoach.get("score", pres["score"]) if isinstance(pcoach, dict) else pres["score"]
+                        if isinstance(pcoach, dict) and pcoach.get("say_it"):
+                            st.success(f"**{score:.0f}/100** — {pcoach.get('verdict','')}  \n"
+                                       f"🗣️ Say it: **{pcoach['say_it']}**")
+                        db.log_pron(user["id"], target, pheard["text"], score, "talk-practice")
         if turn.get("new_words"):
             wcols = st.columns(len(turn["new_words"]) + 2)
             for j, w in enumerate(turn["new_words"]):
@@ -109,9 +148,15 @@ with in_voice:
         elif not res["text"]:
             st.warning("I couldn't hear any speech — try again a bit louder.")
         else:
+            metrics = pronunciation.audio_metrics(
+                audio_in.getvalue(), pronunciation.estimate_syllables(res["text"]))
             st.markdown(f"**You said:** _{res['text']}_")
+            if metrics.get("syllables_per_s") is not None:
+                st.caption(f"🎙️ pace {metrics['syllables_per_s']} syll/s · "
+                           f"intonation liveliness {metrics.get('pitch_variation', '—')}")
             if st.button("Send ➤", type="primary", key="send_voice"):
                 user_msg = res["text"]
+                st.session_state.pending_metrics = metrics
 
 with in_text:
     typed = st.chat_input("Écris en français... (or English if stuck)")
@@ -130,10 +175,16 @@ if user_msg:
         st.error("The partner had a hiccup — try sending again.")
         st.session_state.talk_history.pop()
     else:
+        metrics = st.session_state.pop("pending_metrics", None)
+        practice = None
+        if metrics is not None:  # it was a voice message — build the practice sentence
+            practice = llm.corrected_sentence(user_msg, reply.get("corrections", []))
         st.session_state.talk_rich.append({
             "who": "user", "fr": user_msg,
             "corrections": reply.get("corrections", []),
             "new_words": reply.get("new_words", []),
+            "metrics": metrics,
+            "practice": practice,
         })
         st.session_state.talk_rich.append({"who": "ai", "fr": reply["fr"], "en": reply.get("en", "")})
         st.session_state.talk_history.append({"role": "assistant", "content": reply["fr"]})

@@ -106,6 +106,8 @@ def _init_schema():
             c.execute("ALTER TABLE users ADD COLUMN recovery_hash TEXT")
         if "deleted_at" not in cols:
             c.execute("ALTER TABLE users ADD COLUMN deleted_at TEXT")
+        if "theme" not in cols:
+            c.execute("ALTER TABLE users ADD COLUMN theme TEXT DEFAULT 'light'")
         # index must come AFTER the migration so the column always exists
         c.execute("CREATE UNIQUE INDEX IF NOT EXISTS idx_users_email"
                   " ON users(email) WHERE email IS NOT NULL")
@@ -293,7 +295,8 @@ def get_user(user_id: int):
 
 
 def update_user(user_id: int, **fields):
-    allowed = {"display_name", "avatar", "voice_pref", "speech_rate", "level", "curriculum_day"}
+    allowed = {"display_name", "avatar", "voice_pref", "speech_rate", "level",
+               "curriculum_day", "theme"}
     sets = {k: v for k, v in fields.items() if k in allowed}
     if not sets:
         return
@@ -426,6 +429,53 @@ def log_pron(user_id: int, target: str, heard: str, score: float, feedback: str)
             "INSERT INTO pron_attempts (user_id, day, target, heard, score, feedback) VALUES (?,?,?,?,?,?)",
             (user_id, date.today().isoformat(), target, heard, score, feedback),
         )
+
+
+def user_stats(user_id: int) -> dict:
+    """Aggregate stats used by achievements & the weekly report."""
+    today_minus = lambda n: (date.today() - timedelta(days=n)).isoformat()
+    with conn() as c:
+        talk_sessions = c.execute(
+            "SELECT COUNT(DISTINCT day) n FROM activity WHERE user_id=? AND kind='talk'",
+            (user_id,)).fetchone()["n"]
+        total_minutes = c.execute(
+            "SELECT COALESCE(SUM(minutes),0) m FROM activity WHERE user_id=?",
+            (user_id,)).fetchone()["m"]
+        pron_total = c.execute(
+            "SELECT COUNT(*) n FROM pron_attempts WHERE user_id=?", (user_id,)).fetchone()["n"]
+        pron_great = c.execute(
+            "SELECT COUNT(*) n FROM pron_attempts WHERE user_id=? AND score>=90",
+            (user_id,)).fetchone()["n"]
+        week_minutes = c.execute(
+            "SELECT kind, COALESCE(SUM(minutes),0) m FROM activity WHERE user_id=? AND day>=? GROUP BY kind",
+            (user_id, today_minus(7))).fetchall()
+        prev_week_pron = c.execute(
+            "SELECT AVG(score) a FROM pron_attempts WHERE user_id=? AND day>=? AND day<?",
+            (user_id, today_minus(14), today_minus(7))).fetchone()["a"]
+        week_pron = c.execute(
+            "SELECT AVG(score) a FROM pron_attempts WHERE user_id=? AND day>=?",
+            (user_id, today_minus(7))).fetchone()["a"]
+        week_cards = c.execute(
+            "SELECT COUNT(*) n FROM srs_cards WHERE user_id=? AND due>=?",
+            (user_id, today_minus(0))).fetchone()["n"]
+        week_lessons = c.execute(
+            "SELECT COUNT(*) n FROM lesson_progress WHERE user_id=? AND completed_at>=?",
+            (user_id, today_minus(7))).fetchone()["n"]
+        worst_words = c.execute(
+            "SELECT target, MIN(score) s FROM pron_attempts WHERE user_id=? AND day>=? "
+            "GROUP BY target ORDER BY s LIMIT 3", (user_id, today_minus(7))).fetchall()
+    return {
+        "talk_sessions": talk_sessions,
+        "total_minutes": total_minutes,
+        "pron_total": pron_total,
+        "pron_great": pron_great,
+        "week_minutes": {r["kind"]: r["m"] for r in week_minutes},
+        "week_pron_avg": week_pron,
+        "prev_week_pron_avg": prev_week_pron,
+        "week_active_cards": week_cards,
+        "week_lessons": week_lessons,
+        "week_worst_words": [(r["target"], r["s"]) for r in worst_words],
+    }
 
 
 def pron_history(user_id: int, last_n: int = 200):
