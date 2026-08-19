@@ -67,3 +67,54 @@ def send_unlock_code(to: str, code: str, name: str = "") -> bool:
         "this email address.\n\n"
         "Bon courage — on se parle bientôt !\nFrench on the Fly",
     )
+
+
+def _owner() -> str:
+    from core.config import get_admin_email
+    return get_admin_email()
+
+
+def send_owner_payment_alert(user: dict, txn_ref: str, amount: int) -> bool:
+    """Tell the owner a learner claims to have paid. UPI has no callback we can
+    receive, so this email is what turns a silent DB row into something actionable."""
+    return send(
+        _owner(),
+        f"💰 Payment claim ₹{amount} — {user.get('email') or user.get('username')}",
+        "A learner submitted a payment reference.\n\n"
+        f"  Name       : {user.get('display_name') or user.get('username')}\n"
+        f"  Username   : {user.get('username')}\n"
+        f"  Email      : {user.get('email')}\n"
+        f"  Amount     : ₹{amount}\n"
+        f"  Txn / UTR  : {txn_ref}\n\n"
+        "Check the reference in your UPI app, then open the app → Settings → 👑 Admin → "
+        "Payments to approve or reject it. Approving mints the unlock code and emails it "
+        "to them automatically.\n\nFrench on the Fly",
+    )
+
+
+def send_help_request(user: dict, subject: str, message: str) -> bool:
+    """Support form from the profile menu. Reply-To is the learner so the owner can
+    just hit reply."""
+    email, pw = _cfg()
+    to = _owner()
+    if not (email and pw and to):
+        return False
+    try:
+        msg = MIMEText(
+            f"From : {user.get('display_name') or user.get('username')}\n"
+            f"User : {user.get('username')}\n"
+            f"Email: {user.get('email')}\n"
+            f"Day  : {user.get('curriculum_day')}   Premium: {bool(user.get('premium'))}\n\n"
+            f"{message}\n"
+        )
+        msg["Subject"] = f"🆘 Help request — {subject}"
+        msg["From"] = f"French on the Fly <{email}>"
+        msg["To"] = to
+        if user.get("email"):
+            msg["Reply-To"] = user["email"]
+        with smtplib.SMTP_SSL("smtp.gmail.com", 465, timeout=20) as s:
+            s.login(email, pw)
+            s.sendmail(email, [to], msg.as_string())
+        return True
+    except Exception:
+        return False

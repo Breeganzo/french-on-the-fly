@@ -41,25 +41,31 @@ header[data-testid="stHeader"] {
 
 /* ---- the sidebar reopen control ----
    Streamlit renders stExpandSidebarButton (a real <button>) in the toolbar only
-   while the sidebar is collapsed. Make it unmissable: a solid blue pill in the
-   top-left corner, rather than a faint grey chevron on a transparent header. ---- */
+   while the sidebar is collapsed, and the surrounding toolbar is hidden, so it
+   needs forcing back on. Keep it the same colour as the page behind it — a solid
+   blue pill read as a stray badge sitting on top of the app. ---- */
 button[data-testid="stExpandSidebarButton"] {
     display: inline-flex !important;
     visibility: visible !important;
     opacity: 1 !important;
     z-index: 1000 !important;
-    background: #1d4ed8 !important;
-    border-radius: 10px !important;
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
     padding: 6px !important;
-    box-shadow: 0 2px 8px rgba(29, 78, 216, .35) !important;
 }
 
 button[data-testid="stExpandSidebarButton"]:hover {
-    background: #1e40af !important;
+    background: rgba(29, 78, 216, .10) !important;
+    border-radius: 10px !important;
 }
 
 button[data-testid="stExpandSidebarButton"] span {
-    color: #fff !important;
+    color: #1e3a8a !important;
+}
+
+button[data-testid="stExpandSidebarButton"]:hover span {
+    color: #1d4ed8 !important;
 }
 
 /* the matching close arrow inside the open sidebar */
@@ -295,3 +301,35 @@ h1, h2, h3 {
 }
 .fof-line .fr { font-weight: 600; }
 .fof-line .en { color: #6b7280; font-size: 0.85rem; }
+
+/* ---- small screens ----
+   Streamlit keeps columns side by side well below the width our paywall needs, so
+   the QR and the numbered steps ended up overlapping. Force a single column and
+   keep the QR inside it. ---- */
+@media (max-width: 640px) {
+    [data-testid="stHorizontalBlock"] {
+        flex-direction: column !important;
+        gap: 0.5rem !important;
+    }
+    [data-testid="stColumn"] {
+        width: 100% !important;
+        flex: 1 1 100% !important;
+        min-width: 100% !important;
+    }
+    [data-testid="stImage"] img {
+        max-width: 100%;
+        height: auto;
+    }
+    .fof-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.35rem;
+        padding: 0.6rem 0.8rem;
+    }
+    .fof-header .brand { font-size: 1.05rem; }
+    .block-container { padding-left: 0.8rem !important; padding-right: 0.8rem !important; }
+    h1 { font-size: 1.5rem !important; }
+    h2 { font-size: 1.25rem !important; }
+    .fof-line { flex-direction: column; gap: 0.1rem; }
+    .fof-line .who { min-width: 0; }
+}

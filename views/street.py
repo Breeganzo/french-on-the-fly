@@ -33,8 +33,11 @@ for tab, mod in zip(tabs[:-1], modules):
                     if item.get("ex"):
                         st.markdown(f"_{item['ex']}_")
                 with c3:
-                    ui.play_audio(item.get("ex") or item["fr"], voice,
-                                  key=f"sf_{mod['id']}_{i}", label="🔊")
+                    ui.play_audio(item["fr"], voice,
+                                  key=f"sf_{mod['id']}_{i}", label="🔊 Word")
+                    if item.get("ex"):
+                        ui.play_audio(item["ex"], voice,
+                                      key=f"sfex_{mod['id']}_{i}", label="🔊 Sentence")
                     if st.button("➕", key=f"sfadd_{mod['id']}_{i}", help="Add to flashcards"):
                         db.add_card(user["id"], item["fr"], item["en"], note=item.get("ex", ""),
                                     source="street")
@@ -54,8 +57,15 @@ with tabs[-1]:
         random.shuffle(opts)
         st.session_state.sf_opts = opts
     st.markdown(f"## « {item['fr']} »")
+    qa, qb = st.columns([1, 1])
+    with qa:
+        ui.play_audio(item["fr"], voice, key=f"sfq_a_{mod_id}_{item['fr']}",
+                      label="🔊 Hear the expression")
     if item.get("ex"):
         st.caption(f"Heard in: _{item['ex']}_")
+        with qb:
+            ui.play_audio(item["ex"], voice, key=f"sfq_b_{mod_id}_{item['fr']}",
+                          label="🔊 Hear it in a sentence")
     pick = st.radio("What does it mean?", st.session_state.sf_opts, index=None, key=f"sfq_{item['fr']}")
     if pick:
         if pick == item["en"]:
@@ -63,3 +73,5 @@ with tabs[-1]:
             db.log_activity(user["id"], "street", minutes=1, detail="quiz")
         else:
             st.error(f"❌ It means: **{item['en']}**")
+        if item.get("full"):
+            st.caption(f"Full form: **{item['full']}**")

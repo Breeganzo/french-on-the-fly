@@ -1,4 +1,6 @@
 streamlit>=1.41
+streamlit-audiorecorder==0.0.6
+audioop-lts>=0.2.2; python_version >= "3.13"
 groq>=0.13
 edge-tts>=6.1
 huggingface_hub>=0.27

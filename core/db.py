@@ -755,6 +755,18 @@ def my_payment_request(user_id: int) -> dict | None:
     return dict(row) if row else None
 
 
+def cancel_payment_request(user_id: int) -> bool:
+    """Let a learner withdraw their own pending claim.
+
+    Without this, one typo in the UTR left them staring at 'awaiting review'
+    forever with no way to correct it — the request blocks the form, and only the
+    owner could clear it."""
+    with conn() as c:
+        cur = c.execute("DELETE FROM payment_requests WHERE user_id=? AND status='pending'",
+                        (user_id,))
+        return cur.rowcount > 0
+
+
 def pending_payments() -> list[dict]:
     with conn() as c:
         rows = c.execute(

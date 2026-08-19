@@ -5,7 +5,7 @@ import io
 import streamlit as st
 
 from core.config import ROOT, APP_NAME, VOICES, PRICE_NOW, PRICE_ORIGINAL, UPI_VPA
-from core import db, tts
+from core import db, emailer, tts
 
 
 def inject_css():
@@ -43,6 +43,29 @@ def _brand_html() -> str:
             f'<span class="flag">🇫🇷</span> {APP_NAME}</div></div>')
 
 
+@st.dialog("🆘 Need a hand?")
+def help_dialog(user: dict):
+    """Support form. Rendered as a dialog because Streamlit can't nest a form
+    inside the profile popover."""
+    st.caption("Tell us what's wrong and we'll reply to your account email. "
+               "Payment stuck? Include your transaction / UTR ID.")
+    with st.form("help_form"):
+        subject = st.selectbox(
+            "What's it about?",
+            ["Payment or unlock code", "Login trouble", "A lesson looks wrong",
+             "Audio / microphone", "Something else"],
+        )
+        message = st.text_area("Your message", height=140,
+                               placeholder="What happened, and what did you expect?")
+        if st.form_submit_button("Send", type="primary", use_container_width=True):
+            if len(message.strip()) < 10:
+                st.error("Please add a little more detail so we can actually help.")
+            elif emailer.send_help_request(user, subject, message.strip()):
+                st.success("Sent ! We'll get back to you by email. Merci !")
+            else:
+                st.error("Email isn't reachable right now — please try again in a moment.")
+
+
 def profile_menu(user: dict, key: str = "profile_menu"):
     """The avatar menu. A real popover — the old version was static HTML, so it
     looked clickable but did nothing."""
@@ -68,6 +91,8 @@ def profile_menu(user: dict, key: str = "profile_menu"):
             st.session_state["user"] = db.get_user(user["id"])
             st.rerun()
         st.divider()
+        if st.button("Help & support", icon="🆘", use_container_width=True, key=f"{key}_help"):
+            help_dialog(user)
         if st.button("Log out", icon="🚪", use_container_width=True, key=f"{key}_logout"):
             logout()
 
@@ -141,19 +166,26 @@ def paywall(user: dict, last_day: int, test_mode: bool = False):
     )
 
     existing = db.my_payment_request(user["id"])
-    if existing and existing["status"] == "pending":
-        st.info("⏳ Your payment is being verified — you'll get an email with your unlock "
-                "code shortly. You can enter it below as soon as it arrives.")
+    pending = bool(existing and existing["status"] == "pending")
+    sfx = "_test" if test_mode else ""
+
+    if pending:
+        st.info(f"⏳ We're checking transaction `{existing['txn_ref']}` — you'll get an email "
+                "with your unlock code shortly. Enter it below as soon as it arrives.")
+        # A typo used to be a dead end: the pending row hid the form for good.
+        if st.button("✏️ Wrong reference? Submit a different one",
+                     key=f"redo{sfx}", use_container_width=True):
+            db.cancel_payment_request(user["id"])
+            st.rerun()
     elif existing and existing["status"] == "rejected":
         st.error(f"We couldn't verify that transaction. {existing['note'] or ''} "
-                 "Please check the reference and submit again.")
+                 "Please check the reference and submit again below.")
 
-    sfx = "_test" if test_mode else ""
     colq, colc = st.columns([1, 1.3])
     with colq:
         qr = payment_qr(PRICE_NOW)
         if qr:
-            st.image(qr, caption=f"Scan & pay ₹{PRICE_NOW} — any UPI app", width=260)
+            st.image(qr, caption=f"Scan & pay ₹{PRICE_NOW} — any UPI app", width=240)
         st.caption(f"UPI ID: `{UPI_VPA}`")
     with colc:
         st.markdown(
@@ -163,16 +195,19 @@ def paywall(user: dict, last_day: int, test_mode: bool = False):
             "3. Paste it below — we verify and email your personal unlock code\n"
             "4. Enter the code here and everything opens instantly"
         )
-        if not (existing and existing["status"] == "pending"):
+        if not pending:
             with st.form(f"pay_claim{sfx}"):
                 txn = st.text_input("UPI transaction / UTR ID",
                                     placeholder="e.g. 412345678901")
                 if st.form_submit_button("✅ I've paid — verify me", type="primary",
                                          use_container_width=True):
                     ok, msg = db.create_payment_request(user["id"], txn, PRICE_NOW)
-                    (st.success if ok else st.error)(msg)
                     if ok:
+                        emailer.send_owner_payment_alert(user, txn.strip(), PRICE_NOW)
+                        st.success(msg)
                         st.rerun()
+                    else:
+                        st.error(msg)
 
         st.divider()
         code_in = st.text_input("Already have an unlock code?",
