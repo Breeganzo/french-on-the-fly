@@ -16,10 +16,15 @@ if not idx:
 last_day = max(m["last_day"] for m in idx)
 done = db.completed_lessons(user["id"])
 
-# ---- day picker: default to user's current curriculum day ----
+# ---- day picker: default to user's current day, or a shared ?day= deep link ----
+default_day = int(user["curriculum_day"])
+shared = st.query_params.get("day")
+if shared and shared.isdigit() and 1 <= int(shared) <= last_day:
+    default_day = int(shared)
+
 col1, col2 = st.columns([3, 1])
 with col1:
-    day = st.number_input("Curriculum day", 1, last_day, int(user["curriculum_day"]),
+    day = st.number_input("Curriculum day", 1, last_day, default_day,
                           help="6 lessons per week — your pace, your rhythm.")
 with col2:
     st.metric("Lessons done", f"{len(done)} / {last_day}")
@@ -113,6 +118,14 @@ if lesson.get("culture"):
 if lesson.get("checkpoint"):
     ui.card("🏁 CHECKPOINT", lesson["checkpoint"], accent="green",
             sub="Do this in the Talk page — it's your level-up test.")
+
+# ---- share this lesson (clean link — no personal token) ----
+with st.expander("📤 Share this lesson"):
+    share_url = f"https://french-on-the-fly.streamlit.app/learn?day={int(day)}"
+    st.code(share_url, language=None)
+    st.caption("Anyone opening this link will be asked to log in (or sign up free), "
+               "then lands directly on this lesson. Copy the box above — don't share "
+               "your browser address bar, it can contain your personal login token.")
 
 # ---- completion ----
 st.divider()

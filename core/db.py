@@ -104,6 +104,8 @@ def _init_schema():
             c.execute("ALTER TABLE users ADD COLUMN email TEXT COLLATE NOCASE")
         if "recovery_hash" not in cols:
             c.execute("ALTER TABLE users ADD COLUMN recovery_hash TEXT")
+        if "deleted_at" not in cols:
+            c.execute("ALTER TABLE users ADD COLUMN deleted_at TEXT")
         # index must come AFTER the migration so the column always exists
         c.execute("CREATE UNIQUE INDEX IF NOT EXISTS idx_users_email"
                   " ON users(email) WHERE email IS NOT NULL")
@@ -226,6 +228,50 @@ def regenerate_recovery_code(user_id: int) -> str | None:
         c.execute("UPDATE users SET recovery_hash=? WHERE id=?",
                   (_hash_pw(code, user["pw_salt"]), user_id))
     return code
+
+
+DELETE_RETENTION_DAYS = 7
+_USER_TABLES = ("activity", "lesson_progress", "srs_cards", "pron_attempts",
+                "assessments", "auth_tokens")
+
+
+def soft_delete_user(user_id: int, password: str):
+    """Mark the account deleted (kept for DELETE_RETENTION_DAYS, restorable at login)."""
+    user = get_user(user_id)
+    if not user or not hmac.compare_digest(user["pw_hash"], _hash_pw(password, user["pw_salt"])):
+        return False, "Password is incorrect."
+    with conn() as c:
+        c.execute("UPDATE users SET deleted_at=? WHERE id=?",
+                  (datetime.utcnow().isoformat(), user_id))
+        c.execute("DELETE FROM auth_tokens WHERE user_id=?", (user_id,))
+    return True, f"Account scheduled for deletion. Log in within {DELETE_RETENTION_DAYS} days to restore it."
+
+
+def restore_user(user_id: int):
+    with conn() as c:
+        c.execute("UPDATE users SET deleted_at=NULL WHERE id=?", (user_id,))
+
+
+def deletion_deadline(user: dict):
+    """(days_left, deadline_iso) for a soft-deleted user, else None."""
+    if not user.get("deleted_at"):
+        return None
+    dl = datetime.fromisoformat(user["deleted_at"]) + timedelta(days=DELETE_RETENTION_DAYS)
+    return max(0, (dl - datetime.utcnow()).days), dl.date().isoformat()
+
+
+def purge_expired_accounts():
+    """Hard-delete accounts whose retention window has passed. Run at startup."""
+    cutoff = (datetime.utcnow() - timedelta(days=DELETE_RETENTION_DAYS)).isoformat()
+    with conn() as c:
+        rows = c.execute("SELECT id FROM users WHERE deleted_at IS NOT NULL AND deleted_at < ?",
+                         (cutoff,)).fetchall()
+        for r in rows:
+            uid = r["id"]
+            for t in _USER_TABLES:
+                c.execute(f"DELETE FROM {t} WHERE user_id=?", (uid,))
+            c.execute("DELETE FROM users WHERE id=?", (uid,))
+    return len(rows)
 
 
 def update_email(user_id: int, email: str):

@@ -4,6 +4,20 @@ html, body, [class*="css"] {
     font-family: 'Inter', -apple-system, sans-serif;
 }
 
+/* ---- hide Streamlit chrome: toolbar (share/star/github/edit), menu, footer ---- */
+[data-testid="stToolbar"],
+[data-testid="stDecoration"],
+[data-testid="stStatusWidget"],
+.stAppDeployButton,
+#MainMenu,
+footer {
+    display: none !important;
+    visibility: hidden !important;
+}
+header[data-testid="stHeader"] {
+    background: transparent;
+}
+
 h1, h2, h3 {
     font-family: 'Playfair Display', Georgia, serif !important;
     letter-spacing: -0.01em;

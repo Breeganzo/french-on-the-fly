@@ -13,6 +13,7 @@ st.set_page_config(
 
 db.hf_restore()   # restore DB from HF dataset backup if fresh container
 db.init_db()
+db.purge_expired_accounts()   # hard-delete accounts past the 7-day retention
 ui.inject_css()
 
 
@@ -47,12 +48,32 @@ def login_screen():
             if st.button("Log in", type="primary", use_container_width=True):
                 user = db.verify_user(u, p)
                 if user:
-                    st.session_state.user_id = user["id"]
-                    if remember:
-                        st.query_params["t"] = db.issue_token(user["id"])
+                    if user.get("deleted_at"):
+                        st.session_state.restore_candidate = user["id"]
+                    else:
+                        st.session_state.user_id = user["id"]
+                        if remember:
+                            st.query_params["t"] = db.issue_token(user["id"])
                     st.rerun()
                 else:
                     st.error("Wrong username/email or password.")
+
+            # deleted-account restore prompt (7-day retention window)
+            if st.session_state.get("restore_candidate"):
+                cand = db.get_user(st.session_state.restore_candidate)
+                if cand and cand.get("deleted_at"):
+                    days_left, deadline = db.deletion_deadline(cand)
+                    st.warning(f"⏳ This account is scheduled for deletion "
+                               f"(gone permanently on {deadline}). Restore it?")
+                    cr1, cr2 = st.columns(2)
+                    if cr1.button("♻️ Restore my account", type="primary", use_container_width=True):
+                        db.restore_user(cand["id"])
+                        st.session_state.user_id = cand["id"]
+                        del st.session_state["restore_candidate"]
+                        st.rerun()
+                    if cr2.button("Leave it deleted", use_container_width=True):
+                        del st.session_state["restore_candidate"]
+                        st.rerun()
 
         with tab_up:
             nu = st.text_input("Choose a username", key="su_user")
@@ -106,7 +127,7 @@ if "user_id" not in st.session_state:
     st.stop()
 
 user = db.get_user(st.session_state.user_id)
-if not user:
+if not user or user.get("deleted_at"):
     st.session_state.clear()
     st.rerun()
 

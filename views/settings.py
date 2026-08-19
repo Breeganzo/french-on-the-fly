@@ -111,6 +111,20 @@ with tab_account:
             st.code(code)
             st.warning("Save it now — it won't be shown again.")
 
+    with st.expander("🗑️ Delete account"):
+        st.caption(f"Your account and all progress will be kept for {db.DELETE_RETENTION_DAYS} days — "
+                   "log back in during that window to restore everything. After that, it's gone forever.")
+        dp = st.text_input("Confirm with your password", type="password", key="del_pw")
+        if st.button("Delete my account", type="secondary") and dp:
+            ok, msg = db.soft_delete_user(user["id"], dp)
+            if ok:
+                st.query_params.clear()
+                st.session_state.clear()
+                st.toast(msg)
+                st.rerun()
+            else:
+                st.error(msg)
+
     st.divider()
     if st.button("🚪 Log out", type="primary"):
         st.query_params.clear()
