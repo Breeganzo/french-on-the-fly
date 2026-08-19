@@ -6,6 +6,7 @@ from core.content import curriculum_index, lesson_by_day, month as month_data
 
 user = st.session_state["user"]
 
+ui.back_home()
 st.title("📖 Learn")
 
 idx = curriculum_index()

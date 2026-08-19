@@ -29,6 +29,16 @@ Then, on the Space page → **Settings** → **Variables and secrets**:
 | `GROQ_API_KEY` | your `gsk_...` key | ✅ yes — powers conversation & transcription |
 | `HF_TOKEN` | your `hf_...` write token | optional — enables DB backup |
 | `FOF_BACKUP_REPO` | `YOURNAME/fof-backup` | optional — private dataset for the DB backup (create it once at huggingface.co/new-dataset, type **Dataset**, visibility **Private**) |
+| `SMTP_EMAIL` | a Gmail address | optional — enables login OTP emails |
+| `SMTP_APP_PASSWORD` | a Google App Password | optional — pairs with SMTP_EMAIL |
+
+**Login OTP setup (recommended for a public app):** with the two SMTP secrets set, every
+password login from a new device requires a 6-digit code emailed to the account's address
+(10-minute expiry, 5 attempts, resend button). Trusted "remember me" devices skip it.
+To get an app password: enable 2-Step Verification on the Google account, then create one at
+https://myaccount.google.com/apppasswords (16 characters, paste without spaces). Gmail's free
+limit (~500 emails/day) is far more than login codes will ever need. Without these secrets the
+app simply logs in with password only.
 
 The Space rebuilds automatically (~2 min). Your app lives at:
 `https://huggingface.co/spaces/YOURNAME/french-on-the-fly`

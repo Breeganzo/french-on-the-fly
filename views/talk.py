@@ -8,6 +8,7 @@ from core.config import VOICES
 
 user = st.session_state["user"]
 
+ui.back_home()
 st.title("💬 Talk with your French partner")
 
 # ---------------- setup bar ----------------

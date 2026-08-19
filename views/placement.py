@@ -5,6 +5,7 @@ from core import db, ui
 
 user = st.session_state["user"]
 
+ui.back_home()
 st.title("🧭 Placement test")
 st.markdown("Not a true beginner? **10 minutes, 16 questions** — we'll place you at the right "
             "point in the 9-month curriculum. Answer honestly: no dictionary, first instinct.")

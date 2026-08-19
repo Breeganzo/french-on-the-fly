@@ -1,14 +1,14 @@
 """French on the Fly — entry point: auth gate + navigation."""
 import streamlit as st
 
-from core import db, ui
+from core import db, emailer, ui
 from core.config import APP_NAME, APP_TAGLINE
 
 st.set_page_config(
     page_title=APP_NAME,
     page_icon="🇫🇷",
     layout="wide",
-    initial_sidebar_state="collapsed",
+    initial_sidebar_state="auto",
 )
 
 db.hf_restore()   # restore DB from HF dataset backup if fresh container
@@ -50,6 +50,18 @@ def login_screen():
                 if user:
                     if user.get("deleted_at"):
                         st.session_state.restore_candidate = user["id"]
+                    elif emailer.is_configured() and user.get("email"):
+                        # new-device login → email OTP challenge
+                        code = db.create_otp(user["id"])
+                        if emailer.send_otp(user["email"], code):
+                            st.session_state.otp_user = user["id"]
+                            st.session_state.otp_remember = remember
+                            st.session_state.otp_email_hint = user["email"][:2] + "•••" + \
+                                user["email"][user["email"].index("@"):]
+                        else:  # mail service hiccup — don't lock the user out
+                            st.session_state.user_id = user["id"]
+                            if remember:
+                                st.query_params["t"] = db.issue_token(user["id"])
                     else:
                         st.session_state.user_id = user["id"]
                         if remember:
@@ -57,6 +69,30 @@ def login_screen():
                     st.rerun()
                 else:
                     st.error("Wrong username/email or password.")
+
+            # OTP challenge for new-device logins
+            if st.session_state.get("otp_user"):
+                st.info(f"📬 We emailed a 6-digit code to **{st.session_state.otp_email_hint}** "
+                        "— it expires in 10 minutes.")
+                otp_in = st.text_input("Enter the 6-digit code", max_chars=6, key="otp_in")
+                oc1, oc2 = st.columns(2)
+                if oc1.button("Verify ✓", type="primary", use_container_width=True) and otp_in:
+                    ok, err = db.verify_otp(st.session_state.otp_user, otp_in)
+                    if ok:
+                        uid = st.session_state.otp_user
+                        if st.session_state.get("otp_remember"):
+                            st.query_params["t"] = db.issue_token(uid)
+                        for k in ("otp_user", "otp_remember", "otp_email_hint"):
+                            st.session_state.pop(k, None)
+                        st.session_state.user_id = uid
+                        st.rerun()
+                    else:
+                        st.error(err)
+                if oc2.button("Resend code", use_container_width=True):
+                    uid = st.session_state.otp_user
+                    code = db.create_otp(uid)
+                    emailer.send_otp(db.get_user(uid)["email"], code)
+                    st.toast("New code sent 📬")
 
             # deleted-account restore prompt (7-day retention window)
             if st.session_state.get("restore_candidate"):
@@ -157,7 +193,21 @@ pages = [
     st.Page("views/settings.py", title="Settings", icon="⚙️"),
 ]
 
-nav = st.navigation(pages, position="top")
+# sidebar navigation: full page list in a drawer (hamburger ☰ on mobile)
+nav = st.navigation(pages, position="sidebar")
+
+with st.sidebar:
+    st.markdown(
+        f'<div style="display:flex;align-items:center;gap:10px;padding:4px 0 10px 0">'
+        f'{ui._avatar_html(user)}'
+        f'<div><b>{user.get("display_name") or user["username"]}</b><br/>'
+        f'<span class="fof-badge">{user.get("level","A0")}</span> '
+        f'<span style="font-size:0.8rem;color:#6b7280">🔥 {db.streak(user["id"])}-day streak</span>'
+        f"</div></div>",
+        unsafe_allow_html=True,
+    )
+    st.divider()
+
 ui.apply_theme(user)
 ui.header(user)
 nav.run()

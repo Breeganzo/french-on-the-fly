@@ -7,6 +7,7 @@ from core import db, ui
 
 user = st.session_state["user"]
 
+ui.back_home()
 st.title("📊 Progress")
 
 # ---- headline stats ----

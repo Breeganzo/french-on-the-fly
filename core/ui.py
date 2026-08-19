@@ -56,6 +56,11 @@ def header(user: dict | None = None):
     )
 
 
+def back_home():
+    """Consistent way home from every page — pairs with the sidebar drawer."""
+    st.page_link("views/dashboard.py", label="Back to Dashboard", icon="🏠")
+
+
 def card(title: str, body: str, accent: str = "blue", sub: str = ""):
     sub_html = f'<div class="sub">{sub}</div>' if sub else ""
     st.markdown(

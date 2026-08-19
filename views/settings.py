@@ -6,6 +6,7 @@ from core.config import VOICES, get_groq_key
 
 user = st.session_state["user"]
 
+ui.back_home()
 st.title("⚙️ Settings")
 
 tab_profile, tab_voice, tab_ai, tab_account = st.tabs(

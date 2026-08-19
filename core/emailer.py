@@ -1,0 +1,54 @@
+"""Outgoing email via Gmail SMTP (free) — used for login OTP codes.
+
+Configure with secrets/env:
+  SMTP_EMAIL        = the Gmail address that sends the codes
+  SMTP_APP_PASSWORD = a Google App Password (myaccount.google.com/apppasswords)
+If not configured, is_configured() is False and the app skips OTP gracefully.
+"""
+import os
+import smtplib
+from email.mime.text import MIMEText
+
+
+def _cfg():
+    email, pw = os.environ.get("SMTP_EMAIL"), os.environ.get("SMTP_APP_PASSWORD")
+    if not (email and pw):
+        try:
+            import streamlit as st
+            email = email or st.secrets.get("SMTP_EMAIL")
+            pw = pw or st.secrets.get("SMTP_APP_PASSWORD")
+        except Exception:
+            pass
+    return email, pw
+
+
+def is_configured() -> bool:
+    email, pw = _cfg()
+    return bool(email and pw)
+
+
+def send(to: str, subject: str, body: str) -> bool:
+    email, pw = _cfg()
+    if not (email and pw and to):
+        return False
+    try:
+        msg = MIMEText(body)
+        msg["Subject"] = subject
+        msg["From"] = f"French on the Fly <{email}>"
+        msg["To"] = to
+        with smtplib.SMTP_SSL("smtp.gmail.com", 465, timeout=20) as s:
+            s.login(email, pw)
+            s.sendmail(email, [to], msg.as_string())
+        return True
+    except Exception:
+        return False
+
+
+def send_otp(to: str, code: str) -> bool:
+    return send(
+        to,
+        f"{code} is your French on the Fly login code",
+        f"Bonjour !\n\nYour login code is: {code}\n\n"
+        "It expires in 10 minutes. If you didn't try to log in, you can ignore this email.\n\n"
+        "À bientôt,\nFrench on the Fly",
+    )

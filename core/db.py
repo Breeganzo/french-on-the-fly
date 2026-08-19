@@ -38,6 +38,12 @@ CREATE TABLE IF NOT EXISTS auth_tokens (
     user_id INTEGER NOT NULL,
     expires_at REAL NOT NULL
 );
+CREATE TABLE IF NOT EXISTS otp_codes (
+    user_id INTEGER PRIMARY KEY,
+    code_hash TEXT NOT NULL,
+    expires_at REAL NOT NULL,
+    attempts INTEGER DEFAULT 0
+);
 CREATE TABLE IF NOT EXISTS activity (
     id INTEGER PRIMARY KEY AUTOINCREMENT,
     user_id INTEGER NOT NULL,
@@ -230,6 +236,42 @@ def regenerate_recovery_code(user_id: int) -> str | None:
         c.execute("UPDATE users SET recovery_hash=? WHERE id=?",
                   (_hash_pw(code, user["pw_salt"]), user_id))
     return code
+
+
+# ---------------- login OTP ----------------
+
+OTP_TTL_S = 600      # codes live 10 minutes
+OTP_MAX_ATTEMPTS = 5
+
+
+def create_otp(user_id: int) -> str:
+    code = f"{secrets.randbelow(1_000_000):06d}"
+    with conn() as c:
+        c.execute(
+            "INSERT OR REPLACE INTO otp_codes (user_id, code_hash, expires_at, attempts) VALUES (?,?,?,0)",
+            (user_id, hashlib.sha256(code.encode()).hexdigest(), time.time() + OTP_TTL_S),
+        )
+    return code
+
+
+def verify_otp(user_id: int, code: str):
+    """Returns (ok, error_message)."""
+    h = hashlib.sha256(code.strip().encode()).hexdigest()
+    with conn() as c:
+        row = c.execute("SELECT * FROM otp_codes WHERE user_id=?", (user_id,)).fetchone()
+        if not row:
+            return False, "No code pending — request a new one."
+        if row["expires_at"] < time.time():
+            c.execute("DELETE FROM otp_codes WHERE user_id=?", (user_id,))
+            return False, "Code expired — request a new one."
+        if row["attempts"] >= OTP_MAX_ATTEMPTS:
+            c.execute("DELETE FROM otp_codes WHERE user_id=?", (user_id,))
+            return False, "Too many attempts — request a new code."
+        if not hmac.compare_digest(row["code_hash"], h):
+            c.execute("UPDATE otp_codes SET attempts=attempts+1 WHERE user_id=?", (user_id,))
+            return False, "Wrong code — check the email and try again."
+        c.execute("DELETE FROM otp_codes WHERE user_id=?", (user_id,))
+    return True, ""
 
 
 DELETE_RETENTION_DAYS = 7

@@ -9,6 +9,7 @@ from core.pronunciation import normalize, strip_accents
 user = st.session_state["user"]
 voice = user.get("voice_pref", "Henri")
 
+ui.back_home()
 st.title("🃏 Drills")
 
 counts = db.card_counts(user["id"])
