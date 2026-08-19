@@ -1,10 +1,12 @@
 """Shared UI helpers: CSS, header with circular avatar, cards, audio buttons."""
 import base64
 import io
+from html import escape
 
 import streamlit as st
 
-from core.config import ROOT, APP_NAME, VOICES, PRICE_NOW, PRICE_ORIGINAL, UPI_VPA
+from core.config import (ROOT, APP_NAME, VOICES, PRICE_NOW, PRICE_ORIGINAL, UPI_VPA,
+                         is_admin)
 from core import db, emailer, tts
 
 
@@ -70,15 +72,23 @@ def profile_menu(user: dict, key: str = "profile_menu"):
     """The avatar menu. A real popover — the old version was static HTML, so it
     looked clickable but did nothing."""
     name = user.get("display_name") or user["username"]
+    email = (user.get("email") or "").strip()
     with st.popover(f"👤 {name}", use_container_width=True):
         st.markdown(
             f'<div style="display:flex;align-items:center;gap:10px;margin-bottom:6px">'
-            f'{_avatar_html(user)}<div><b>{name}</b><br/>'
-            f'<span class="fof-badge">{user.get("level", "A0")}</span> '
+            f'{_avatar_html(user)}<div><b>{escape(name)}</b><br/>'
+            f'<span class="fof-badge">{escape(user.get("level", "A0"))}</span> '
             f'<span style="font-size:0.8rem;color:#6b7280">🔥 {db.streak(user["id"])}-day streak</span>'
             f'</div></div>',
             unsafe_allow_html=True,
         )
+        # Show which account is signed in. Without this the menu only showed a
+        # display name, so it was impossible to tell one logged-in account from
+        # another — including whether you were on the owner account.
+        if email:
+            st.caption(f"✉️ {email}")
+        if is_admin(user):
+            st.caption("👑 Owner account — admin tools visible")
         if user.get("premium"):
             st.caption("⭐ Premium — full curriculum unlocked")
         st.divider()

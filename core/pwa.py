@@ -5,18 +5,35 @@ injected into the parent document from a zero-height component. Streamlit Cloud
 frames the app under /~/+/, while a local run serves it at the root, so the
 manifest URL is probed at runtime rather than hard-coded.
 """
+import json
+
 import streamlit as st
 import streamlit.components.v1 as components
+
+from core.config import APP_URL, apk_url
 
 _HEAD_JS = """
 <script>
 (function () {
-  var doc = window.parent.document;
+  // The browser only reads the manifest of the OUTERMOST document. Streamlit
+  // Cloud nests us two deep (component iframe -> app iframe -> page), so
+  // window.parent is not enough; we have to walk all the way to window.top.
+  // Everything is same-origin, but guard anyway so a local run cannot break.
+  var W;
+  try { W = window.top.document ? window.top : window.parent; }
+  catch (err) { W = window.parent; }
+  var doc = W.document;
+
   if (doc.getElementById('fof-pwa-head')) return;
 
   var marker = doc.createElement('meta');
   marker.id = 'fof-pwa-head';
   doc.head.appendChild(marker);
+
+  function drop(sel) {
+    var old = doc.querySelectorAll(sel);
+    for (var i = 0; i < old.length; i++) { old[i].parentNode.removeChild(old[i]); }
+  }
 
   function tag(name, attrs) {
     var el = doc.createElement(name);
@@ -25,12 +42,19 @@ _HEAD_JS = """
     return el;
   }
 
+  // Streamlit Cloud ships its own manifest ("Streamlit", white, its logo). A
+  // second <link rel=manifest> is ignored, so the existing one must go first
+  // or the installed icon is Streamlit's instead of ours.
+  drop('link[rel="manifest"]');
+  drop('link[rel="apple-touch-icon"]');
+  drop('meta[name="theme-color"]');
+
   // Candidates cover both a local run and the Cloud's /~/+/ frame prefix.
   var bases = ['/app/static/', '/~/+/app/static/'];
   (function probe(i) {
     if (i >= bases.length) return;
     var base = bases[i];
-    fetch(base + 'manifest.json', { method: 'GET' })
+    W.fetch(base + 'manifest.json', { method: 'GET' })
       .then(function (r) { return r.ok ? r.json() : Promise.reject(r.status); })
       .then(function () {
         tag('link', { rel: 'manifest', href: base + 'manifest.json' });
@@ -50,9 +74,9 @@ _HEAD_JS = """
 
   // Chrome only fires this when it considers the app installable; keep it so the
   // native sheet can be opened from our own button.
-  window.parent.addEventListener('beforeinstallprompt', function (e) {
+  W.addEventListener('beforeinstallprompt', function (e) {
     e.preventDefault();
-    window.parent.__fofInstall = e;
+    W.__fofInstall = e;
   });
 })();
 </script>
@@ -71,7 +95,10 @@ _BUTTON_HTML = """
 (function () {
   var btn = document.getElementById('btn');
   var msg = document.getElementById('msg');
-  var W = window.parent;
+  // Match inject_head: the install event lives on the outermost window.
+  var W;
+  try { W = window.top.document ? window.top : window.parent; }
+  catch (err) { W = window.parent; }
   var ua = W.navigator.userAgent;
   var isIOS = /iPad|iPhone|iPod/.test(ua) ||
               (W.navigator.platform === 'MacIntel' && W.navigator.maxTouchPoints > 1);
@@ -114,6 +141,39 @@ _BUTTON_HTML = """
 """
 
 
+_SHARE_HTML = """
+<div style="font-family:system-ui,-apple-system,'Segoe UI',sans-serif">
+  <button id="sh" style="width:100%;padding:0.55rem 1rem;background:#fff;
+      color:#1d4ed8;border:1.5px solid #1d4ed8;border-radius:10px;
+      font-size:0.9rem;font-weight:600;cursor:pointer">
+    Share this app
+  </button>
+  <div id="shmsg" style="font-size:0.82rem;color:#4b5563;margin-top:6px"></div>
+</div>
+<script>
+(function () {
+  var b = document.getElementById('sh'), m = document.getElementById('shmsg');
+  var url = __URL__, text = 'Learn French in 10 minutes a day \\u2014 French on the Fly';
+  b.onclick = function () {
+    // navigator.share must run in the iframe that got the user gesture, and it
+    // only exists on mobile / HTTPS; clipboard is the universal fallback.
+    if (navigator.share) {
+      navigator.share({ title: 'French on the Fly', text: text, url: url })
+        .then(function () { m.innerHTML = '\\u2705 Shared \\u2014 merci !'; })
+        .catch(function () { /* user dismissed the sheet */ });
+    } else if (navigator.clipboard) {
+      navigator.clipboard.writeText(url).then(function () {
+        m.innerHTML = '\\u2705 Link copied \\u2014 paste it anywhere.';
+      });
+    } else {
+      m.innerHTML = url;
+    }
+  };
+})();
+</script>
+"""
+
+
 def inject_head():
     """Add the manifest / icon / theme tags. Safe to call on every page."""
     components.html(_HEAD_JS, height=0)
@@ -121,16 +181,48 @@ def inject_head():
 
 def install_expander():
     """A 'put this on your home screen' card for the sidebar."""
-    with st.expander("📲 Install on your phone"):
-        st.caption("Opens full screen from your home screen, like a normal app.")
-        st.markdown(
-            "**iPhone / iPad — Safari**\n"
-            "1. Tap the **Share** button (□↑) at the bottom.\n"
-            "2. Scroll down and tap **Add to Home Screen**.\n"
-            "3. Tap **Add**.\n\n"
-            "**Android — Chrome**\n"
-            "1. Tap the **⋮** menu, top right.\n"
-            "2. Tap **Add to Home screen** (or **Install app**).\n"
-            "3. Tap **Install**."
-        )
-        components.html(_BUTTON_HTML, height=90)
+    with st.expander("📲 Get the app"):
+        st.caption("Opens full screen from your home screen, like a normal app. "
+                   "Free — no App Store or Play Store needed.")
+
+        tab_install, tab_android, tab_share = st.tabs(["📱 Install", "🤖 Android APK", "🔗 Share"])
+
+        with tab_install:
+            st.markdown(
+                "**iPhone / iPad — Safari**\n"
+                "1. Tap the **Share** button (□↑) at the bottom.\n"
+                "2. Scroll down and tap **Add to Home Screen**.\n"
+                "3. Tap **Add**.\n\n"
+                "**Android — Chrome**\n"
+                "1. Tap the **⋮** menu, top right.\n"
+                "2. Tap **Add to Home screen** (or **Install app**).\n"
+                "3. Tap **Install**."
+            )
+            components.html(_BUTTON_HTML, height=90)
+
+        with tab_android:
+            url = apk_url()
+            if url:
+                st.link_button("⬇️ Download the Android APK", url,
+                               use_container_width=True)
+                st.caption(
+                    "Android blocks installs from outside the Play Store by default. "
+                    "When it warns you, choose **Settings → Allow from this source**, "
+                    "then open the downloaded file again."
+                )
+            else:
+                st.info(
+                    "No APK published yet — the **📱 Install** tab gives you the same "
+                    "full-screen app on Android today, and it updates automatically."
+                )
+            st.caption(
+                "iPhone has no APK equivalent: Apple only allows installs through the "
+                "App Store, so **Add to Home Screen** in Safari is the free route there."
+            )
+
+        with tab_share:
+            components.html(
+                _SHARE_HTML.replace("__URL__", json.dumps(APP_URL)), height=90
+            )
+            st.code(APP_URL, language=None)
+

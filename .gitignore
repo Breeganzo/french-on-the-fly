@@ -9,3 +9,7 @@ __pycache__/
 .venv/
 .hf_readme.md
 .claude/
+
+# generated author reference PDFs (rebuild: python scripts/build_reference_pdf.py)
+reference/
+.DS_Store

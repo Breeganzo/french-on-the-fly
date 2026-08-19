@@ -89,6 +89,27 @@ def is_admin(user: dict | None) -> bool:
     return bool(user and (user.get("email") or "").strip().lower() == get_admin_email())
 
 
+# ---- app distribution ----
+# Public URL learners share and install from.
+APP_URL = "https://french-on-the-fly.streamlit.app/"
+
+
+def apk_url() -> str:
+    """Direct download for the Android APK, or "" when none is published yet.
+
+    Set FOF_APK_URL (env or Streamlit secrets) to a GitHub Releases asset link.
+    Kept out of the code so publishing a new build needs no redeploy.
+    """
+    url = os.environ.get("FOF_APK_URL")
+    if not url:
+        try:
+            import streamlit as st
+            url = st.secrets.get("FOF_APK_URL")
+        except Exception:
+            pass
+    return (url or "").strip()
+
+
 def upi_uri(amount: int | None = None) -> str:
     """UPI deep link with the amount pre-filled — fewer wrong-amount payments."""
     from urllib.parse import quote
