@@ -2,6 +2,7 @@
 import streamlit as st
 
 from core import db, ui
+from core.config import PRICE_NOW, PRICE_ORIGINAL, UPI_VPA
 from core.content import curriculum_index, lesson_by_day, month as month_data
 
 user = st.session_state["user"]
@@ -33,6 +34,82 @@ with col2:
 meta, lesson = lesson_by_day(int(day))
 if not lesson:
     st.warning("No lesson for that day yet.")
+    st.stop()
+
+# ---- access control: free-roam days 1-5, then sequential; day 20+ is premium ----
+access, reason = db.day_access(user, int(day), done)
+if access == "locked":
+    st.info(f"🔒 {reason}", icon="🔒")
+    ui.card("How unlocking works",
+            f"Days 1-{db.FREE_ROAM_DAYS} are open to explore. From day {db.FREE_ROAM_DAYS + 1}, "
+            "finish a day (✅ Mark lesson complete) to unlock the next one. Your current day is "
+            f"<b>day {user['curriculum_day']}</b> — pick it below.", accent="blue")
+    if st.button(f"➡️ Go to my current day ({user['curriculum_day']})", type="primary"):
+        st.query_params["day"] = str(user["curriculum_day"])
+        st.rerun()
+    st.stop()
+elif access == "paywall":
+    st.markdown("### 🌟 You've reached the premium journey")
+    st.markdown(
+        f'<div style="font-size:1.5rem;margin:-6px 0 10px 0">'
+        f'<span style="text-decoration:line-through;color:#9ca3af">₹{PRICE_ORIGINAL}</span> '
+        f'&nbsp;<b style="color:#15803d">₹{PRICE_NOW}</b> '
+        f'<span style="font-size:0.95rem;color:#6b7280">· one time · lifetime access</span></div>',
+        unsafe_allow_html=True,
+    )
+    ui.card(
+        f"Days {db.PREMIUM_FROM_DAY} → {last_day} : the full path to fluency",
+        "Months of structured lessons, workplace French, street French deep-dives, regional "
+        "accents and the final 'project in France' simulation — everything stays unlocked "
+        "forever. No subscription, no renewals.",
+        accent="gold",
+    )
+
+    existing = db.my_payment_request(user["id"])
+    if existing and existing["status"] == "pending":
+        st.info("⏳ Your payment is being verified — you'll get an email with your unlock "
+                "code shortly. You can enter it below as soon as it arrives.")
+    elif existing and existing["status"] == "rejected":
+        st.error(f"We couldn't verify that transaction. {existing['note'] or ''} "
+                 "Please check the reference and submit again.")
+
+    colq, colc = st.columns([1, 1.3])
+    with colq:
+        qr = ui.payment_qr(PRICE_NOW)
+        if qr:
+            st.image(qr, caption=f"Scan & pay ₹{PRICE_NOW} — any UPI app", width=260)
+        st.caption(f"UPI ID: `{UPI_VPA}`")
+    with colc:
+        st.markdown(
+            f"**How it works**\n"
+            f"1. Scan the QR (the ₹{PRICE_NOW} amount is already filled in)\n"
+            "2. Copy the **transaction / UTR ID** from your UPI app\n"
+            "3. Paste it below — we verify and email your personal unlock code\n"
+            "4. Enter the code here and everything opens instantly"
+        )
+        if not (existing and existing["status"] == "pending"):
+            with st.form("pay_claim"):
+                txn = st.text_input("UPI transaction / UTR ID",
+                                    placeholder="e.g. 412345678901")
+                if st.form_submit_button("✅ I've paid — verify me", type="primary",
+                                         use_container_width=True):
+                    ok, msg = db.create_payment_request(user["id"], txn, PRICE_NOW)
+                    (st.success if ok else st.error)(msg)
+                    if ok:
+                        st.rerun()
+
+        st.divider()
+        code_in = st.text_input("Already have an unlock code?",
+                                placeholder="FOF-XXXX-XXXX", key="unlock_in")
+        if st.button("🔓 Unlock premium", type="primary") and code_in:
+            ok, msg = db.redeem_unlock_code(user["id"], code_in)
+            if ok:
+                st.session_state["user"] = db.get_user(user["id"])
+                st.success(msg)
+                st.balloons()
+                st.rerun()
+            else:
+                st.error(msg)
     st.stop()
 
 voice = user.get("voice_pref", "Henri")

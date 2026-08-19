@@ -1,17 +1,19 @@
 """Settings — profile, avatar, voice, Groq key, account."""
 import streamlit as st
 
-from core import db, tts, ui
-from core.config import VOICES, get_groq_key
+from core import db, emailer, tts, ui
+from core.config import (PRICE_NOW, UPI_VPA, VOICES, get_groq_key,
+                         is_admin as _is_admin)
 
 user = st.session_state["user"]
 
 ui.back_home()
 st.title("⚙️ Settings")
 
-tab_profile, tab_voice, tab_ai, tab_account = st.tabs(
-    ["👤 Profile", "🔊 Voice", "🤖 AI key", "🔐 Account"]
-)
+is_admin = _is_admin(user)
+tab_names = ["👤 Profile", "🔊 Voice", "🤖 AI key", "🔐 Account"] + (["👑 Admin"] if is_admin else [])
+tabs = st.tabs(tab_names)
+tab_profile, tab_voice, tab_ai, tab_account = tabs[:4]
 
 # ---------------- profile ----------------
 with tab_profile:
@@ -121,22 +123,105 @@ with tab_account:
     with st.expander("🗑️ Delete account"):
         st.caption(f"Your account and all progress will be kept for {db.DELETE_RETENTION_DAYS} days — "
                    "log back in during that window to restore everything. After that, it's gone forever.")
-        dp = st.text_input("Confirm with your password", type="password", key="del_pw")
-        if st.button("Delete my account", type="secondary") and dp:
-            ok, msg = db.soft_delete_user(user["id"], dp)
-            if ok:
-                st.query_params.clear()
-                st.session_state.clear()
-                st.toast(msg)
-                st.rerun()
+        confirm = st.text_input('Type DELETE to confirm', key="del_confirm")
+        if st.button("Delete my account", type="secondary"):
+            if confirm.strip().upper() != "DELETE":
+                st.error("Type DELETE in the box to confirm.")
             else:
-                st.error(msg)
+                ok, msg = db.soft_delete_user_confirmed(user["id"])
+                if ok:
+                    st.toast(msg)
+                    ui.logout()
+                else:
+                    st.error(msg)
 
     st.divider()
     if st.button("🚪 Log out", type="primary"):
-        st.query_params.clear()
-        st.session_state.clear()
-        st.rerun()
+        ui.logout()
     st.caption("Your data lives in the app's server-side database (never on GitHub): hashed password, "
                "profile, flashcards, streaks and pronunciation history. Export yours any time from the "
                "Progress page.")
+
+# ---------------- admin (owner only) ----------------
+if is_admin:
+    with tabs[4]:
+        st.subheader("👑 Owner dashboard")
+        stats = db.admin_stats()
+        a1, a2, a3, a4 = st.columns(4)
+        ui.stat(a1, stats["total"], "users")
+        ui.stat(a2, stats["premium"], "premium")
+        ui.stat(a3, stats["pending"], "awaiting review")
+        ui.stat(a4, stats["codes_used"], "codes used")
+
+        st.markdown("#### 💰 Payments awaiting review")
+        pend = db.pending_payments()
+        if not pend:
+            st.caption("Nothing to review right now.")
+        for p in pend:
+            with st.container(border=True):
+                st.markdown(f"**{p['display_name']}** · `{p['email']}`  \n"
+                            f"₹{p['amount']} · txn `{p['txn_ref']}` · {p['created_at'][:16]}")
+                st.caption("Check this reference against your UPI app before approving.")
+                b1, b2 = st.columns(2)
+                if b1.button("✅ Approve & email code", key=f"ap_{p['id']}",
+                             type="primary", use_container_width=True):
+                    ok, msg, code = db.approve_payment(p["id"])
+                    if ok:
+                        sent = emailer.send_unlock_code(p["email"], code, p["display_name"])
+                        if sent:
+                            st.success(f"Approved — code emailed to {p['email']}.")
+                        else:
+                            st.warning("Approved, but the email failed. Send this code "
+                                       "manually:")
+                            st.code(code)
+                        st.rerun()
+                    else:
+                        st.error(msg)
+                if b2.button("✖️ Reject", key=f"rj_{p['id']}", use_container_width=True):
+                    db.reject_payment(p["id"], "Transaction could not be verified.")
+                    st.rerun()
+
+        st.markdown("#### 🎟️ Issue a code manually")
+        st.caption("For payments made outside the app. Leave the email blank for an "
+                   "unbound code that anyone can redeem once.")
+        cu = st.text_input("Bind to this user's email (recommended)", key="adm_code_email")
+        if st.button("➕ Generate unlock code"):
+            target = db.find_user(cu.strip()) if cu.strip() else None
+            if cu.strip() and not target:
+                st.error("No account with that email.")
+            else:
+                code = db.generate_unlock_code(target["id"] if target else None)
+                st.code(code)
+                if target and emailer.send_unlock_code(target["email"], code,
+                                                       target["display_name"]):
+                    st.success(f"Emailed to {target['email']}.")
+                else:
+                    st.warning("Copy it now — codes are stored hashed and never shown again.")
+
+        st.markdown("#### 💳 Payment QR")
+        st.caption(f"A QR with ₹{PRICE_NOW} pre-filled is generated automatically from "
+                   f"`{UPI_VPA}`. Upload one only if you want to override it.")
+        cur_qr = db.get_kv("payment_qr")
+        st.image(ui.payment_qr(PRICE_NOW), caption="Currently shown on the paywall", width=200)
+        qr_up = st.file_uploader("Override with your own QR (PNG/JPG)",
+                                 type=["png", "jpg", "jpeg"], key="qr_up")
+        if qr_up is not None and st.button("Save QR"):
+            db.set_kv("payment_qr", qr_up.getvalue())
+            st.success("QR saved — it now appears on the paywall.")
+            st.rerun()
+        if cur_qr and st.button("↩️ Revert to the auto-generated QR"):
+            db.set_kv("payment_qr", None)
+            st.rerun()
+
+        st.markdown("#### 🙋 Manage a user")
+        mu = st.text_input("Username or email", key="adm_user")
+        mc1, mc2 = st.columns(2)
+        if mc1.button("⭐ Grant premium") and mu:
+            st.success(f"{mu} is premium now.") if db.set_premium_any(mu, True) else st.error("User not found.")
+        if mc2.button("Remove premium") and mu:
+            st.success(f"{mu} premium removed.") if db.set_premium_any(mu, False) else st.error("User not found.")
+
+        st.markdown("#### 🧑‍🤝‍🧑 Recent signups")
+        for r in stats["recent"]:
+            st.caption(f"{'⭐' if r['premium'] else '·'} **{r['username']}** ({r['display_name']}) — "
+                       f"{r['level']}, day {r['curriculum_day']}, joined {r['created_at'][:10]}")

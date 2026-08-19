@@ -78,8 +78,8 @@ with right:
     st.markdown("")
     st.subheader("🗺️ The road to fluency")
     if int(user["curriculum_day"]) <= 2 and not done:
-        st.info("🧭 Already know some French? Take the **Placement test** (in the menu) "
-                "to skip ahead to your real level.")
+        st.info("🌱 Everyone starts at day 1 — even if you already know some French. "
+                "The first days move fast, and you'll be caught up in no time.")
     for m in idx:
         month_done = sum(1 for lid in done if m["first_day"] <= _lesson_day(lid) <= m["last_day"])
         pct = month_done / max(1, m["n_lessons"])
