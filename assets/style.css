@@ -39,6 +39,24 @@ header[data-testid="stHeader"] {
     background: transparent;
 }
 
+/* ---- let clicks through the empty header strip ----
+   The toolbar has to keep display:flex so the reopen button survives, but it is
+   a full-width 60px bar at z-index 999990 sitting on top of the app. The profile
+   menu lands right under that seam, so elementFromPoint returned the toolbar and
+   the click never reached the button. Make the empty chrome transparent to the
+   pointer and switch it back on only for the real controls. ---- */
+header[data-testid="stHeader"],
+[data-testid="stToolbar"] {
+    pointer-events: none !important;
+}
+
+header[data-testid="stHeader"] button,
+header[data-testid="stHeader"] a,
+[data-testid="stToolbar"] button,
+[data-testid="stToolbar"] a {
+    pointer-events: auto !important;
+}
+
 /* ---- the sidebar reopen control ----
    Streamlit renders stExpandSidebarButton (a real <button>) in the toolbar only
    while the sidebar is collapsed, and the surrounding toolbar is hidden, so it
