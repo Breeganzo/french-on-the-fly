@@ -3,7 +3,7 @@ from datetime import date
 
 import streamlit as st
 
-from core import db, ui
+from core import db, pwa, ui
 from core.config import DAILY_BLOCKS
 from core.content import curriculum_index, lesson_by_day
 
@@ -32,6 +32,10 @@ ui.stat(c1, f"🔥 {s}", "day streak")
 ui.stat(c2, user["level"], "level (CEFR)")
 ui.stat(c3, f"{len(done)}/{total_lessons}", "lessons done")
 ui.stat(c4, counts["due"], "cards due")
+
+# Daily habit lives or dies on how fast the app opens, so the install prompt sits
+# here rather than only in the sidebar. It hides itself once installed.
+pwa.install_banner()
 
 st.markdown("")
 

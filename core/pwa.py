@@ -174,6 +174,77 @@ _SHARE_HTML = """
 """
 
 
+_BANNER_HTML = """
+<div id="card" style="display:none;font-family:system-ui,-apple-system,'Segoe UI',sans-serif;
+     border:1.5px solid #bfdbfe;background:linear-gradient(180deg,#eff6ff,#f8fbff);
+     border-radius:14px;padding:14px 16px">
+  <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap">
+    <div style="font-size:1.7rem;line-height:1">📲</div>
+    <div style="flex:1;min-width:190px">
+      <div style="font-weight:700;color:#0f2557;font-size:1.02rem">
+        Use it like a real app
+      </div>
+      <div id="sub" style="font-size:0.87rem;color:#475569;margin-top:2px">
+        Add French on the Fly to your home screen — full screen, one tap, works on
+        Android and iPhone. Free, no app store.
+      </div>
+    </div>
+    <button id="go" style="display:none;padding:0.55rem 1.1rem;background:#1d4ed8;
+        color:#fff;border:none;border-radius:10px;font-size:0.92rem;font-weight:600;
+        cursor:pointer;white-space:nowrap">Install now</button>
+  </div>
+</div>
+<script>
+(function () {
+  var card = document.getElementById('card'), go = document.getElementById('go'),
+      sub = document.getElementById('sub');
+  var W;
+  try { W = window.top.document ? window.top : window.parent; }
+  catch (err) { W = window.parent; }
+
+  var ua = W.navigator.userAgent;
+  var isIOS = /iPad|iPhone|iPod/.test(ua) ||
+              (W.navigator.platform === 'MacIntel' && W.navigator.maxTouchPoints > 1);
+  var standalone = (W.matchMedia && W.matchMedia('(display-mode: standalone)').matches)
+                   || W.navigator.standalone === true;
+
+  // Already installed -> stay hidden, the banner would just be noise.
+  if (standalone) return;
+  card.style.display = 'block';
+
+  if (isIOS) {
+    sub.innerHTML = 'In <b>Safari</b>: tap <b>Share</b> (\\u25a1\\u2191) \\u2192 '
+      + '<b>Add to Home Screen</b> \\u2192 <b>Add</b>. Opens full screen, like an app.';
+    return;
+  }
+
+  function arm(e) {
+    go.style.display = 'block';
+    go.onclick = function () {
+      e.prompt();
+      e.userChoice.then(function (c) {
+        if (c.outcome === 'accepted') { card.style.display = 'none'; }
+      });
+    };
+  }
+  if (W.__fofInstall) { arm(W.__fofInstall); }
+  else {
+    sub.innerHTML = 'In <b>Chrome</b>: tap the <b>\\u22ee</b> menu \\u2192 '
+      + '<b>Install app</b> (or <b>Add to Home screen</b>).';
+    W.addEventListener('beforeinstallprompt', function (e) {
+      e.preventDefault(); W.__fofInstall = e; arm(e);
+    });
+  }
+})();
+</script>
+"""
+
+
+def install_banner():
+    """Prominent in-app 'install me' card. Hides itself once the app is installed."""
+    components.html(_BANNER_HTML, height=118)
+
+
 def inject_head():
     """Add the manifest / icon / theme tags. Safe to call on every page."""
     components.html(_HEAD_JS, height=0)

@@ -1,10 +1,11 @@
-"""Build a printable reference PDF of the first N curriculum days.
+"""Build a printable reference PDF of the curriculum.
 
 Reference material for the course author — deliberately NOT wired into the app.
 Renders HTML straight from the lesson JSON (no Markdown step, so pandoc's
 list/`$` quirks can't mangle the French), then prints it with headless Chrome.
 
-    python scripts/build_reference_pdf.py [days] [-o out.pdf]
+    python scripts/build_reference_pdf.py                 # 216-day overview
+    python scripts/build_reference_pdf.py --mode full 30  # full content, days 1-30
 """
 import argparse
 import html
@@ -61,6 +62,27 @@ tr { break-inside: avoid; }
 .speaker { font-weight: 700; color: #1d4ed8; }
 .dlg { margin: 3px 0; padding-left: 10px; border-left: 2px solid #e2e8f0; break-inside: avoid; }
 .dlg .en { color: #64748b; font-size: 9pt; }
+
+/* ---- overview mode ---- */
+.month { page-break-before: always; }
+.month-head { background: #1d4ed8; color: #fff; padding: 7px 12px; border-radius: 7px;
+              margin-bottom: 10px; }
+.month-no { font-size: 8.4pt; letter-spacing: .12em; text-transform: uppercase;
+            opacity: .82; font-weight: 700; }
+.month-title { font-size: 14pt; font-weight: 700; }
+.week-band { font-size: 9.2pt; font-weight: 700; color: #1d4ed8; margin: 11px 0 3px;
+             background: #eff6ff; padding: 3px 9px; border-radius: 5px; break-after: avoid; }
+table.ov { width: 100%; border-collapse: collapse; margin-bottom: 3px; }
+table.ov th { background: #f1f5f9; color: #334155; font-size: 8.2pt; text-align: left;
+              padding: 4px 7px; border: 1px solid #e2e8f0; text-transform: uppercase;
+              letter-spacing: .05em; }
+table.ov td { border: 1px solid #e2e8f0; padding: 4px 7px; font-size: 9pt;
+              vertical-align: top; }
+table.ov td.d { width: 34px; text-align: center; font-weight: 700; color: #1d4ed8; }
+table.ov td.t { font-weight: 600; color: #0f2557; }
+table.ov td.k { width: 62px; color: #64748b; font-size: 8.4pt; }
+table.ov td.c { width: 92px; color: #475569; font-size: 8.2pt; }
+.legend { font-size: 8.6pt; color: #64748b; margin-top: 5px; }
 """
 
 
@@ -177,6 +199,90 @@ def build_html(lessons) -> str:
     return "".join(parts)
 
 
+def contains(ls) -> str:
+    """One-line summary of what a day actually holds."""
+    bits = []
+    if ls.get("grammar"):
+        bits.append("grammar")
+    if ls.get("vocab"):
+        bits.append(f"{len(ls['vocab'])} words")
+    if ls.get("phrases"):
+        bits.append(f"{len(ls['phrases'])} phrases")
+    if ls.get("dialogue"):
+        bits.append("dialogue")
+    if ls.get("culture"):
+        bits.append("culture")
+    if ls.get("checkpoint"):
+        bits.append("checkpoint")
+    return ", ".join(bits)
+
+
+def build_overview_html(lessons) -> str:
+    """A day-by-day map of the whole course: what is taught, when."""
+    days = [l["day"] for l in lessons]
+    months, order = {}, []
+    for ls in lessons:
+        m = ls.get("month") or 0
+        if m not in months:
+            months[m] = []
+            order.append(m)
+        months[m].append(ls)
+
+    parts = [
+        "<!doctype html><html><head><meta charset='utf-8'>",
+        f"<title>French on the Fly — {len(lessons)}-day overview</title>",
+        f"<style>{CSS}</style></head><body>",
+        "<div class='cover-wrap'>",
+        "<h1 class='cover'>French on the Fly</h1>",
+        f"<div class='cover-sub'>Curriculum overview — what is taught on each of "
+        f"the {len(lessons)} days</div>",
+        f"<div class='cover-meta'>Days {min(days)}–{max(days)} · {len(order)} months"
+        f" · author reference copy, not distributed in the app</div>",
+        "</div>",
+    ]
+
+    for m in order:
+        group = months[m]
+        cefrs = sorted({l.get("cefr") for l in group if l.get("cefr")})
+        themes = [l.get("theme") for l in group if l.get("theme")]
+        parts.append("<div class='month'><div class='month-head'>")
+        parts.append(
+            f"<div class='month-no'>Month {m} · days {group[0]['day']}–{group[-1]['day']}"
+            f" · {' / '.join(cefrs)}</div>"
+        )
+        parts.append(f"<div class='month-title'>{esc(themes[0] if themes else '')}</div>")
+        parts.append("</div>")
+
+        weeks, worder = {}, []
+        for ls in group:
+            w = ls.get("week") or 0
+            if w not in weeks:
+                weeks[w] = []
+                worder.append(w)
+            weeks[w].append(ls)
+
+        for w in worder:
+            wk = weeks[w]
+            theme = next((l.get("theme") for l in wk if l.get("theme")), "")
+            parts.append(
+                f"<div class='week-band'>Week {w} — {esc(theme)}</div>"
+                "<table class='ov'><tr><th>Day</th><th>Topic taught</th>"
+                "<th>Type</th><th>Contains</th></tr>"
+            )
+            for ls in wk:
+                parts.append(
+                    f"<tr><td class='d'>{ls['day']}</td>"
+                    f"<td class='t'>{esc(ls.get('title', ''))}</td>"
+                    f"<td class='k'>{esc(ls.get('kind', ''))}</td>"
+                    f"<td class='c'>{esc(contains(ls))}</td></tr>"
+                )
+            parts.append("</table>")
+        parts.append("</div>")
+
+    parts.append("</body></html>")
+    return "".join(parts)
+
+
 def find_chrome() -> str:
     for c in CHROME_CANDIDATES:
         if Path(c).exists():
@@ -189,22 +295,33 @@ def find_chrome() -> str:
 
 def main() -> None:
     ap = argparse.ArgumentParser()
-    ap.add_argument("days", nargs="?", type=int, default=30)
+    ap.add_argument("days", nargs="?", type=int, default=0,
+                    help="how many days to include (default: the whole course)")
+    ap.add_argument("--mode", choices=("overview", "full"), default="overview",
+                    help="overview = one line per day; full = every lesson in detail")
     ap.add_argument("-o", "--out", default=None)
     ap.add_argument("--html-only", action="store_true")
     args = ap.parse_args()
 
     by_day = {l["day"]: l for l in all_lessons() if l.get("day")}
-    lessons = [by_day[d] for d in range(1, args.days + 1) if d in by_day]
-    if not lessons:
+    if not by_day:
         raise SystemExit("No lessons found.")
+    last = args.days or max(by_day)
+    lessons = [by_day[d] for d in range(1, last + 1) if d in by_day]
 
-    out = Path(args.out) if args.out else ROOT / "reference" / f"french-days-1-{args.days}.pdf"
+    if args.out:
+        out = Path(args.out)
+    else:
+        stem = ("overview" if args.mode == "overview" else "full")
+        out = ROOT / "reference" / f"french-{stem}-days-1-{last}.pdf"
     out.parent.mkdir(parents=True, exist_ok=True)
 
+    doc = (build_overview_html(lessons) if args.mode == "overview"
+           else build_html(lessons))
     html_path = Path(tempfile.mkdtemp()) / "reference.html"
-    html_path.write_text(build_html(lessons), encoding="utf-8")
-    print(f"HTML  {html_path}  ({html_path.stat().st_size/1024:.0f} KB, {len(lessons)} days)")
+    html_path.write_text(doc, encoding="utf-8")
+    print(f"HTML  {html_path}  ({html_path.stat().st_size/1024:.0f} KB, "
+          f"{len(lessons)} days, mode={args.mode})")
     if args.html_only:
         return
 
@@ -214,14 +331,11 @@ def main() -> None:
          f"--print-to-pdf={out}", html_path.as_uri()],
         check=True, capture_output=True,
     )
-    size = out.stat().st_size
-    pages = 0
     import re
     data = out.read_bytes()
     counts = [int(m[1]) for m in re.finditer(rb"/Count\s+(\d+)", data)]
-    if counts:
-        pages = max(counts)
-    print(f"PDF   {out}  ({size/1024:.0f} KB, ~{pages} pages)")
+    pages = max(counts) if counts else 0
+    print(f"PDF   {out}  ({len(data)/1024:.0f} KB, ~{pages} pages)")
 
 
 if __name__ == "__main__":
