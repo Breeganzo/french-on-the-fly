@@ -33,7 +33,6 @@ CREATE TABLE IF NOT EXISTS users (
     curriculum_day INTEGER DEFAULT 1,
     created_at TEXT NOT NULL
 );
-CREATE UNIQUE INDEX IF NOT EXISTS idx_users_email ON users(email) WHERE email IS NOT NULL;
 CREATE TABLE IF NOT EXISTS auth_tokens (
     token_hash TEXT PRIMARY KEY,
     user_id INTEGER NOT NULL,
@@ -105,6 +104,9 @@ def init_db():
             c.execute("ALTER TABLE users ADD COLUMN email TEXT COLLATE NOCASE")
         if "recovery_hash" not in cols:
             c.execute("ALTER TABLE users ADD COLUMN recovery_hash TEXT")
+        # index must come AFTER the migration so the column always exists
+        c.execute("CREATE UNIQUE INDEX IF NOT EXISTS idx_users_email"
+                  " ON users(email) WHERE email IS NOT NULL")
 
 
 # ---------------- auth ----------------
