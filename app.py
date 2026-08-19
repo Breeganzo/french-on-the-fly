@@ -37,10 +37,11 @@ def login_screen():
     )
     _, mid, _ = st.columns([1, 1.2, 1])
     with mid:
-        tab_in, tab_up = st.tabs(["Se connecter · Log in", "S'inscrire · Sign up"])
+        tab_in, tab_up, tab_rst = st.tabs(
+            ["Se connecter · Log in", "S'inscrire · Sign up", "🔑 Reset password"])
 
         with tab_in:
-            u = st.text_input("Username", key="li_user")
+            u = st.text_input("Username or email", key="li_user")
             p = st.text_input("Password", type="password", key="li_pass")
             remember = st.checkbox("Remember me on this device", value=True)
             if st.button("Log in", type="primary", use_container_width=True):
@@ -51,27 +52,44 @@ def login_screen():
                         st.query_params["t"] = db.issue_token(user["id"])
                     st.rerun()
                 else:
-                    st.error("Wrong username or password.")
+                    st.error("Wrong username/email or password.")
 
         with tab_up:
             nu = st.text_input("Choose a username", key="su_user")
+            ne = st.text_input("Email (used to log in & reset password)", key="su_email")
             nd = st.text_input("Display name (shown in the app)", key="su_name")
             np_ = st.text_input("Choose a password (6+ chars)", type="password", key="su_pass")
             photo = st.file_uploader(
                 "Profile photo (optional)", type=["png", "jpg", "jpeg", "webp"], key="su_photo"
             )
             if st.button("Create my account", type="primary", use_container_width=True):
-                ok, msg = db.create_user(nu, np_, nd)
+                ok, msg, recovery = db.create_user(nu, np_, nd, ne)
                 if ok:
                     user = db.verify_user(nu, np_)
                     if photo is not None:
                         avatar = ui.process_avatar(photo)
                         if avatar:
                             db.update_user(user["id"], avatar=avatar)
+                    st.session_state.new_recovery_code = recovery
                     st.session_state.user_id = user["id"]
                     st.query_params["t"] = db.issue_token(user["id"])
-                    st.success(msg)
                     st.rerun()
+                else:
+                    st.error(msg)
+
+        with tab_rst:
+            st.caption("Lost your password? Use the recovery code you were given at sign-up "
+                       "(or the latest one from Settings → Account).")
+            ri = st.text_input("Username or email", key="rst_user")
+            rc = st.text_input("Recovery code (XXXX-XXXX-XXXX)", key="rst_code")
+            rp = st.text_input("New password (6+ chars)", type="password", key="rst_pass")
+            if st.button("Reset my password", type="primary", use_container_width=True):
+                ok, msg, new_code = db.reset_password(ri, rc, rp)
+                if ok:
+                    st.success(msg)
+                    st.code(new_code)
+                    st.warning("⚠️ Save this new recovery code somewhere safe — the old one no longer works. "
+                               "Then log in with your new password.")
                 else:
                     st.error(msg)
 
@@ -93,6 +111,16 @@ if not user:
     st.rerun()
 
 st.session_state["user"] = user
+
+# one-time display of the recovery code right after signup
+if st.session_state.get("new_recovery_code"):
+    st.warning("🔑 **Your password recovery code — save it now** (screenshot or write it down). "
+               "It's the ONLY way to reset a forgotten password, and it won't be shown again:")
+    st.code(st.session_state.new_recovery_code)
+    if st.button("✅ I saved it — continue"):
+        del st.session_state["new_recovery_code"]
+        st.rerun()
+    st.stop()
 
 # ---------------- navigation ----------------
 

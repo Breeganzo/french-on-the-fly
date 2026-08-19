@@ -21,9 +21,11 @@ SCHEMA = """
 CREATE TABLE IF NOT EXISTS users (
     id INTEGER PRIMARY KEY AUTOINCREMENT,
     username TEXT UNIQUE NOT NULL COLLATE NOCASE,
+    email TEXT COLLATE NOCASE,
     display_name TEXT NOT NULL,
     pw_salt TEXT NOT NULL,
     pw_hash TEXT NOT NULL,
+    recovery_hash TEXT,
     avatar BLOB,
     voice_pref TEXT DEFAULT 'Henri',
     speech_rate TEXT DEFAULT '+0%',
@@ -31,6 +33,7 @@ CREATE TABLE IF NOT EXISTS users (
     curriculum_day INTEGER DEFAULT 1,
     created_at TEXT NOT NULL
 );
+CREATE UNIQUE INDEX IF NOT EXISTS idx_users_email ON users(email) WHERE email IS NOT NULL;
 CREATE TABLE IF NOT EXISTS auth_tokens (
     token_hash TEXT PRIMARY KEY,
     user_id INTEGER NOT NULL,
@@ -96,6 +99,12 @@ def conn():
 def init_db():
     with conn() as c:
         c.executescript(SCHEMA)
+        # migrate pre-existing databases that lack the newer columns
+        cols = {r["name"] for r in c.execute("PRAGMA table_info(users)")}
+        if "email" not in cols:
+            c.execute("ALTER TABLE users ADD COLUMN email TEXT COLLATE NOCASE")
+        if "recovery_hash" not in cols:
+            c.execute("ALTER TABLE users ADD COLUMN recovery_hash TEXT")
 
 
 # ---------------- auth ----------------
@@ -105,31 +114,111 @@ def _hash_pw(password: str, salt: str) -> str:
     return dk.hex()
 
 
-def create_user(username: str, password: str, display_name: str | None = None) -> tuple[bool, str]:
+def _new_recovery_code() -> str:
+    raw = secrets.token_hex(6).upper()
+    return f"{raw[:4]}-{raw[4:8]}-{raw[8:12]}"
+
+
+EMAIL_RE = __import__("re").compile(r"^[^@\s]+@[^@\s]+\.[^@\s]+$")
+
+
+def create_user(username: str, password: str, display_name: str | None = None,
+                email: str | None = None):
+    """Returns (ok, message, recovery_code|None)."""
     username = username.strip()
+    email = (email or "").strip().lower() or None
     if not (3 <= len(username) <= 24) or not username.replace("_", "").replace(".", "").isalnum():
-        return False, "Username must be 3-24 letters/numbers (._ allowed)."
+        return False, "Username must be 3-24 letters/numbers (._ allowed).", None
+    if email and not EMAIL_RE.match(email):
+        return False, "That email address doesn't look valid.", None
     if len(password) < 6:
-        return False, "Password must be at least 6 characters."
+        return False, "Password must be at least 6 characters.", None
     salt = secrets.token_hex(16)
+    recovery = _new_recovery_code()
     try:
         with conn() as c:
             c.execute(
-                "INSERT INTO users (username, display_name, pw_salt, pw_hash, created_at) VALUES (?,?,?,?,?)",
-                (username, (display_name or username).strip()[:40], salt,
-                 _hash_pw(password, salt), datetime.utcnow().isoformat()),
+                "INSERT INTO users (username, email, display_name, pw_salt, pw_hash, recovery_hash, created_at)"
+                " VALUES (?,?,?,?,?,?,?)",
+                (username, email, (display_name or username).strip()[:40], salt,
+                 _hash_pw(password, salt), _hash_pw(recovery, salt), datetime.utcnow().isoformat()),
             )
-        return True, "Account created — bienvenue !"
+        return True, "Account created — bienvenue !", recovery
     except sqlite3.IntegrityError:
-        return False, "That username is taken."
+        return False, "That username or email is already registered.", None
 
 
-def verify_user(username: str, password: str):
+def find_user(identifier: str):
+    """Look up by username OR email."""
+    ident = identifier.strip()
     with conn() as c:
-        row = c.execute("SELECT * FROM users WHERE username = ?", (username.strip(),)).fetchone()
+        row = c.execute(
+            "SELECT * FROM users WHERE username = ? OR email = ?", (ident, ident.lower())
+        ).fetchone()
+    return dict(row) if row else None
+
+
+def verify_user(identifier: str, password: str):
+    row = find_user(identifier)
     if row and hmac.compare_digest(row["pw_hash"], _hash_pw(password, row["pw_salt"])):
-        return dict(row)
+        return row
     return None
+
+
+def reset_password(identifier: str, recovery_code: str, new_password: str):
+    """Reset a forgotten password using the recovery code. Returns (ok, msg, new_code|None)."""
+    if len(new_password) < 6:
+        return False, "New password must be at least 6 characters.", None
+    row = find_user(identifier)
+    code = recovery_code.strip().upper().replace(" ", "")
+    if not row or not row.get("recovery_hash") or not hmac.compare_digest(
+            row["recovery_hash"], _hash_pw(code, row["pw_salt"])):
+        return False, "Account or recovery code doesn't match.", None
+    salt = secrets.token_hex(16)
+    new_code = _new_recovery_code()
+    with conn() as c:
+        c.execute("UPDATE users SET pw_salt=?, pw_hash=?, recovery_hash=? WHERE id=?",
+                  (salt, _hash_pw(new_password, salt), _hash_pw(new_code, salt), row["id"]))
+        c.execute("DELETE FROM auth_tokens WHERE user_id=?", (row["id"],))  # log out old sessions
+    return True, "Password reset ! Here is your NEW recovery code — save it.", new_code
+
+
+def change_password(user_id: int, current_pw: str, new_pw: str):
+    """Returns (ok, error_msg_or_new_recovery_code)."""
+    if len(new_pw) < 6:
+        return False, "New password must be at least 6 characters."
+    user = get_user(user_id)
+    if not user or not hmac.compare_digest(user["pw_hash"], _hash_pw(current_pw, user["pw_salt"])):
+        return False, "Current password is incorrect."
+    salt = secrets.token_hex(16)
+    new_code = _new_recovery_code()
+    with conn() as c:
+        c.execute("UPDATE users SET pw_salt=?, pw_hash=?, recovery_hash=? WHERE id=?",
+                  (salt, _hash_pw(new_pw, salt), _hash_pw(new_code, salt), user_id))
+    return True, new_code
+
+
+def regenerate_recovery_code(user_id: int) -> str | None:
+    user = get_user(user_id)
+    if not user:
+        return None
+    code = _new_recovery_code()
+    with conn() as c:
+        c.execute("UPDATE users SET recovery_hash=? WHERE id=?",
+                  (_hash_pw(code, user["pw_salt"]), user_id))
+    return code
+
+
+def update_email(user_id: int, email: str):
+    email = email.strip().lower()
+    if email and not EMAIL_RE.match(email):
+        return False, "That email address doesn't look valid."
+    try:
+        with conn() as c:
+            c.execute("UPDATE users SET email=? WHERE id=?", (email or None, user_id))
+        return True, "Email updated."
+    except sqlite3.IntegrityError:
+        return False, "That email is already used by another account."
 
 
 def get_user(user_id: int):

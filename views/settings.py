@@ -81,10 +81,41 @@ with tab_ai:
 with tab_account:
     st.subheader("Account")
     st.markdown(f"Username: **{user['username']}** · Member since {user['created_at'][:10]}")
+
+    with st.expander("📧 Email (for login & recovery)"):
+        cur_email = user.get("email") or ""
+        new_email = st.text_input("Email address", value=cur_email, key="acc_email")
+        if st.button("Save email") and new_email != cur_email:
+            ok, msg = db.update_email(user["id"], new_email)
+            (st.success if ok else st.error)(msg)
+            if ok:
+                st.session_state["user"] = db.get_user(user["id"])
+
+    with st.expander("🔒 Change password"):
+        cp = st.text_input("Current password", type="password", key="acc_cur")
+        npw = st.text_input("New password (6+ chars)", type="password", key="acc_new")
+        if st.button("Change password", type="primary") and cp and npw:
+            ok, out = db.change_password(user["id"], cp, npw)
+            if ok:
+                st.success("Password changed ! Here is your NEW recovery code — save it "
+                           "(the old one is now invalid):")
+                st.code(out)
+            else:
+                st.error(out)
+
+    with st.expander("🔑 Recovery code"):
+        st.caption("The recovery code is the only way to reset a forgotten password. "
+                   "Generate a fresh one any time — the old one stops working.")
+        if st.button("Generate new recovery code"):
+            code = db.regenerate_recovery_code(user["id"])
+            st.code(code)
+            st.warning("Save it now — it won't be shown again.")
+
+    st.divider()
     if st.button("🚪 Log out", type="primary"):
         st.query_params.clear()
         st.session_state.clear()
         st.rerun()
-    st.divider()
-    st.caption("Your data lives in this app's private database: profile, flashcards, streaks and "
-               "pronunciation history. Export it any time from the Progress page.")
+    st.caption("Your data lives in the app's server-side database (never on GitHub): hashed password, "
+               "profile, flashcards, streaks and pronunciation history. Export yours any time from the "
+               "Progress page.")

@@ -2,7 +2,7 @@
 
 ## Getting started
 
-1. **Create an account** — username + password. Add a profile photo if you like (it shows as a small circle in the header). Tick "Remember me" to stay logged in on your device.
+1. **Create an account** — username, email and password. You'll be shown a one-time **recovery code (XXXX-XXXX-XXXX)** — save it: it's the only way to reset a forgotten password (Reset password tab on the login screen). You can log in with either your username or email. Add a profile photo if you like (it shows as a small circle in the header). Tick "Remember me" to stay logged in on your device. Change your password or generate a new recovery code anytime in ⚙️ Settings → Account.
 2. **Pick your voice** in ⚙️ Settings → Voice: Henri or Rémy (male), Denise or Vivienne (female). Preview each. This voice becomes your partner everywhere.
 3. If the app doesn't have a shared AI key, add your own **free Groq key** in ⚙️ Settings → AI key (console.groq.com, takes a minute).
 
