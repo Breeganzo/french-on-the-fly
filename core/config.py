@@ -62,6 +62,41 @@ DAILY_BLOCKS = [
 ]
 
 
+# ---- pricing (one-time lifetime unlock) ----
+PRICE_ORIGINAL = 1999      # struck-through "real" price, INR
+PRICE_NOW = 499            # launch offer, INR
+CURRENCY = "INR"
+
+# ---- payment destination (UPI) ----
+UPI_VPA = "9108615757@ptaxis"
+UPI_PAYEE_NAME = "Anthony Breeganzo T"
+UPI_NOTE = "French on the Fly lifetime"
+
+
+def get_admin_email() -> str:
+    """The account that sees the Admin panel (payments, unlock codes, users)."""
+    mail = os.environ.get("FOF_ADMIN")
+    if not mail:
+        try:
+            import streamlit as st
+            mail = st.secrets.get("FOF_ADMIN")
+        except Exception:
+            pass
+    return (mail or "anthonybreeganzo02@gmail.com").strip().lower()
+
+
+def is_admin(user: dict | None) -> bool:
+    return bool(user and (user.get("email") or "").strip().lower() == get_admin_email())
+
+
+def upi_uri(amount: int | None = None) -> str:
+    """UPI deep link with the amount pre-filled — fewer wrong-amount payments."""
+    from urllib.parse import quote
+    amt = PRICE_NOW if amount is None else amount
+    return (f"upi://pay?pa={quote(UPI_VPA)}&pn={quote(UPI_PAYEE_NAME)}"
+            f"&am={amt}&cu={CURRENCY}&tn={quote(UPI_NOTE)}")
+
+
 def get_groq_key() -> str | None:
     """Resolve Groq API key: user's own key (session) > env / secrets."""
     try:

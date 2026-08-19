@@ -52,3 +52,18 @@ def send_otp(to: str, code: str) -> bool:
         "It expires in 10 minutes. If you didn't try to log in, you can ignore this email.\n\n"
         "À bientôt,\nFrench on the Fly",
     )
+
+
+def send_unlock_code(to: str, code: str, name: str = "") -> bool:
+    hello = f"Bonjour {name} !" if name else "Bonjour !"
+    return send(
+        to,
+        "Your French on the Fly unlock code 🎉",
+        f"{hello}\n\nPayment confirmed — merci beaucoup !\n\n"
+        f"Your personal unlock code is: {code}\n\n"
+        "Open the app, go to Learn, and enter it on the premium screen. That opens every "
+        "day of the 9-month curriculum, for life.\n\n"
+        "This code is tied to your account, so it only works when you're logged in with "
+        "this email address.\n\n"
+        "Bon courage — on se parle bientôt !\nFrench on the Fly",
+    )

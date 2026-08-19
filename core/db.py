@@ -44,6 +44,27 @@ CREATE TABLE IF NOT EXISTS otp_codes (
     expires_at REAL NOT NULL,
     attempts INTEGER DEFAULT 0
 );
+CREATE TABLE IF NOT EXISTS kv (
+    k TEXT PRIMARY KEY,
+    v BLOB
+);
+CREATE TABLE IF NOT EXISTS unlock_codes (
+    code_hash TEXT PRIMARY KEY,
+    created_at TEXT NOT NULL,
+    used_by INTEGER,
+    used_at TEXT,
+    issued_to INTEGER              -- bound to one account: sharing the code is useless
+);
+CREATE TABLE IF NOT EXISTS payment_requests (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    user_id INTEGER NOT NULL,
+    txn_ref TEXT NOT NULL,           -- UPI transaction / UTR id typed by the learner
+    amount INTEGER NOT NULL,
+    status TEXT NOT NULL DEFAULT 'pending',   -- pending | approved | rejected
+    created_at TEXT NOT NULL,
+    decided_at TEXT,
+    note TEXT
+);
 CREATE TABLE IF NOT EXISTS activity (
     id INTEGER PRIMARY KEY AUTOINCREMENT,
     user_id INTEGER NOT NULL,
@@ -114,6 +135,11 @@ def _init_schema():
             c.execute("ALTER TABLE users ADD COLUMN deleted_at TEXT")
         if "theme" not in cols:
             c.execute("ALTER TABLE users ADD COLUMN theme TEXT DEFAULT 'light'")
+        if "premium" not in cols:
+            c.execute("ALTER TABLE users ADD COLUMN premium INTEGER DEFAULT 0")
+        ucols = {r["name"] for r in c.execute("PRAGMA table_info(unlock_codes)")}
+        if ucols and "issued_to" not in ucols:
+            c.execute("ALTER TABLE unlock_codes ADD COLUMN issued_to INTEGER")
         # index must come AFTER the migration so the column always exists
         c.execute("CREATE UNIQUE INDEX IF NOT EXISTS idx_users_email"
                   " ON users(email) WHERE email IS NOT NULL")
@@ -175,6 +201,39 @@ def create_user(username: str, password: str, display_name: str | None = None,
         return True, "Account created — bienvenue !", recovery
     except sqlite3.IntegrityError:
         return False, "That username or email is already registered.", None
+
+
+def _username_from_email(email: str) -> str:
+    """Derive a free, valid username from an email local part."""
+    base = "".join(ch for ch in email.split("@")[0].lower()
+                   if ch.isalnum() or ch in "._") or "learner"
+    base = base[:20].strip("._") or "learner"
+    if len(base) < 3:
+        base = f"{base}fof"
+    with conn() as c:
+        candidate, n = base, 1
+        while c.execute("SELECT 1 FROM users WHERE username=?", (candidate,)).fetchone():
+            suffix = str(n)
+            candidate = f"{base[:24 - len(suffix)]}{suffix}"
+            n += 1
+    return candidate
+
+
+def find_or_create_by_email(email: str, display_name: str | None = None):
+    """Passwordless entry point: returns (user, is_new, error). A random password is
+    stored so the legacy password columns stay valid, but nobody ever uses it."""
+    email = (email or "").strip().lower()
+    if not EMAIL_RE.match(email):
+        return None, False, "That email address doesn't look valid."
+    existing = find_user(email)
+    if existing:
+        return existing, False, None
+    username = _username_from_email(email)
+    ok, msg, _ = create_user(username, secrets.token_urlsafe(24),
+                             (display_name or "").strip() or username, email)
+    if not ok:
+        return None, False, msg
+    return find_user(email), True, None
 
 
 def find_user(identifier: str):
@@ -284,6 +343,17 @@ def soft_delete_user(user_id: int, password: str):
     user = get_user(user_id)
     if not user or not hmac.compare_digest(user["pw_hash"], _hash_pw(password, user["pw_salt"])):
         return False, "Password is incorrect."
+    return _do_soft_delete(user_id)
+
+
+def soft_delete_user_confirmed(user_id: int):
+    """Passwordless deletion — the UI gates this behind typing DELETE."""
+    if not get_user(user_id):
+        return False, "Account not found."
+    return _do_soft_delete(user_id)
+
+
+def _do_soft_delete(user_id: int):
     with conn() as c:
         c.execute("UPDATE users SET deleted_at=? WHERE id=?",
                   (datetime.utcnow().isoformat(), user_id))
@@ -364,6 +434,23 @@ def redeem_token(token: str):
         if not row or row["expires_at"] < time.time():
             return None
     return get_user(row["user_id"])
+
+
+def revoke_token(token: str):
+    """Kill one device token server-side. Logout MUST do this — clearing the
+    cookie from JS is not enough, because the browser still sends the old cookie
+    on the rerun that immediately follows, which would log the user straight
+    back in."""
+    if not token:
+        return
+    h = hashlib.sha256(token.encode()).hexdigest()
+    with conn() as c:
+        c.execute("DELETE FROM auth_tokens WHERE token_hash = ?", (h,))
+
+
+def purge_expired_tokens():
+    with conn() as c:
+        c.execute("DELETE FROM auth_tokens WHERE expires_at < ?", (time.time(),))
 
 
 # ---------------- activity / streaks ----------------
@@ -571,6 +658,171 @@ def import_progress(user_id: int, payload: str) -> tuple[bool, str]:
             c.execute("UPDATE users SET curriculum_day=?, level=? WHERE id=?",
                       (prof["curriculum_day"], prof.get("level", "A0"), user_id))
     return True, f"Imported {n} cards and lesson history."
+
+
+# ---------------- premium / content gating ----------------
+
+FREE_ROAM_DAYS = 5        # days 1-5 are open to everyone, any order
+PREMIUM_FROM_DAY = 20     # day 20 onwards requires premium
+
+
+def lesson_day_of(lesson_id: str) -> int:
+    """'w07d3' -> absolute curriculum day."""
+    try:
+        return (int(lesson_id[1:3]) - 1) * 6 + int(lesson_id[4])
+    except Exception:
+        return -1
+
+
+def day_access(user: dict, day: int, completed: set[str]) -> tuple[str, str]:
+    """Access status for a curriculum day: ('ok'|'locked'|'paywall', reason)."""
+    if day >= PREMIUM_FROM_DAY and not user.get("premium"):
+        return "paywall", f"Days {PREMIUM_FROM_DAY}+ are premium content."
+    if day <= FREE_ROAM_DAYS or day <= int(user.get("curriculum_day", 1)):
+        return "ok", ""
+    done_days = {lesson_day_of(lid) for lid in completed}
+    if day - 1 in done_days:
+        return "ok", ""
+    return "locked", f"Finish day {day - 1} first — one step at a time, c'est la méthode !"
+
+
+def set_kv(key: str, value: bytes):
+    with conn() as c:
+        c.execute("INSERT OR REPLACE INTO kv (k, v) VALUES (?,?)", (key, value))
+
+
+def get_kv(key: str) -> bytes | None:
+    with conn() as c:
+        row = c.execute("SELECT v FROM kv WHERE k=?", (key,)).fetchone()
+    return row["v"] if row else None
+
+
+def generate_unlock_code(user_id: int | None = None) -> str:
+    """Create a one-time unlock code. If user_id is given the code is *bound* to
+    that account, so forwarding it to a friend does nothing."""
+    raw = secrets.token_hex(6).upper()
+    code = f"FOF-{raw[:4]}-{raw[4:8]}"
+    with conn() as c:
+        c.execute("INSERT INTO unlock_codes (code_hash, created_at, issued_to) VALUES (?,?,?)",
+                  (hashlib.sha256(code.encode()).hexdigest(),
+                   datetime.utcnow().isoformat(), user_id))
+    return code
+
+
+def redeem_unlock_code(user_id: int, code: str) -> tuple[bool, str]:
+    h = hashlib.sha256(code.strip().upper().encode()).hexdigest()
+    with conn() as c:
+        row = c.execute("SELECT * FROM unlock_codes WHERE code_hash=?", (h,)).fetchone()
+        if not row:
+            return False, "That code isn't valid — check for typos (format: FOF-XXXX-XXXX)."
+        if row["used_by"]:
+            return False, "That code has already been used."
+        if row["issued_to"] and row["issued_to"] != user_id:
+            return False, ("This code belongs to a different account. Codes are tied to the "
+                           "email that paid — log in with that account, or buy your own.")
+        c.execute("UPDATE unlock_codes SET used_by=?, used_at=? WHERE code_hash=?",
+                  (user_id, datetime.utcnow().isoformat(), h))
+        c.execute("UPDATE users SET premium=1 WHERE id=?", (user_id,))
+    return True, "Premium unlocked — the full 9-month journey is yours ! 🎉"
+
+
+# ---------------- payment requests (learner claims → owner approves) ----------------
+
+def create_payment_request(user_id: int, txn_ref: str, amount: int) -> tuple[bool, str]:
+    txn_ref = txn_ref.strip()
+    if len(txn_ref) < 6:
+        return False, "That doesn't look like a transaction ID — copy it from your UPI app."
+    with conn() as c:
+        dup = c.execute("SELECT id FROM payment_requests WHERE txn_ref=? AND status!='rejected'",
+                        (txn_ref,)).fetchone()
+        if dup:
+            return False, "That transaction ID has already been submitted."
+        pending = c.execute(
+            "SELECT id FROM payment_requests WHERE user_id=? AND status='pending'",
+            (user_id,)).fetchone()
+        if pending:
+            return False, "You already have a request awaiting review — hang tight !"
+        c.execute("INSERT INTO payment_requests (user_id, txn_ref, amount, created_at)"
+                  " VALUES (?,?,?,?)",
+                  (user_id, txn_ref, amount, datetime.utcnow().isoformat()))
+    return True, "Received ! We'll verify and email your unlock code shortly."
+
+
+def my_payment_request(user_id: int) -> dict | None:
+    with conn() as c:
+        row = c.execute("SELECT * FROM payment_requests WHERE user_id=?"
+                        " ORDER BY id DESC LIMIT 1", (user_id,)).fetchone()
+    return dict(row) if row else None
+
+
+def pending_payments() -> list[dict]:
+    with conn() as c:
+        rows = c.execute(
+            "SELECT p.*, u.username, u.email, u.display_name FROM payment_requests p"
+            " JOIN users u ON u.id = p.user_id"
+            " WHERE p.status='pending' ORDER BY p.id ASC").fetchall()
+    return [dict(r) for r in rows]
+
+
+def approve_payment(request_id: int) -> tuple[bool, str, str | None]:
+    """Grant premium + mint a code bound to the payer. Single entry point so a real
+    payment gateway can call exactly this later. Returns (ok, message, code)."""
+    with conn() as c:
+        row = c.execute("SELECT * FROM payment_requests WHERE id=?", (request_id,)).fetchone()
+        if not row:
+            return False, "Request not found.", None
+        if row["status"] != "pending":
+            return False, f"Already {row['status']}.", None
+        uid = row["user_id"]
+    code = generate_unlock_code(uid)
+    with conn() as c:
+        c.execute("UPDATE payment_requests SET status='approved', decided_at=? WHERE id=?",
+                  (datetime.utcnow().isoformat(), request_id))
+        c.execute("UPDATE users SET premium=1 WHERE id=?", (uid,))
+    return True, "Approved — premium granted.", code
+
+
+def reject_payment(request_id: int, note: str = "") -> bool:
+    with conn() as c:
+        cur = c.execute("UPDATE payment_requests SET status='rejected', decided_at=?, note=?"
+                        " WHERE id=? AND status='pending'",
+                        (datetime.utcnow().isoformat(), note, request_id))
+        return cur.rowcount > 0
+
+
+def set_premium(username: str, flag: bool) -> bool:
+    with conn() as c:
+        cur = c.execute("UPDATE users SET premium=? WHERE username=?",
+                        (1 if flag else 0, username.strip()))
+        return cur.rowcount > 0
+
+
+def set_premium_any(identifier: str, flag: bool) -> bool:
+    """Grant/revoke premium by username OR email."""
+    row = find_user(identifier)
+    if not row:
+        return False
+    with conn() as c:
+        c.execute("UPDATE users SET premium=? WHERE id=?", (1 if flag else 0, row["id"]))
+    return True
+
+
+def admin_stats() -> dict:
+    with conn() as c:
+        total = c.execute("SELECT COUNT(*) n FROM users WHERE deleted_at IS NULL").fetchone()["n"]
+        prem = c.execute("SELECT COUNT(*) n FROM users WHERE premium=1").fetchone()["n"]
+        codes_unused = c.execute(
+            "SELECT COUNT(*) n FROM unlock_codes WHERE used_by IS NULL").fetchone()["n"]
+        codes_used = c.execute(
+            "SELECT COUNT(*) n FROM unlock_codes WHERE used_by IS NOT NULL").fetchone()["n"]
+        pending = c.execute(
+            "SELECT COUNT(*) n FROM payment_requests WHERE status='pending'").fetchone()["n"]
+        recent = c.execute(
+            "SELECT username, display_name, email, level, curriculum_day, premium, created_at "
+            "FROM users WHERE deleted_at IS NULL ORDER BY id DESC LIMIT 20").fetchall()
+    return {"total": total, "premium": prem, "codes_unused": codes_unused,
+            "codes_used": codes_used, "pending": pending,
+            "recent": [dict(r) for r in recent]}
 
 
 # ---------------- Hugging Face backup (optional) ----------------
