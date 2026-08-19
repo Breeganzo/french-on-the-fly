@@ -1,0 +1,58 @@
+{
+  "week": 21,
+  "month": 6,
+  "cefr": "B1",
+  "theme": "Necessity & desires",
+  "title": "Bend the verb: your first subjunctive",
+  "grammar": {
+    "title": "Le subjonctif présent — il faut que, je veux que, avant que",
+    "explain": "French uses a special verb form, the subjunctive, after expressions of necessity and desire: 'il faut que' (I/you have to), 'je veux que' (I want you to), and 'avant que' (before). To build it, take the 'ils' form of the present, drop -ent, and add -e, -es, -e, -ions, -iez, -ent — for most verbs it sounds just like the normal present. The ones you actually hear differ are the irregulars: 'que je sois' (être), 'que j'aie' (avoir), 'que j'aille' (aller), 'que je fasse' (faire), 'que je puisse' (pouvoir). Don't overthink it: learn whole chunks like 'il faut que j'y aille' and the grammar takes care of itself.",
+    "examples": [
+      {"fr": "Il faut que je parte avant six heures.", "en": "I have to leave before six."},
+      {"fr": "Je veux que tu viennes à la soirée.", "en": "I want you to come to the party."},
+      {"fr": "Il faut qu'on soit à l'heure demain.", "en": "We have to be on time tomorrow."},
+      {"fr": "Elle veut que je fasse les courses.", "en": "She wants me to do the shopping."},
+      {"fr": "Préviens-moi avant que les invités arrivent.", "en": "Let me know before the guests arrive."}
+    ]
+  },
+  "vocab": [
+    {"fr": "un besoin", "en": "a need"},
+    {"fr": "une envie", "en": "a desire, an urge"},
+    {"fr": "un souhait", "en": "a wish"},
+    {"fr": "une obligation", "en": "an obligation"},
+    {"fr": "la nécessité", "en": "necessity"},
+    {"fr": "exiger", "en": "to demand"},
+    {"fr": "souhaiter", "en": "to wish, to hope for"},
+    {"fr": "il faut", "en": "it's necessary, you have to"},
+    {"fr": "il vaut mieux", "en": "it's better (to)"},
+    {"fr": "avant que", "en": "before (+ subjunctive)"},
+    {"fr": "pour que", "en": "so that (+ subjunctive)"},
+    {"fr": "bien que", "en": "although (+ subjunctive)"},
+    {"fr": "à condition que", "en": "provided that (+ subjunctive)"},
+    {"fr": "indispensable", "en": "essential, indispensable"}
+  ],
+  "phrases": [
+    {"fr": "Il faut que j'y aille.", "en": "I've gotta go."},
+    {"fr": "Faut que je te dise un truc.", "en": "I've gotta tell you something."},
+    {"fr": "Je veux pas que tu te vexes, mais...", "en": "I don't want you to take this the wrong way, but..."},
+    {"fr": "Il faudrait qu'on se voie plus souvent.", "en": "We really should see each other more often."},
+    {"fr": "Avant que j'oublie...", "en": "Before I forget..."},
+    {"fr": "Il vaut mieux qu'on parte tôt.", "en": "We'd better leave early."},
+    {"fr": "Faut pas que ça se sache.", "en": "This can't get out."}
+  ],
+  "dialogue": {
+    "title": "Operation surprise party",
+    "lines": [
+      {"who": "Camille", "fr": "Hugo, faut que je te parle. C'est important.", "en": "Hugo, I need to talk to you. It's important."},
+      {"who": "Hugo", "fr": "Bah vas-y, tu me fais peur, là.", "en": "Well go on, you're scaring me now."},
+      {"who": "Camille", "fr": "C'est l'anniv de Léa samedi. Je veux qu'on lui organise une surprise.", "en": "It's Léa's birthday on Saturday. I want us to throw her a surprise party."},
+      {"who": "Hugo", "fr": "Ah ouais, carrément ! Mais faut pas qu'elle soit au courant, hein.", "en": "Oh yeah, totally! But she can't find out, okay."},
+      {"who": "Camille", "fr": "Justement. Il faut que tu l'occupes samedi aprèm, avant que tout le monde arrive.", "en": "Exactly. I need you to keep her busy Saturday afternoon, before everyone gets there."},
+      {"who": "Hugo", "fr": "Chais pas trop... Elle va se douter d'un truc si je l'invite comme ça, d'un coup.", "en": "I dunno... She'll suspect something if I just invite her out of nowhere."},
+      {"who": "Camille", "fr": "Mais non, propose-lui un ciné. Et il faut que tu sois convaincant !", "en": "No she won't — suggest a movie. And you've gotta be convincing!"},
+      {"who": "Hugo", "fr": "Bon, ok. Mais du coup, je veux que tu me gardes une part de gâteau.", "en": "Fine, okay. But then I want you to save me a slice of cake."}
+    ]
+  },
+  "culture": "The subjunctive isn't fancy book French — it's everywhere in daily speech, and 'il faut que j'y aille' is the classic polite way to exit any French conversation. Getting these chunks right makes you sound instantly more native.",
+  "scenario_hint": "Roleplay organizing a surprise party with a friend: assign tasks with 'il faut que tu...' and express what you want with 'je veux que...'."
+}

@@ -1,0 +1,58 @@
+{
+  "week": 2,
+  "month": 1,
+  "cefr": "A0-A1",
+  "theme": "Introducing yourself",
+  "title": "Who are you? Name, work, numbers",
+  "grammar": {
+    "title": "Avoir (to have) + numbers 0-69",
+    "explain": "Avoir gives your age ('j'ai 30 ans' — in French you HAVE years, you aren't them), what you own, and later builds the past tense. Learn 'j'ai, tu as, il a, on a, vous avez' by ear. Numbers 0-69 are regular; drill them until phone numbers stop being scary — the French read phone numbers in pairs (06 12 34...).",
+    "examples": [
+      {"fr": "J'ai trente-deux ans.", "en": "I'm 32 years old."},
+      {"fr": "Tu as des questions ?", "en": "Do you have questions?"},
+      {"fr": "Elle a un chat.", "en": "She has a cat."},
+      {"fr": "On a le temps.", "en": "We have time."},
+      {"fr": "Vous avez raison.", "en": "You're right. (lit. 'you have reason')"}
+    ]
+  },
+  "vocab": [
+    {"fr": "je m'appelle...", "en": "my name is..."},
+    {"fr": "le prénom", "en": "first name"},
+    {"fr": "le travail", "en": "work / job"},
+    {"fr": "un(e) informaticien(ne)", "en": "IT specialist"},
+    {"fr": "un(e) collègue", "en": "colleague"},
+    {"fr": "l'entreprise", "en": "company"},
+    {"fr": "indien / indienne", "en": "Indian (m/f)"},
+    {"fr": "la ville", "en": "city"},
+    {"fr": "le pays", "en": "country"},
+    {"fr": "parler", "en": "to speak"},
+    {"fr": "un peu", "en": "a little"},
+    {"fr": "l'anglais / le français", "en": "English / French"},
+    {"fr": "habiter", "en": "to live (somewhere)"},
+    {"fr": "enchanté(e)", "en": "nice to meet you"}
+  ],
+  "phrases": [
+    {"fr": "Je m'appelle Anthony, et toi ?", "en": "My name is Anthony, and you?"},
+    {"fr": "Je viens d'Inde.", "en": "I come from India."},
+    {"fr": "Je travaille dans l'informatique.", "en": "I work in IT."},
+    {"fr": "J'habite à Bangalore.", "en": "I live in Bangalore."},
+    {"fr": "Je parle un peu français.", "en": "I speak a little French."},
+    {"fr": "J'apprends le français depuis un mois.", "en": "I've been learning French for a month."},
+    {"fr": "Enchanté !", "en": "Nice to meet you!"}
+  ],
+  "dialogue": {
+    "title": "Meeting a new colleague",
+    "lines": [
+      {"who": "Léa", "fr": "Bonjour ! Moi c'est Léa. Et vous ?", "en": "Hello! I'm Léa. And you?"},
+      {"who": "Anthony", "fr": "Enchanté, je m'appelle Anthony.", "en": "Nice to meet you, my name is Anthony."},
+      {"who": "Léa", "fr": "Vous venez d'où, Anthony ?", "en": "Where are you from, Anthony?"},
+      {"who": "Anthony", "fr": "Je viens d'Inde. Je travaille dans l'informatique.", "en": "I'm from India. I work in IT."},
+      {"who": "Léa", "fr": "Ah super ! Et vous parlez déjà bien français !", "en": "Oh great! And you already speak good French!"},
+      {"who": "Anthony", "fr": "Merci, je parle un peu. J'apprends tous les jours.", "en": "Thanks, I speak a little. I'm learning every day."},
+      {"who": "Léa", "fr": "Bah c'est génial, ça. Bienvenue dans l'équipe !", "en": "Well that's great. Welcome to the team!"},
+      {"who": "Anthony", "fr": "Merci beaucoup, Léa !", "en": "Thank you very much, Léa!"}
+    ]
+  },
+  "culture": "French colleagues shake hands the first time each day; close colleagues may do 'la bise' (cheek kisses). Watch what others do and follow — and introducing yourself with just your first name is normal at work.",
+  "scenario_hint": "In Talk, roleplay meeting a colleague: introduce yourself, your country, your job, and ask them two questions back."
+}

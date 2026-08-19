@@ -1,0 +1,58 @@
+{
+  "week": 13,
+  "month": 4,
+  "cefr": "A2",
+  "theme": "Imparfait introduction — childhood memories & how things used to be",
+  "title": "When I Was Little: Memories in the Imparfait",
+  "grammar": {
+    "title": "L'imparfait",
+    "explain": "The imparfait is the tense of « used to » and « was/were »: it paints how things were, not what happened. To form it, take the nous form of the present, drop -ons, and add -ais, -ais, -ait, -ions, -iez, -aient: nous jouons → je jouais, tu jouais, on jouait. The only irregular stem is être: j'étais, c'était. Use it for past habits (on jouait dehors tous les soirs), descriptions (il faisait beau, j'avais sept ans) and background states. This week, keep it simple: whenever English says « used to » or « was ...-ing », French says imparfait.",
+    "examples": [
+      {"fr": "Quand j'étais petit, j'habitais à la campagne.", "en": "When I was little, I lived in the countryside."},
+      {"fr": "On jouait dehors tous les soirs.", "en": "We used to play outside every evening."},
+      {"fr": "Ma grand-mère faisait des crêpes le dimanche.", "en": "My grandmother would make crêpes on Sundays."},
+      {"fr": "Il y avait moins de voitures à l'époque.", "en": "There were fewer cars back then."},
+      {"fr": "Tu regardais quoi comme dessins animés ?", "en": "What cartoons did you use to watch?"}
+    ]
+  },
+  "vocab": [
+    {"fr": "l'enfance", "en": "childhood"},
+    {"fr": "un souvenir", "en": "a memory"},
+    {"fr": "à l'époque", "en": "back then"},
+    {"fr": "avant", "en": "before, in the old days"},
+    {"fr": "une école", "en": "a school"},
+    {"fr": "la récré", "en": "recess, break time"},
+    {"fr": "un jouet", "en": "a toy"},
+    {"fr": "un dessin animé", "en": "a cartoon"},
+    {"fr": "les grands-parents", "en": "grandparents"},
+    {"fr": "la campagne", "en": "the countryside"},
+    {"fr": "un quartier", "en": "a neighborhood"},
+    {"fr": "jouer", "en": "to play"},
+    {"fr": "habiter", "en": "to live (somewhere)"},
+    {"fr": "se souvenir de", "en": "to remember"}
+  ],
+  "phrases": [
+    {"fr": "Quand j'étais petit...", "en": "When I was little..."},
+    {"fr": "C'était le bon temps.", "en": "Those were the days."},
+    {"fr": "Tu te rappelles ?", "en": "Do you remember?"},
+    {"fr": "On faisait ça tout le temps.", "en": "We used to do that all the time."},
+    {"fr": "Ça me rappelle mon enfance.", "en": "That reminds me of my childhood."},
+    {"fr": "Avant, c'était pas comme ça.", "en": "It wasn't like that before."},
+    {"fr": "Qu'est-ce qu'on rigolait !", "en": "We used to laugh so much!"}
+  ],
+  "dialogue": {
+    "title": "Old photos",
+    "lines": [
+      {"who": "Paul", "fr": "Regarde cette photo ! C'est toi, là, avec les couettes ?", "en": "Look at this photo! Is that you there, with the pigtails?"},
+      {"who": "Nadia", "fr": "Oui ! J'avais sept ans. On habitait encore à Marseille.", "en": "Yes! I was seven. We still lived in Marseille."},
+      {"who": "Paul", "fr": "T'étais trop mignonne. Et c'est qui, le monsieur derrière ?", "en": "You were so cute. And who's the man in the back?"},
+      {"who": "Nadia", "fr": "Mon grand-père. Tous les étés, il nous emmenait à la plage.", "en": "My grandfather. Every summer, he'd take us to the beach."},
+      {"who": "Paul", "fr": "La chance ! Moi, en fait, je passais mes vacances chez ma tante, à la campagne.", "en": "Lucky you! Me, I actually spent my vacations at my aunt's, in the countryside."},
+      {"who": "Nadia", "fr": "C'était bien ?", "en": "Was it nice?"},
+      {"who": "Paul", "fr": "Bah, y'avait pas la télé, du coup on jouait dehors toute la journée.", "en": "Well, there was no TV, so we played outside all day long."},
+      {"who": "Nadia", "fr": "Franchement, c'était le bon temps, non ?", "en": "Honestly, those were the days, weren't they?"}
+    ]
+  },
+  "culture": "Nostalgia for « les grandes vacances » — the two-month summer break — runs deep in France; many adults still measure their childhood in summers spent at their grandparents' place.",
+  "scenario_hint": "Share three childhood memories: where you lived, what you used to play, and a family habit you loved."
+}

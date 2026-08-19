@@ -1,0 +1,14 @@
+[
+  {"a": "vin", "a_en": "wine", "b": "vent", "b_en": "wind", "tip": "in = nasal 'ah~' with spread lips; an = deeper nasal 'ah~' with open jaw. Wine vs wind can ruin a picnic."},
+  {"a": "dessus", "a_en": "on top", "b": "dessous", "b_en": "underneath", "tip": "u vs ou — opposite meanings! French U: say 'ee' and round your lips. OU is a plain 'oo'."},
+  {"a": "rue", "a_en": "street", "b": "roue", "b_en": "wheel", "tip": "Same U vs OU trap. 'La rue' is where you walk; 'la roue' is what rolls on it."},
+  {"a": "bon", "a_en": "good", "b": "bonne", "b_en": "good (feminine)", "tip": "bon = nasal, no N sound. bonne = real N and the O opens. Nasal disappears when the consonant is pronounced."},
+  {"a": "poisson", "a_en": "fish", "b": "poison", "b_en": "poison", "tip": "Double S = hissing 's'; single S between vowels = 'z'. Order the fish, not the poison."},
+  {"a": "cheveux", "a_en": "hair", "b": "chevaux", "b_en": "horses", "tip": "eu (closed, like 'uh' with rounded lips) vs au (oh). 'J'ai lavé mes chevaux' means you washed your horses."},
+  {"a": "je bois", "a_en": "I drink", "b": "je vois", "b_en": "I see", "tip": "B vs V matters in French — V is teeth on lip with buzz. Boire ≠ voir."},
+  {"a": "tu", "a_en": "you", "b": "tout", "b_en": "all/everything", "tip": "The famous U/OU again in the two most common words. 'Tu' with the tight rounded U."},
+  {"a": "les", "a_en": "the (plural)", "b": "lait", "b_en": "milk", "tip": "é (closed, lips slightly smiling) vs è/ai (open, jaw drops). Subtle but real: lay vs leh."},
+  {"a": "jeune", "a_en": "young", "b": "jaune", "b_en": "yellow", "tip": "eu vs au. 'Un homme jaune' is a yellow man. Round lips forward for 'jeune'."},
+  {"a": "attendre", "a_en": "to wait", "b": "entendre", "b_en": "to hear", "tip": "a-TAH~dre vs ah~-TAH~dre — only the first vowel differs (a vs nasal en). Context saves you; ears save you faster."},
+  {"a": "au-dessus du pont", "a_en": "above the bridge", "b": "au-dessous du pont", "b_en": "under the bridge", "tip": "Full-phrase workout for u/ou — where exactly is your hotel?"}
+]

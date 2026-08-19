@@ -1,0 +1,58 @@
+{
+  "week": 27,
+  "month": 7,
+  "cefr": "B1",
+  "theme": "Describing richly",
+  "title": "Qui, que, dont, où: painting pictures with words",
+  "grammar": {
+    "title": "Les pronoms relatifs — qui, que, dont, où",
+    "explain": "Relative pronouns let you glue two ideas into one rich sentence instead of speaking in choppy bursts. Use 'qui' when the person or thing is the subject of what follows: 'le café qui fait les meilleurs croissants'. Use 'que' when it's the object: 'le film que j'ai vu'. 'Dont' replaces anything built with 'de' — 'la fille dont je t'ai parlé' (the girl I told you about, from 'parler de'). 'Où' covers places and, surprisingly, times: 'le village où j'ai grandi', 'le jour où on s'est rencontrés'.",
+    "examples": [
+      {"fr": "C'est le café qui fait les meilleurs croissants du quartier.", "en": "It's the café that makes the best croissants in the neighborhood."},
+      {"fr": "Le film que j'ai vu hier était génial.", "en": "The movie I saw yesterday was great."},
+      {"fr": "C'est la fille dont je t'ai parlé.", "en": "That's the girl I told you about."},
+      {"fr": "Le village où j'ai grandi est tout petit.", "en": "The village where I grew up is tiny."},
+      {"fr": "Je me souviens du jour où on s'est rencontrés.", "en": "I remember the day we met."}
+    ]
+  },
+  "vocab": [
+    {"fr": "un endroit", "en": "a place, a spot"},
+    {"fr": "un quartier", "en": "a neighborhood"},
+    {"fr": "une ambiance", "en": "an atmosphere, a vibe"},
+    {"fr": "un souvenir", "en": "a memory"},
+    {"fr": "un voisin / une voisine", "en": "a neighbor"},
+    {"fr": "un inconnu / une inconnue", "en": "a stranger"},
+    {"fr": "accueillant / accueillante", "en": "welcoming"},
+    {"fr": "chaleureux / chaleureuse", "en": "warm (person, place)"},
+    {"fr": "animé / animée", "en": "lively, bustling"},
+    {"fr": "paisible", "en": "peaceful, quiet"},
+    {"fr": "bruyant / bruyante", "en": "noisy"},
+    {"fr": "se souvenir de", "en": "to remember"},
+    {"fr": "décrire", "en": "to describe"},
+    {"fr": "ressembler à", "en": "to look like, to resemble"}
+  ],
+  "phrases": [
+    {"fr": "C'est un endroit que j'adore.", "en": "It's a place I love."},
+    {"fr": "C'est le genre de personne qui écoute vraiment.", "en": "She's/he's the kind of person who really listens."},
+    {"fr": "Tu vois ce que je veux dire ?", "en": "You know what I mean?"},
+    {"fr": "C'est exactement ce dont j'avais besoin.", "en": "That's exactly what I needed."},
+    {"fr": "C'est là où on allait avant.", "en": "That's where we used to go."},
+    {"fr": "Y'a un truc qui me chiffonne.", "en": "There's something bugging me."},
+    {"fr": "C'est celui dont tout le monde parle.", "en": "It's the one everyone's talking about."}
+  ],
+  "dialogue": {
+    "title": "The dream apartment",
+    "lines": [
+      {"who": "Élodie", "fr": "Marc ! J'ai trouvé l'appart de mes rêves. Celui dont je te parlais !", "en": "Marc! I found my dream apartment. The one I was telling you about!"},
+      {"who": "Marc", "fr": "Celui qui donne sur le parc ? Sérieux ?", "en": "The one overlooking the park? Seriously?"},
+      {"who": "Élodie", "fr": "Ouais ! Y'a une cuisine qui est immense, et un balcon où tu peux manger dehors.", "en": "Yeah! There's a kitchen that's huge, and a balcony where you can eat outside."},
+      {"who": "Marc", "fr": "Et le quartier ? C'est pas celui que tu trouvais trop bruyant ?", "en": "And the neighborhood? Isn't it the one you thought was too noisy?"},
+      {"who": "Élodie", "fr": "Non, ça c'était l'autre. Là, c'est une rue où y'a que des petits commerces.", "en": "No, that was the other one. This is a street with nothing but little shops."},
+      {"who": "Marc", "fr": "Et le proprio, c'est quelqu'un de sérieux ?", "en": "And the landlord, someone reliable?"},
+      {"who": "Élodie", "fr": "C'est une dame adorable qui habite juste au-dessus. Le genre de proprio dont tout le monde rêve.", "en": "She's a lovely lady who lives right upstairs. The kind of landlord everyone dreams of."},
+      {"who": "Marc", "fr": "Bon bah, c'est quand, la crémaillère ? C'est tout ce qui m'intéresse, moi.", "en": "Well then, when's the housewarming? That's all I care about."}
+    ]
+  },
+  "culture": "The French are deeply attached to their 'quartier' — the bakery, the market, the corner café — and describing where you live often says as much about you as your job does. When you move in, you 'pendez la crémaillère': the housewarming party, named after the pot hook of old fireplaces.",
+  "scenario_hint": "Describe your dream apartment and neighborhood to a friend in rich detail, weaving in qui, que, dont and où."
+}

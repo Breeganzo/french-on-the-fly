@@ -1,0 +1,58 @@
+{
+  "week": 32,
+  "month": 8,
+  "cefr": "B1-B2",
+  "theme": "Idioms & imagery",
+  "title": "Rabbits, cats and cockroaches: idioms you can't live without",
+  "grammar": {
+    "title": "Making idioms fit — frozen pronouns 'en' and 'y'",
+    "explain": "Many French idioms come with a pronoun welded on: 'en' in 's'en faire' (to worry), 'en avoir marre' (to be fed up), 'en faire tout un fromage', and 'y' in 'y arriver' (to manage). The rule: conjugate the verb normally, but never drop the frozen pronoun — 'j'en ai marre', 't'en fais pas', 'on y arrive'. Idioms with a direct object slot take the person where you'd expect: 'poser un lapin à quelqu'un' becomes 'elle m'a posé un lapin'. Learn each idiom as a complete chunk with its pronouns in place, and conjugation stops being scary.",
+    "examples": [
+      {"fr": "T'en fais pas, ça va aller.", "en": "Don't worry about it, it'll be fine."},
+      {"fr": "J'en ai marre de ce dossier.", "en": "I'm fed up with this file."},
+      {"fr": "Elle m'a posé un lapin hier soir.", "en": "She stood me up last night."},
+      {"fr": "On n'y arrivera jamais à ce rythme.", "en": "We'll never manage at this pace."},
+      {"fr": "Il en fait toujours tout un fromage.", "en": "He always makes a huge deal out of everything."}
+    ]
+  },
+  "vocab": [
+    {"fr": "poser un lapin à quelqu'un", "en": "to stand someone up (lit. 'to put a rabbit on someone')"},
+    {"fr": "avoir le cafard", "en": "to feel down, have the blues (lit. 'to have the cockroach')"},
+    {"fr": "coûter un bras", "en": "to cost an arm and a leg (lit. 'to cost an arm')"},
+    {"fr": "donner sa langue au chat", "en": "to give up guessing (lit. 'to give one's tongue to the cat')"},
+    {"fr": "avoir un poil dans la main", "en": "to be bone idle (lit. 'to have a hair in one's hand')"},
+    {"fr": "raconter des salades", "en": "to spin tales, talk nonsense (lit. 'to tell salads')"},
+    {"fr": "tomber dans les pommes", "en": "to faint (lit. 'to fall into the apples')"},
+    {"fr": "mettre son grain de sel", "en": "to stick one's oar in (lit. 'to add one's grain of salt')"},
+    {"fr": "avoir d'autres chats à fouetter", "en": "to have bigger fish to fry (lit. 'to have other cats to whip')"},
+    {"fr": "casser les pieds à quelqu'un", "en": "to get on someone's nerves (lit. 'to break someone's feet')"},
+    {"fr": "être au bout du rouleau", "en": "to be at the end of one's rope (lit. 'at the end of the roll')"},
+    {"fr": "faire la grasse matinée", "en": "to sleep in (lit. 'to do the fat morning')"},
+    {"fr": "en faire tout un fromage", "en": "to make a mountain out of a molehill (lit. 'to make a whole cheese of it')"},
+    {"fr": "passer une nuit blanche", "en": "to pull an all-nighter (lit. 'to spend a white night')"}
+  ],
+  "phrases": [
+    {"fr": "Laisse tomber, il a d'autres chats à fouetter.", "en": "Drop it, he's got bigger fish to fry."},
+    {"fr": "Je donne ma langue au chat, c'est quoi la réponse ?", "en": "I give up — what's the answer?"},
+    {"fr": "Arrête de me raconter des salades.", "en": "Stop feeding me nonsense."},
+    {"fr": "Ça m'a coûté un bras, ce billet d'avion.", "en": "That plane ticket cost me an arm and a leg."},
+    {"fr": "J'ai le cafard depuis dimanche soir.", "en": "I've had the blues since Sunday evening."},
+    {"fr": "Il commence à me casser les pieds avec ses mails.", "en": "He's starting to get on my nerves with his emails."},
+    {"fr": "J'ai fait la grasse mat' jusqu'à midi, le bonheur.", "en": "I slept in till noon — pure bliss."}
+  ],
+  "dialogue": {
+    "title": "Théo's very rough Monday",
+    "lines": [
+      {"who": "Inès", "fr": "Bah alors, t'as une tête de déterré ! Ça va pas ?", "en": "Whoa, you look like death warmed up! You okay?"},
+      {"who": "Théo", "fr": "J'ai passé une nuit blanche. Le rapport pour ce matin, tu vois le genre.", "en": "I pulled an all-nighter. The report due this morning — you know the drill."},
+      {"who": "Inès", "fr": "Encore ? T'es au bout du rouleau, toi. Faut lever le pied.", "en": "Again? You're at the end of your rope. You need to ease off."},
+      {"who": "Théo", "fr": "Et c'est pas tout : Camille m'a posé un lapin samedi soir.", "en": "And that's not all: Camille stood me up on Saturday night."},
+      {"who": "Inès", "fr": "Non ! Du coup t'as le cafard, c'est ça ?", "en": "No! So that's why you've got the blues, right?"},
+      {"who": "Théo", "fr": "Un peu. En plus elle m'a raconté des salades, genre panne de voiture...", "en": "A bit. Plus she fed me some nonsense, like her car broke down..."},
+      {"who": "Inès", "fr": "Bon, n'en fais pas tout un fromage. Ce week-end : grasse matinée obligatoire.", "en": "Okay, don't make a mountain out of it. This weekend: mandatory sleep-in."},
+      {"who": "Théo", "fr": "T'as raison. Et si elle rappelle, j'aurai d'autres chats à fouetter.", "en": "You're right. And if she calls back, I'll have bigger fish to fry."}
+    ]
+  },
+  "culture": "French idioms lean heavily on food and animals — cheese, salads, cats, rabbits — a window into what the culture holds dear. Dropping one well-placed idiom ('je donne ma langue au chat !') earns you instant credit with natives, but stick to the classics: an obscure or slightly-off idiom sounds stranger than plain French.",
+  "scenario_hint": "Roleplay telling a friend about your terrible week, working at least four idioms in naturally while they guess what each one means."
+}

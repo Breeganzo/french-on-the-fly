@@ -1,0 +1,58 @@
+{
+  "week": 25,
+  "month": 7,
+  "cefr": "B1",
+  "theme": "Polite requests & advice",
+  "title": "Would you, could you: the conditional",
+  "grammar": {
+    "title": "Le conditionnel présent — politesse, conseils, hypothèses",
+    "explain": "The conditional is your politeness and advice machine. Build it from the future stem (usually the infinitive) plus the imparfait endings: 'je voudrais', 'tu devrais', 'on pourrait', 'ça serait'. Use 'je voudrais' instead of 'je veux' for any request to a stranger — it's the difference between 'I want' and 'I'd like'. Use 'tu devrais' to give advice, 'on pourrait' to suggest plans, and 'ça serait bien' to float ideas without pressure. It also softens refusals and daydreams: 'j'aurais bien aimé, mais...' (I would've loved to, but...).",
+    "examples": [
+      {"fr": "Je voudrais un café, s'il vous plaît.", "en": "I'd like a coffee, please."},
+      {"fr": "Tu devrais te reposer un peu.", "en": "You should rest a bit."},
+      {"fr": "Ça serait bien qu'on parte tôt.", "en": "It'd be good if we left early."},
+      {"fr": "On pourrait aller à la plage ce week-end.", "en": "We could go to the beach this weekend."},
+      {"fr": "À ta place, je dirais oui.", "en": "If I were you, I'd say yes."}
+    ]
+  },
+  "vocab": [
+    {"fr": "un conseil", "en": "a piece of advice"},
+    {"fr": "une suggestion", "en": "a suggestion"},
+    {"fr": "une demande", "en": "a request"},
+    {"fr": "une hypothèse", "en": "a hypothesis, a what-if"},
+    {"fr": "poli / polie", "en": "polite"},
+    {"fr": "proposer", "en": "to suggest, to offer"},
+    {"fr": "conseiller", "en": "to advise"},
+    {"fr": "déranger", "en": "to bother, to disturb"},
+    {"fr": "oser", "en": "to dare"},
+    {"fr": "rêver", "en": "to dream"},
+    {"fr": "éventuellement", "en": "possibly, potentially"},
+    {"fr": "volontiers", "en": "gladly, with pleasure"},
+    {"fr": "au cas où", "en": "just in case"},
+    {"fr": "à ta place", "en": "if I were you, in your shoes"}
+  ],
+  "phrases": [
+    {"fr": "Je voudrais un renseignement, s'il vous plaît.", "en": "I'd like some information, please."},
+    {"fr": "Tu pourrais me filer un coup de main ?", "en": "Could you give me a hand? (informal)"},
+    {"fr": "Ça te dirait d'aller boire un verre ?", "en": "How about going for a drink?"},
+    {"fr": "Tu devrais laisser tomber.", "en": "You should let it go."},
+    {"fr": "Ça serait top !", "en": "That'd be awesome!"},
+    {"fr": "J'aurais bien aimé, mais je peux pas.", "en": "I would've loved to, but I can't."},
+    {"fr": "Ce serait pas de refus.", "en": "I wouldn't say no to that."}
+  ],
+  "dialogue": {
+    "title": "Asking for a raise (with backup)",
+    "lines": [
+      {"who": "Antoine", "fr": "Chloé, t'aurais deux minutes ? J'aurais besoin d'un conseil.", "en": "Chloé, got two minutes? I could use some advice."},
+      {"who": "Chloé", "fr": "Bah vas-y, je t'écoute.", "en": "Sure, go ahead, I'm listening."},
+      {"who": "Antoine", "fr": "Je voudrais demander une augmentation, mais j'ose pas trop.", "en": "I'd like to ask for a raise, but I don't quite dare."},
+      {"who": "Chloé", "fr": "Tu devrais foncer ! Ça fait deux ans que t'as rien eu.", "en": "You should go for it! It's been two years since you got anything."},
+      {"who": "Antoine", "fr": "Ouais... Et je dirais quoi, concrètement ?", "en": "Yeah... And what would I actually say?"},
+      {"who": "Chloé", "fr": "À ta place, je listerais tout ce que t'as fait cette année.", "en": "If I were you, I'd list everything you've done this year."},
+      {"who": "Antoine", "fr": "Pas bête. Et si elle dit non, je fais quoi ?", "en": "Not a bad idea. And if she says no, what do I do?"},
+      {"who": "Chloé", "fr": "Bah tu pourrais négocier du télétravail. Ce serait déjà pas mal, non ?", "en": "Well, you could negotiate some remote days. That'd already be something, right?"}
+    ]
+  },
+  "culture": "In French shops and cafés, 'Bonjour' followed by 'je voudrais...' is the baseline of politeness — walking up and saying 'je veux un café' sounds abrupt, almost childish. The conditional is social lubricant: the more you soften, the smoother the interaction.",
+  "scenario_hint": "Roleplay asking your boss for a raise, then politely ordering and requesting things around town, using the conditional throughout."
+}

@@ -1,0 +1,58 @@
+{
+  "week": 34,
+  "month": 9,
+  "cefr": "B2",
+  "theme": "News, culture & society",
+  "title": "Talking about the world like a local",
+  "grammar": {
+    "title": "Nuance and concession — certes... mais, bien que, avoir beau",
+    "explain": "To discuss the news like an adult, French gives you concession tools: 'certes... mais' concedes a point before countering it ('Certes c'est cher, mais...'), and 'd'un côté... de l'autre' weighs two sides. 'Bien que' means 'although' and takes the subjunctive ('bien que je comprenne'), while 'malgré' does the same job before a noun ('malgré les grèves'). The most French of all is 'avoir beau' + infinitive: 'on a beau critiquer' means 'no matter how much we criticize'. Sprinkle these in and your opinions instantly sound considered rather than blunt.",
+    "examples": [
+      {"fr": "Certes, c'est cher, mais ça change tout.", "en": "Sure, it's expensive, but it changes everything."},
+      {"fr": "Bien que je comprenne l'idée, je reste sceptique.", "en": "Although I understand the idea, I remain skeptical."},
+      {"fr": "D'un côté, ça crée des emplois ; de l'autre, ça pollue.", "en": "On the one hand it creates jobs; on the other, it pollutes."},
+      {"fr": "On a beau critiquer les réseaux sociaux, tout le monde y est.", "en": "Criticize social media all you like, everyone's on it."},
+      {"fr": "Malgré les grèves, la réforme est passée.", "en": "Despite the strikes, the reform went through."}
+    ]
+  },
+  "vocab": [
+    {"fr": "l'actualité (l'actu)", "en": "the news, current events"},
+    {"fr": "un fait divers", "en": "a minor news story (crime, accident)"},
+    {"fr": "une grève", "en": "a strike"},
+    {"fr": "une manif", "en": "a protest, a demo (short for 'manifestation')"},
+    {"fr": "un débat de société", "en": "a societal debate"},
+    {"fr": "un sondage", "en": "an opinion poll"},
+    {"fr": "une polémique", "en": "a controversy"},
+    {"fr": "les réseaux sociaux", "en": "social media"},
+    {"fr": "une réforme", "en": "a reform"},
+    {"fr": "le pouvoir d'achat", "en": "purchasing power (a French obsession in the news)"},
+    {"fr": "le réchauffement climatique", "en": "global warming"},
+    {"fr": "la une", "en": "the front page"},
+    {"fr": "les gros titres", "en": "the headlines"},
+    {"fr": "s'informer", "en": "to keep oneself informed"}
+  ],
+  "phrases": [
+    {"fr": "T'as suivi l'actu, ce week-end ?", "en": "Did you follow the news this weekend?"},
+    {"fr": "C'est un sujet qui divise, ça.", "en": "Now that's a divisive topic."},
+    {"fr": "Franchement, ça dépend d'où on se place.", "en": "Honestly, it depends where you stand."},
+    {"fr": "Je dis pas le contraire, mais quand même.", "en": "I'm not saying otherwise, but still."},
+    {"fr": "Faut nuancer, c'est pas tout noir ou tout blanc.", "en": "You have to nuance it — it's not all black and white."},
+    {"fr": "On en parle beaucoup en ce moment.", "en": "There's a lot of talk about it at the moment."},
+    {"fr": "Chacun voit midi à sa porte.", "en": "Everyone sees it from their own doorstep."}
+  ],
+  "dialogue": {
+    "title": "Coffee-machine debate: the four-day week",
+    "lines": [
+      {"who": "Paul", "fr": "T'as vu ? Encore un sondage sur la semaine de quatre jours à la une.", "en": "Did you see? Another poll about the four-day week on the front page."},
+      {"who": "Nadia", "fr": "Ouais, et alors ? Moi, je signe tout de suite, hein.", "en": "Yeah, so? I'd sign up right now, I'm telling you."},
+      {"who": "Paul", "fr": "Certes, c'est tentant, mais qui fait le boulot le vendredi ?", "en": "Sure, it's tempting, but who does the work on Friday?"},
+      {"who": "Nadia", "fr": "Bah, le même boulot en quatre jours. Des boîtes l'ont testé, ça marche.", "en": "Well, the same work in four days. Companies have tested it — it works."},
+      {"who": "Paul", "fr": "D'un côté je veux bien te croire, de l'autre j'imagine mal ça chez nous.", "en": "On the one hand I'm willing to believe you, on the other I can't quite picture it here."},
+      {"who": "Nadia", "fr": "T'as beau dire, y'a dix ans, le télétravail aussi paraissait impossible.", "en": "Say what you like — ten years ago remote work seemed impossible too."},
+      {"who": "Paul", "fr": "Pas faux. Bien que ça me coûte de l'admettre, t'as marqué un point.", "en": "Fair point. Although it pains me to admit it, you've scored one there."},
+      {"who": "Nadia", "fr": "Bref, rendez-vous dans cinq ans. Je te parie un resto que ça arrive.", "en": "Anyway, see you in five years. I bet you a restaurant dinner it happens."}
+    ]
+  },
+  "culture": "Debating the news is practically a national sport in France — at dinner, disagreeing about politics or society isn't rude, it's expected, and staying silent can even read as having nothing to say. What earns respect isn't winning but nuance: conceding a point with 'certes' before countering is the mark of a good sparring partner.",
+  "scenario_hint": "Roleplay debating a current news topic with a colleague at the coffee machine, conceding one point with 'certes... mais' and weighing sides with 'd'un côté... de l'autre'."
+}

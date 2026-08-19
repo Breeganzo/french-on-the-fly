@@ -1,0 +1,58 @@
+{
+  "week": 14,
+  "month": 4,
+  "cefr": "A2",
+  "theme": "Imparfait vs passé composé — telling stories",
+  "title": "Setting the Scene: The Art of the Anecdote",
+  "grammar": {
+    "title": "Imparfait vs passé composé",
+    "explain": "Think of a story as a movie: the imparfait is the camera panning over the scene — what things looked like, what was already going on (il pleuvait, je regardais la télé). The passé composé is the snapshots — the events that move the story forward (le téléphone a sonné, je suis sorti). They love working together in one sentence: je regardais la télé quand on a frappé à la porte. A good test: if you could say « was ...-ing » or « used to » in English, go imparfait; if it happened once and moved things along, go passé composé. Don't aim for perfection this week — aim for telling one good story.",
+    "examples": [
+      {"fr": "Il pleuvait quand je suis sorti.", "en": "It was raining when I went out."},
+      {"fr": "Je regardais la télé et soudain, le téléphone a sonné.", "en": "I was watching TV and suddenly the phone rang."},
+      {"fr": "Elle était fatiguée, alors elle est rentrée tôt.", "en": "She was tired, so she went home early."},
+      {"fr": "On marchait tranquillement quand on a vu l'accident.", "en": "We were strolling along when we saw the accident."},
+      {"fr": "Comme il faisait beau, on a mangé dehors.", "en": "Since the weather was nice, we ate outside."}
+    ]
+  },
+  "vocab": [
+    {"fr": "une histoire", "en": "a story"},
+    {"fr": "raconter", "en": "to tell (a story)"},
+    {"fr": "soudain", "en": "suddenly"},
+    {"fr": "tout à coup", "en": "all of a sudden"},
+    {"fr": "pendant que", "en": "while"},
+    {"fr": "au début", "en": "at the beginning"},
+    {"fr": "à la fin", "en": "in the end"},
+    {"fr": "se passer", "en": "to happen"},
+    {"fr": "un accident", "en": "an accident"},
+    {"fr": "avoir peur", "en": "to be scared"},
+    {"fr": "bizarre", "en": "weird"},
+    {"fr": "heureusement", "en": "luckily"},
+    {"fr": "un bruit", "en": "a noise"},
+    {"fr": "une fois", "en": "once, one time"}
+  ],
+  "phrases": [
+    {"fr": "Devine ce qui m'est arrivé !", "en": "Guess what happened to me!"},
+    {"fr": "Attends, je te raconte.", "en": "Wait, let me tell you."},
+    {"fr": "C'était trop bizarre.", "en": "It was so weird."},
+    {"fr": "J'ai eu trop peur.", "en": "I was so scared."},
+    {"fr": "Et là, d'un coup...", "en": "And then, all of a sudden..."},
+    {"fr": "Non mais sérieux ?", "en": "No, seriously?"},
+    {"fr": "Heureusement, tout s'est bien fini.", "en": "Luckily, it all ended well."}
+  ],
+  "dialogue": {
+    "title": "The night the lights went out",
+    "lines": [
+      {"who": "Camille", "fr": "Julien, devine ce qui m'est arrivé hier soir !", "en": "Julien, guess what happened to me last night!"},
+      {"who": "Julien", "fr": "Vas-y, raconte.", "en": "Go on, tell me."},
+      {"who": "Camille", "fr": "J'étais tranquille chez moi, je regardais un film, et tout à coup... plus de lumière.", "en": "I was chilling at home watching a movie, and all of a sudden... no more lights."},
+      {"who": "Julien", "fr": "Une coupure de courant ? T'as fait quoi ?", "en": "A power cut? What did you do?"},
+      {"who": "Camille", "fr": "Bah, j'ai cherché mes bougies. Et pendant que je cherchais, j'ai entendu un bruit bizarre à la porte.", "en": "Well, I went looking for my candles. And while I was looking, I heard a weird noise at the door."},
+      {"who": "Julien", "fr": "Non, sérieux ? C'était quoi ?", "en": "No, seriously? What was it?"},
+      {"who": "Camille", "fr": "J'ai ouvert doucement... et c'était le chat du voisin. Il avait peur du noir, lui aussi !", "en": "I opened the door slowly... and it was the neighbor's cat. He was scared of the dark too!"},
+      {"who": "Julien", "fr": "Ha ! Du coup, t'as passé la soirée à la bougie avec un chat. La classe.", "en": "Ha! So you spent the evening by candlelight with a cat. Classy."}
+    ]
+  },
+  "culture": "A good anecdote is prized currency at a French dinner table — expect interruptions, questions and dramatic re-enactments; they mean people are enjoying your story, not cutting it short.",
+  "scenario_hint": "Tell a short anecdote about something surprising that happened to you — set the scene in the imparfait before the action kicks in."
+}

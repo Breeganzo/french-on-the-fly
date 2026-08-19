@@ -1,0 +1,58 @@
+{
+  "week": 10,
+  "month": 3,
+  "cefr": "A1-A2",
+  "theme": "Passé composé with être + movement verbs — where you went",
+  "title": "Comings and Goings: Where You Went",
+  "grammar": {
+    "title": "Le passé composé avec être",
+    "explain": "A small club of verbs — mostly about coming, going and staying — takes être instead of avoir in the past: aller, venir, arriver, partir, rentrer, sortir, rester, monter, descendre, tomber. So it's je suis allé, elle est partie, on est rentrés. The catch: with être, the participle agrees with the subject like an adjective — elle est allée, ils sont partis (in speech you usually can't hear the difference, but you'll see it in texts). A handy mental shortcut: if the verb answers « where did you go / come from / stay? », it probably takes être.",
+    "examples": [
+      {"fr": "Je suis allé au marché ce matin.", "en": "I went to the market this morning."},
+      {"fr": "Elle est partie à huit heures.", "en": "She left at eight."},
+      {"fr": "Nous sommes rentrés tard hier soir.", "en": "We got home late last night."},
+      {"fr": "Tu es arrivée quand ?", "en": "When did you arrive? (asking a woman)"},
+      {"fr": "Ils sont restés deux jours à Lyon.", "en": "They stayed in Lyon for two days."}
+    ]
+  },
+  "vocab": [
+    {"fr": "aller", "en": "to go"},
+    {"fr": "venir", "en": "to come"},
+    {"fr": "arriver", "en": "to arrive"},
+    {"fr": "partir", "en": "to leave"},
+    {"fr": "rentrer", "en": "to go home, to get back"},
+    {"fr": "sortir", "en": "to go out"},
+    {"fr": "rester", "en": "to stay"},
+    {"fr": "monter", "en": "to go up, to get on"},
+    {"fr": "descendre", "en": "to go down, to get off"},
+    {"fr": "tomber", "en": "to fall"},
+    {"fr": "un voyage", "en": "a trip"},
+    {"fr": "la gare", "en": "the train station"},
+    {"fr": "un billet", "en": "a ticket"},
+    {"fr": "en retard", "en": "late, running late"}
+  ],
+  "phrases": [
+    {"fr": "Je suis rentré super tard.", "en": "I got home really late."},
+    {"fr": "T'es parti à quelle heure ?", "en": "What time did you leave?"},
+    {"fr": "On est arrivés juste à temps.", "en": "We got there just in time."},
+    {"fr": "Elle est sortie avec des amis.", "en": "She went out with friends."},
+    {"fr": "On est allés voir mes parents.", "en": "We went to see my parents."},
+    {"fr": "Il est jamais venu.", "en": "He never showed up."},
+    {"fr": "Je suis resté à la maison.", "en": "I stayed home."}
+  ],
+  "dialogue": {
+    "title": "Back from Lyon",
+    "lines": [
+      {"who": "Chloé", "fr": "Alors, ce week-end à Lyon, c'était comment ?", "en": "So, how was the weekend in Lyon?"},
+      {"who": "Karim", "fr": "Génial ! Mais samedi matin, je suis arrivé à la gare deux minutes trop tard.", "en": "Great! But on Saturday morning I got to the station two minutes too late."},
+      {"who": "Chloé", "fr": "Ah non, t'as raté ton train ?", "en": "Oh no, you missed your train?"},
+      {"who": "Karim", "fr": "Oui... Je suis parti une heure plus tard, avec le train suivant.", "en": "Yeah... I ended up leaving an hour later on the next train."},
+      {"who": "Chloé", "fr": "Bon, pas trop grave. Vous êtes sortis le soir ?", "en": "Well, no big deal. Did you go out at night?"},
+      {"who": "Karim", "fr": "Oui, on est montés à Fourvière, et après on est restés dans le Vieux Lyon jusqu'à minuit.", "en": "Yeah, we went up to Fourvière, and then stayed in Old Lyon until midnight."},
+      {"who": "Chloé", "fr": "Et t'es rentré quand ? T'as l'air fatigué...", "en": "And when did you get back? You look tired..."},
+      {"who": "Karim", "fr": "Ce matin, à six heures. Je suis venu direct au travail !", "en": "This morning at six. I came straight to work!"}
+    ]
+  },
+  "culture": "Thanks to the TGV, cities like Lyon are only two hours from Paris, so weekend getaways « en province » are a national habit — just remember French trains leave exactly on time, to the minute.",
+  "scenario_hint": "Describe a recent trip: where you went, when you left, what you did there, and when you got back."
+}

@@ -1,0 +1,59 @@
+{
+  "week": 24,
+  "month": 6,
+  "cefr": "B1",
+  "theme": "Verlan & slang",
+  "title": "Verlan decoded: street French, used wisely",
+  "grammar": {
+    "title": "Le verlan — comment ça marche (et quand l'éviter)",
+    "explain": "Verlan is French back-slang: you flip the syllables of a word — 'femme' becomes 'meuf', 'fou' becomes 'ouf', 'louche' becomes 'chelou', 'lourd' becomes 'relou', 'énervé' becomes 'vénère'. Some verlan is now so common that all young and not-so-young French people use it, alongside classic informal words like 'bosser' (to work) and 'le fric' (money). The golden rule is register: totally fine with friends, risky with your boss, and out of place in an interview, an email, or with your partner's grandmother. Use it to understand and to bond, not to impress — one well-placed 'c'est ouf' beats ten forced slang words. When in doubt, listen first and mirror the people around you.",
+    "examples": [
+      {"fr": "C'est un truc de ouf !", "en": "That's insane! (very informal)"},
+      {"fr": "J'ai croisé une meuf trop sympa hier.", "en": "I ran into a really nice girl yesterday. (very informal)"},
+      {"fr": "Ce quartier est chelou la nuit.", "en": "This neighborhood is sketchy at night. (very informal)"},
+      {"fr": "Je kiffe trop cette chanson.", "en": "I'm seriously loving this song. (very informal)"},
+      {"fr": "Il est relou, ton pote, en fait.", "en": "Your buddy's actually really annoying. (very informal)"}
+    ]
+  },
+  "vocab": [
+    {"fr": "une meuf", "en": "a girl, a woman (very informal, verlan of 'femme')"},
+    {"fr": "un mec", "en": "a guy (informal)"},
+    {"fr": "ouf", "en": "crazy, insane (very informal, verlan of 'fou')"},
+    {"fr": "chelou", "en": "sketchy, weird (very informal, verlan of 'louche')"},
+    {"fr": "relou", "en": "annoying (very informal, verlan of 'lourd')"},
+    {"fr": "vénère", "en": "angry, worked up (very informal, verlan of 'énervé')"},
+    {"fr": "kiffer", "en": "to love, to be really into (very informal)"},
+    {"fr": "bosser", "en": "to work (informal)"},
+    {"fr": "le boulot", "en": "work, job (informal)"},
+    {"fr": "le fric", "en": "money, cash (informal)"},
+    {"fr": "un pote", "en": "a buddy, a mate (informal)"},
+    {"fr": "la bouffe", "en": "food, grub (informal)"},
+    {"fr": "une caisse", "en": "a car, a ride (informal)"},
+    {"fr": "un truc", "en": "a thing, a whatsit (informal)"}
+  ],
+  "phrases": [
+    {"fr": "C'est ouf, quand même.", "en": "That's wild, honestly. (very informal)"},
+    {"fr": "J'ai plus un rond.", "en": "I'm flat broke. (informal)"},
+    {"fr": "Je kiffe grave.", "en": "I'm totally loving it. (very informal)"},
+    {"fr": "Il est relou, lui.", "en": "This guy is so annoying. (very informal)"},
+    {"fr": "On se fait une bouffe ?", "en": "Wanna grab some food? (informal)"},
+    {"fr": "Chuis vénère, là.", "en": "I'm so mad right now. (very informal)"},
+    {"fr": "Laisse tomber, c'est mort.", "en": "Forget it, it's not happening. (informal)"}
+  ],
+  "dialogue": {
+    "title": "Slang slip-up at the office",
+    "lines": [
+      {"who": "Léo", "fr": "Inès, faut que je te raconte. J'ai dit « chelou » en pleine réunion.", "en": "Inès, I've gotta tell you this. I said 'chelou' in the middle of a meeting."},
+      {"who": "Inès", "fr": "Non, t'as pas fait ça ?! Devant ton chef ?", "en": "No, you didn't?! In front of your boss?"},
+      {"who": "Léo", "fr": "Bah si. J'ai dit « les chiffres sont chelous »... Gros silence.", "en": "Yep. I said 'the numbers are sketchy'... Dead silence."},
+      {"who": "Inès", "fr": "T'es un ouf, toi. Y'a des mots, tu les gardes pour les potes.", "en": "You're insane. Some words you keep for your buddies."},
+      {"who": "Léo", "fr": "Chais pas, ça sort tout seul ! Je bosse trop, chuis crevé.", "en": "I dunno, it just slips out! I work too much, I'm exhausted."},
+      {"who": "Inès", "fr": "Bon, et ton chef, il a dit quoi ?", "en": "Okay, and your boss, what did he say?"},
+      {"who": "Léo", "fr": "Il a rigolé, en fait. Il a dit « effectivement, c'est chelou ».", "en": "He actually laughed. He said 'indeed, it is sketchy'."},
+      {"who": "Inès", "fr": "T'as trop de chance. Bref, on fête ça ? Il me reste un peu de fric.", "en": "You're so lucky. Anyway, shall we celebrate? I've still got a bit of cash."}
+    ]
+  },
+  "culture": "Verlan was born in the working-class suburbs of Paris and spread through music and film until words like 'meuf' and 'ouf' made it into the dictionary. The French code-switch constantly: the same person says 'chuis vénère' to a friend and 'je suis contrarié' to a client — mastering when NOT to use slang is the real skill.",
+  "scenario_hint": "Tell a close friend about your crazy day using this week's slang, then retell the same story in neutral French as if speaking to your boss.",
+  "checkpoint": "Complete a full 'day in France' scenario chain: café, métro problem, work meeting, apéro with friends — all in French"
+}

@@ -1,0 +1,1917 @@
+{
+ "month": 6,
+ "cefr": "B1",
+ "lessons": [
+  {
+   "week": 21,
+   "month": 6,
+   "cefr": "B1",
+   "theme": "Necessity & desires",
+   "day": 121,
+   "id": "w21d1",
+   "title": "Bend the verb: your first subjunctive — New ground I",
+   "kind": "new",
+   "grammar": {
+    "title": "Le subjonctif présent — il faut que, je veux que, avant que",
+    "explain": "French uses a special verb form, the subjunctive, after expressions of necessity and desire: 'il faut que' (I/you have to), 'je veux que' (I want you to), and 'avant que' (before). To build it, take the 'ils' form of the present, drop -ent, and add -e, -es, -e, -ions, -iez, -ent — for most verbs it sounds just like the normal present. The ones you actually hear differ are the irregulars: 'que je sois' (être), 'que j'aie' (avoir), 'que j'aille' (aller), 'que je fasse' (faire), 'que je puisse' (pouvoir). Don't overthink it: learn whole chunks like 'il faut que j'y aille' and the grammar takes care of itself.",
+    "examples": [
+     {
+      "fr": "Il faut que je parte avant six heures.",
+      "en": "I have to leave before six."
+     },
+     {
+      "fr": "Je veux que tu viennes à la soirée.",
+      "en": "I want you to come to the party."
+     },
+     {
+      "fr": "Il faut qu'on soit à l'heure demain.",
+      "en": "We have to be on time tomorrow."
+     },
+     {
+      "fr": "Elle veut que je fasse les courses.",
+      "en": "She wants me to do the shopping."
+     },
+     {
+      "fr": "Préviens-moi avant que les invités arrivent.",
+      "en": "Let me know before the guests arrive."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "un besoin",
+     "en": "a need"
+    },
+    {
+     "fr": "une envie",
+     "en": "a desire, an urge"
+    },
+    {
+     "fr": "un souhait",
+     "en": "a wish"
+    },
+    {
+     "fr": "une obligation",
+     "en": "an obligation"
+    },
+    {
+     "fr": "la nécessité",
+     "en": "necessity"
+    },
+    {
+     "fr": "exiger",
+     "en": "to demand"
+    },
+    {
+     "fr": "souhaiter",
+     "en": "to wish, to hope for"
+    }
+   ],
+   "mission": "Read the grammar point aloud, listen to every example, then add today's vocab to your flashcards. Say each word out loud 3 times."
+  },
+  {
+   "week": 21,
+   "month": 6,
+   "cefr": "B1",
+   "theme": "Necessity & desires",
+   "day": 122,
+   "id": "w21d2",
+   "title": "Bend the verb: your first subjunctive — New ground II",
+   "kind": "new",
+   "vocab": [
+    {
+     "fr": "il faut",
+     "en": "it's necessary, you have to"
+    },
+    {
+     "fr": "il vaut mieux",
+     "en": "it's better (to)"
+    },
+    {
+     "fr": "avant que",
+     "en": "before (+ subjunctive)"
+    },
+    {
+     "fr": "pour que",
+     "en": "so that (+ subjunctive)"
+    },
+    {
+     "fr": "bien que",
+     "en": "although (+ subjunctive)"
+    },
+    {
+     "fr": "à condition que",
+     "en": "provided that (+ subjunctive)"
+    },
+    {
+     "fr": "indispensable",
+     "en": "essential, indispensable"
+    }
+   ],
+   "phrases": [
+    {
+     "fr": "Il faut que j'y aille.",
+     "en": "I've gotta go."
+    },
+    {
+     "fr": "Faut que je te dise un truc.",
+     "en": "I've gotta tell you something."
+    },
+    {
+     "fr": "Je veux pas que tu te vexes, mais...",
+     "en": "I don't want you to take this the wrong way, but..."
+    },
+    {
+     "fr": "Il faudrait qu'on se voie plus souvent.",
+     "en": "We really should see each other more often."
+    },
+    {
+     "fr": "Avant que j'oublie...",
+     "en": "Before I forget..."
+    },
+    {
+     "fr": "Il vaut mieux qu'on parte tôt.",
+     "en": "We'd better leave early."
+    },
+    {
+     "fr": "Faut pas que ça se sache.",
+     "en": "This can't get out."
+    }
+   ],
+   "mission": "Learn today's vocab, then the phrases — these are chunks to memorize whole. Listen and repeat each phrase until it flows."
+  },
+  {
+   "week": 21,
+   "month": 6,
+   "cefr": "B1",
+   "theme": "Necessity & desires",
+   "day": 123,
+   "id": "w21d3",
+   "title": "Bend the verb: your first subjunctive — Dialogue day",
+   "kind": "dialogue",
+   "dialogue": {
+    "title": "Operation surprise party",
+    "lines": [
+     {
+      "who": "Camille",
+      "fr": "Hugo, faut que je te parle. C'est important.",
+      "en": "Hugo, I need to talk to you. It's important."
+     },
+     {
+      "who": "Hugo",
+      "fr": "Bah vas-y, tu me fais peur, là.",
+      "en": "Well go on, you're scaring me now."
+     },
+     {
+      "who": "Camille",
+      "fr": "C'est l'anniv de Léa samedi. Je veux qu'on lui organise une surprise.",
+      "en": "It's Léa's birthday on Saturday. I want us to throw her a surprise party."
+     },
+     {
+      "who": "Hugo",
+      "fr": "Ah ouais, carrément ! Mais faut pas qu'elle soit au courant, hein.",
+      "en": "Oh yeah, totally! But she can't find out, okay."
+     },
+     {
+      "who": "Camille",
+      "fr": "Justement. Il faut que tu l'occupes samedi aprèm, avant que tout le monde arrive.",
+      "en": "Exactly. I need you to keep her busy Saturday afternoon, before everyone gets there."
+     },
+     {
+      "who": "Hugo",
+      "fr": "Chais pas trop... Elle va se douter d'un truc si je l'invite comme ça, d'un coup.",
+      "en": "I dunno... She'll suspect something if I just invite her out of nowhere."
+     },
+     {
+      "who": "Camille",
+      "fr": "Mais non, propose-lui un ciné. Et il faut que tu sois convaincant !",
+      "en": "No she won't — suggest a movie. And you've gotta be convincing!"
+     },
+     {
+      "who": "Hugo",
+      "fr": "Bon, ok. Mais du coup, je veux que tu me gardes une part de gâteau.",
+      "en": "Fine, okay. But then I want you to save me a slice of cake."
+     }
+    ]
+   },
+   "mission": "Listen to the full dialogue twice. Then SHADOW it: play each line and speak along, copying the rhythm. Finish by recording the longest line in the Pronunciation Studio."
+  },
+  {
+   "week": 21,
+   "month": 6,
+   "cefr": "B1",
+   "theme": "Necessity & desires",
+   "day": 124,
+   "id": "w21d4",
+   "title": "Bend the verb: your first subjunctive — Drill day",
+   "kind": "drill",
+   "grammar": {
+    "title": "Le subjonctif présent — il faut que, je veux que, avant que",
+    "explain": "French uses a special verb form, the subjunctive, after expressions of necessity and desire: 'il faut que' (I/you have to), 'je veux que' (I want you to), and 'avant que' (before). To build it, take the 'ils' form of the present, drop -ent, and add -e, -es, -e, -ions, -iez, -ent — for most verbs it sounds just like the normal present. The ones you actually hear differ are the irregulars: 'que je sois' (être), 'que j'aie' (avoir), 'que j'aille' (aller), 'que je fasse' (faire), 'que je puisse' (pouvoir). Don't overthink it: learn whole chunks like 'il faut que j'y aille' and the grammar takes care of itself.",
+    "examples": [
+     {
+      "fr": "Il faut que je parte avant six heures.",
+      "en": "I have to leave before six."
+     },
+     {
+      "fr": "Je veux que tu viennes à la soirée.",
+      "en": "I want you to come to the party."
+     },
+     {
+      "fr": "Il faut qu'on soit à l'heure demain.",
+      "en": "We have to be on time tomorrow."
+     },
+     {
+      "fr": "Elle veut que je fasse les courses.",
+      "en": "She wants me to do the shopping."
+     },
+     {
+      "fr": "Préviens-moi avant que les invités arrivent.",
+      "en": "Let me know before the guests arrive."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "un besoin",
+     "en": "a need"
+    },
+    {
+     "fr": "une envie",
+     "en": "a desire, an urge"
+    },
+    {
+     "fr": "un souhait",
+     "en": "a wish"
+    },
+    {
+     "fr": "une obligation",
+     "en": "an obligation"
+    },
+    {
+     "fr": "la nécessité",
+     "en": "necessity"
+    },
+    {
+     "fr": "exiger",
+     "en": "to demand"
+    },
+    {
+     "fr": "souhaiter",
+     "en": "to wish, to hope for"
+    },
+    {
+     "fr": "il faut",
+     "en": "it's necessary, you have to"
+    },
+    {
+     "fr": "il vaut mieux",
+     "en": "it's better (to)"
+    },
+    {
+     "fr": "avant que",
+     "en": "before (+ subjunctive)"
+    },
+    {
+     "fr": "pour que",
+     "en": "so that (+ subjunctive)"
+    },
+    {
+     "fr": "bien que",
+     "en": "although (+ subjunctive)"
+    },
+    {
+     "fr": "à condition que",
+     "en": "provided that (+ subjunctive)"
+    },
+    {
+     "fr": "indispensable",
+     "en": "essential, indispensable"
+    }
+   ],
+   "mission": "Heavy drill day: clear your flashcard queue, run a conjugation sprint, and do a listening drill. Short lesson, long practice."
+  },
+  {
+   "week": 21,
+   "month": 6,
+   "cefr": "B1",
+   "theme": "Necessity & desires",
+   "day": 125,
+   "id": "w21d5",
+   "title": "Bend the verb: your first subjunctive — Scenario day",
+   "kind": "scenario",
+   "phrases": [
+    {
+     "fr": "Il faut que j'y aille.",
+     "en": "I've gotta go."
+    },
+    {
+     "fr": "Faut que je te dise un truc.",
+     "en": "I've gotta tell you something."
+    },
+    {
+     "fr": "Je veux pas que tu te vexes, mais...",
+     "en": "I don't want you to take this the wrong way, but..."
+    },
+    {
+     "fr": "Il faudrait qu'on se voie plus souvent.",
+     "en": "We really should see each other more often."
+    },
+    {
+     "fr": "Avant que j'oublie...",
+     "en": "Before I forget..."
+    },
+    {
+     "fr": "Il vaut mieux qu'on parte tôt.",
+     "en": "We'd better leave early."
+    },
+    {
+     "fr": "Faut pas que ça se sache.",
+     "en": "This can't get out."
+    }
+   ],
+   "scenario_hint": "Roleplay organizing a surprise party with a friend: assign tasks with 'il faut que tu...' and express what you want with 'je veux que...'.",
+   "mission": "Roleplay organizing a surprise party with a friend: assign tasks with 'il faut que tu...' and express what you want with 'je veux que...'."
+  },
+  {
+   "week": 21,
+   "month": 6,
+   "cefr": "B1",
+   "theme": "Necessity & desires",
+   "day": 126,
+   "id": "w21d6",
+   "title": "Bend the verb: your first subjunctive — Weekly review",
+   "kind": "review",
+   "vocab": [
+    {
+     "fr": "un besoin",
+     "en": "a need"
+    },
+    {
+     "fr": "une envie",
+     "en": "a desire, an urge"
+    },
+    {
+     "fr": "un souhait",
+     "en": "a wish"
+    },
+    {
+     "fr": "une obligation",
+     "en": "an obligation"
+    },
+    {
+     "fr": "la nécessité",
+     "en": "necessity"
+    },
+    {
+     "fr": "exiger",
+     "en": "to demand"
+    },
+    {
+     "fr": "souhaiter",
+     "en": "to wish, to hope for"
+    },
+    {
+     "fr": "il faut",
+     "en": "it's necessary, you have to"
+    },
+    {
+     "fr": "il vaut mieux",
+     "en": "it's better (to)"
+    },
+    {
+     "fr": "avant que",
+     "en": "before (+ subjunctive)"
+    },
+    {
+     "fr": "pour que",
+     "en": "so that (+ subjunctive)"
+    },
+    {
+     "fr": "bien que",
+     "en": "although (+ subjunctive)"
+    },
+    {
+     "fr": "à condition que",
+     "en": "provided that (+ subjunctive)"
+    },
+    {
+     "fr": "indispensable",
+     "en": "essential, indispensable"
+    }
+   ],
+   "phrases": [
+    {
+     "fr": "Il faut que j'y aille.",
+     "en": "I've gotta go."
+    },
+    {
+     "fr": "Faut que je te dise un truc.",
+     "en": "I've gotta tell you something."
+    },
+    {
+     "fr": "Je veux pas que tu te vexes, mais...",
+     "en": "I don't want you to take this the wrong way, but..."
+    },
+    {
+     "fr": "Il faudrait qu'on se voie plus souvent.",
+     "en": "We really should see each other more often."
+    },
+    {
+     "fr": "Avant que j'oublie...",
+     "en": "Before I forget..."
+    },
+    {
+     "fr": "Il vaut mieux qu'on parte tôt.",
+     "en": "We'd better leave early."
+    },
+    {
+     "fr": "Faut pas que ça se sache.",
+     "en": "This can't get out."
+    }
+   ],
+   "dialogue": {
+    "title": "Operation surprise party",
+    "lines": [
+     {
+      "who": "Camille",
+      "fr": "Hugo, faut que je te parle. C'est important.",
+      "en": "Hugo, I need to talk to you. It's important."
+     },
+     {
+      "who": "Hugo",
+      "fr": "Bah vas-y, tu me fais peur, là.",
+      "en": "Well go on, you're scaring me now."
+     },
+     {
+      "who": "Camille",
+      "fr": "C'est l'anniv de Léa samedi. Je veux qu'on lui organise une surprise.",
+      "en": "It's Léa's birthday on Saturday. I want us to throw her a surprise party."
+     },
+     {
+      "who": "Hugo",
+      "fr": "Ah ouais, carrément ! Mais faut pas qu'elle soit au courant, hein.",
+      "en": "Oh yeah, totally! But she can't find out, okay."
+     },
+     {
+      "who": "Camille",
+      "fr": "Justement. Il faut que tu l'occupes samedi aprèm, avant que tout le monde arrive.",
+      "en": "Exactly. I need you to keep her busy Saturday afternoon, before everyone gets there."
+     },
+     {
+      "who": "Hugo",
+      "fr": "Chais pas trop... Elle va se douter d'un truc si je l'invite comme ça, d'un coup.",
+      "en": "I dunno... She'll suspect something if I just invite her out of nowhere."
+     },
+     {
+      "who": "Camille",
+      "fr": "Mais non, propose-lui un ciné. Et il faut que tu sois convaincant !",
+      "en": "No she won't — suggest a movie. And you've gotta be convincing!"
+     },
+     {
+      "who": "Hugo",
+      "fr": "Bon, ok. Mais du coup, je veux que tu me gardes une part de gâteau.",
+      "en": "Fine, okay. But then I want you to save me a slice of cake."
+     }
+    ]
+   },
+   "culture": "The subjunctive isn't fancy book French — it's everywhere in daily speech, and 'il faut que j'y aille' is the classic polite way to exit any French conversation. Getting these chunks right makes you sound instantly more native.",
+   "mission": "Review week: re-listen to the dialogue, clear your flashcards, then do a free Talk session using this week's theme. Read the culture note — it's your mingle fuel."
+  },
+  {
+   "week": 22,
+   "month": 6,
+   "cefr": "B1",
+   "theme": "Debating & opinions",
+   "day": 127,
+   "id": "w22d1",
+   "title": "Agree to disagree: debating like the French — New ground I",
+   "kind": "new",
+   "grammar": {
+    "title": "Exprimer son opinion — penser que, trouver que, ne pas croire que",
+    "explain": "To give an opinion, use 'je pense que', 'je trouve que' or 'je crois que' followed by a normal (indicative) verb: 'je trouve que c'est cher'. The twist: when the opinion verb is negative, French switches to the subjunctive because you're casting doubt — 'je ne pense pas que ce soit cher'. Soften or hedge with 'à mon avis' (in my opinion), 'ça dépend' (it depends), and 'j'avoue' (I'll admit). To agree or push back, French friends use short punchy reactions: 't'as raison', 'pas faux', 'mouais', 'n'importe quoi !'. A good French debate is fast, direct, and nobody gets offended.",
+    "examples": [
+     {
+      "fr": "Je trouve que c'est une super idée.",
+      "en": "I think it's a great idea."
+     },
+     {
+      "fr": "Je ne pense pas que ce soit une bonne solution.",
+      "en": "I don't think that's a good solution."
+     },
+     {
+      "fr": "T'as raison, mais y'a un truc qui me gêne.",
+      "en": "You're right, but something bothers me."
+     },
+     {
+      "fr": "À mon avis, ça va pas marcher.",
+      "en": "In my opinion, it's not gonna work."
+     },
+     {
+      "fr": "Je suis pas sûr que ça vaille le coup.",
+      "en": "I'm not sure it's worth it."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "un avis",
+     "en": "an opinion"
+    },
+    {
+     "fr": "un point de vue",
+     "en": "a point of view"
+    },
+    {
+     "fr": "un argument",
+     "en": "an argument, a point"
+    },
+    {
+     "fr": "un débat",
+     "en": "a debate"
+    },
+    {
+     "fr": "un désaccord",
+     "en": "a disagreement"
+    },
+    {
+     "fr": "convaincre",
+     "en": "to convince"
+    },
+    {
+     "fr": "avoir raison",
+     "en": "to be right"
+    }
+   ],
+   "mission": "Read the grammar point aloud, listen to every example, then add today's vocab to your flashcards. Say each word out loud 3 times."
+  },
+  {
+   "week": 22,
+   "month": 6,
+   "cefr": "B1",
+   "theme": "Debating & opinions",
+   "day": 128,
+   "id": "w22d2",
+   "title": "Agree to disagree: debating like the French — New ground II",
+   "kind": "new",
+   "vocab": [
+    {
+     "fr": "avoir tort",
+     "en": "to be wrong"
+    },
+    {
+     "fr": "exagérer",
+     "en": "to exaggerate, to go too far"
+    },
+    {
+     "fr": "franchement",
+     "en": "frankly, honestly"
+    },
+    {
+     "fr": "par contre",
+     "en": "on the other hand"
+    },
+    {
+     "fr": "quand même",
+     "en": "still, all the same"
+    },
+    {
+     "fr": "ça dépend",
+     "en": "it depends"
+    },
+    {
+     "fr": "d'accord",
+     "en": "agreed, okay"
+    }
+   ],
+   "phrases": [
+    {
+     "fr": "Je suis d'accord avec toi.",
+     "en": "I agree with you."
+    },
+    {
+     "fr": "T'as raison, j'avoue.",
+     "en": "You're right, I'll admit."
+    },
+    {
+     "fr": "Mouais, chais pas trop.",
+     "en": "Meh, I dunno. (skeptical)"
+    },
+    {
+     "fr": "Ça dépend, en fait.",
+     "en": "It depends, actually."
+    },
+    {
+     "fr": "N'importe quoi !",
+     "en": "That's nonsense!"
+    },
+    {
+     "fr": "Pas faux.",
+     "en": "Fair point."
+    },
+    {
+     "fr": "Après, c'est toi qui vois.",
+     "en": "Then again, it's your call."
+    }
+   ],
+   "mission": "Learn today's vocab, then the phrases — these are chunks to memorize whole. Listen and repeat each phrase until it flows."
+  },
+  {
+   "week": 22,
+   "month": 6,
+   "cefr": "B1",
+   "theme": "Debating & opinions",
+   "day": 129,
+   "id": "w22d3",
+   "title": "Agree to disagree: debating like the French — Dialogue day",
+   "kind": "dialogue",
+   "dialogue": {
+    "title": "Streaming vs. the big screen",
+    "lines": [
+     {
+      "who": "Thomas",
+      "fr": "Franchement, le ciné, c'est fini. Avec le streaming, ça sert plus à rien.",
+      "en": "Honestly, movie theaters are done. With streaming, there's no point anymore."
+     },
+     {
+      "who": "Nadia",
+      "fr": "N'importe quoi ! Le grand écran, l'ambiance... c'est pas pareil du tout.",
+      "en": "Nonsense! The big screen, the atmosphere... it's not the same at all."
+     },
+     {
+      "who": "Thomas",
+      "fr": "Mouais... T'as vu le prix de la place ? Douze euros, genre.",
+      "en": "Meh... Have you seen ticket prices? Like, twelve euros."
+     },
+     {
+      "who": "Nadia",
+      "fr": "Pas faux. Mais je trouve que certains films méritent la salle.",
+      "en": "Fair point. But I think some movies deserve the theater."
+     },
+     {
+      "who": "Thomas",
+      "fr": "Ça dépend lesquels, en fait. Les gros films d'action, ok, j'avoue.",
+      "en": "Depends which ones, actually. Big action movies, okay, I'll admit."
+     },
+     {
+      "who": "Nadia",
+      "fr": "Tu vois ! Au fond, t'es d'accord avec moi.",
+      "en": "See! Deep down you agree with me."
+     },
+     {
+      "who": "Thomas",
+      "fr": "Bah non, je dis juste que t'as pas complètement tort. Nuance.",
+      "en": "Well no, I'm just saying you're not completely wrong. Big difference."
+     },
+     {
+      "who": "Nadia",
+      "fr": "Bref. On se fait une toile samedi ? C'est moi qui invite.",
+      "en": "Anyway. Wanna catch a movie Saturday? My treat."
+     }
+    ]
+   },
+   "mission": "Listen to the full dialogue twice. Then SHADOW it: play each line and speak along, copying the rhythm. Finish by recording the longest line in the Pronunciation Studio."
+  },
+  {
+   "week": 22,
+   "month": 6,
+   "cefr": "B1",
+   "theme": "Debating & opinions",
+   "day": 130,
+   "id": "w22d4",
+   "title": "Agree to disagree: debating like the French — Drill day",
+   "kind": "drill",
+   "grammar": {
+    "title": "Exprimer son opinion — penser que, trouver que, ne pas croire que",
+    "explain": "To give an opinion, use 'je pense que', 'je trouve que' or 'je crois que' followed by a normal (indicative) verb: 'je trouve que c'est cher'. The twist: when the opinion verb is negative, French switches to the subjunctive because you're casting doubt — 'je ne pense pas que ce soit cher'. Soften or hedge with 'à mon avis' (in my opinion), 'ça dépend' (it depends), and 'j'avoue' (I'll admit). To agree or push back, French friends use short punchy reactions: 't'as raison', 'pas faux', 'mouais', 'n'importe quoi !'. A good French debate is fast, direct, and nobody gets offended.",
+    "examples": [
+     {
+      "fr": "Je trouve que c'est une super idée.",
+      "en": "I think it's a great idea."
+     },
+     {
+      "fr": "Je ne pense pas que ce soit une bonne solution.",
+      "en": "I don't think that's a good solution."
+     },
+     {
+      "fr": "T'as raison, mais y'a un truc qui me gêne.",
+      "en": "You're right, but something bothers me."
+     },
+     {
+      "fr": "À mon avis, ça va pas marcher.",
+      "en": "In my opinion, it's not gonna work."
+     },
+     {
+      "fr": "Je suis pas sûr que ça vaille le coup.",
+      "en": "I'm not sure it's worth it."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "un avis",
+     "en": "an opinion"
+    },
+    {
+     "fr": "un point de vue",
+     "en": "a point of view"
+    },
+    {
+     "fr": "un argument",
+     "en": "an argument, a point"
+    },
+    {
+     "fr": "un débat",
+     "en": "a debate"
+    },
+    {
+     "fr": "un désaccord",
+     "en": "a disagreement"
+    },
+    {
+     "fr": "convaincre",
+     "en": "to convince"
+    },
+    {
+     "fr": "avoir raison",
+     "en": "to be right"
+    },
+    {
+     "fr": "avoir tort",
+     "en": "to be wrong"
+    },
+    {
+     "fr": "exagérer",
+     "en": "to exaggerate, to go too far"
+    },
+    {
+     "fr": "franchement",
+     "en": "frankly, honestly"
+    },
+    {
+     "fr": "par contre",
+     "en": "on the other hand"
+    },
+    {
+     "fr": "quand même",
+     "en": "still, all the same"
+    },
+    {
+     "fr": "ça dépend",
+     "en": "it depends"
+    },
+    {
+     "fr": "d'accord",
+     "en": "agreed, okay"
+    }
+   ],
+   "mission": "Heavy drill day: clear your flashcard queue, run a conjugation sprint, and do a listening drill. Short lesson, long practice."
+  },
+  {
+   "week": 22,
+   "month": 6,
+   "cefr": "B1",
+   "theme": "Debating & opinions",
+   "day": 131,
+   "id": "w22d5",
+   "title": "Agree to disagree: debating like the French — Scenario day",
+   "kind": "scenario",
+   "phrases": [
+    {
+     "fr": "Je suis d'accord avec toi.",
+     "en": "I agree with you."
+    },
+    {
+     "fr": "T'as raison, j'avoue.",
+     "en": "You're right, I'll admit."
+    },
+    {
+     "fr": "Mouais, chais pas trop.",
+     "en": "Meh, I dunno. (skeptical)"
+    },
+    {
+     "fr": "Ça dépend, en fait.",
+     "en": "It depends, actually."
+    },
+    {
+     "fr": "N'importe quoi !",
+     "en": "That's nonsense!"
+    },
+    {
+     "fr": "Pas faux.",
+     "en": "Fair point."
+    },
+    {
+     "fr": "Après, c'est toi qui vois.",
+     "en": "Then again, it's your call."
+    }
+   ],
+   "scenario_hint": "Debate a hot take (streaming vs. cinema, city vs. countryside) with a French friend, agreeing, disagreeing, and hedging naturally.",
+   "mission": "Debate a hot take (streaming vs. cinema, city vs. countryside) with a French friend, agreeing, disagreeing, and hedging naturally."
+  },
+  {
+   "week": 22,
+   "month": 6,
+   "cefr": "B1",
+   "theme": "Debating & opinions",
+   "day": 132,
+   "id": "w22d6",
+   "title": "Agree to disagree: debating like the French — Weekly review",
+   "kind": "review",
+   "vocab": [
+    {
+     "fr": "un avis",
+     "en": "an opinion"
+    },
+    {
+     "fr": "un point de vue",
+     "en": "a point of view"
+    },
+    {
+     "fr": "un argument",
+     "en": "an argument, a point"
+    },
+    {
+     "fr": "un débat",
+     "en": "a debate"
+    },
+    {
+     "fr": "un désaccord",
+     "en": "a disagreement"
+    },
+    {
+     "fr": "convaincre",
+     "en": "to convince"
+    },
+    {
+     "fr": "avoir raison",
+     "en": "to be right"
+    },
+    {
+     "fr": "avoir tort",
+     "en": "to be wrong"
+    },
+    {
+     "fr": "exagérer",
+     "en": "to exaggerate, to go too far"
+    },
+    {
+     "fr": "franchement",
+     "en": "frankly, honestly"
+    },
+    {
+     "fr": "par contre",
+     "en": "on the other hand"
+    },
+    {
+     "fr": "quand même",
+     "en": "still, all the same"
+    },
+    {
+     "fr": "ça dépend",
+     "en": "it depends"
+    },
+    {
+     "fr": "d'accord",
+     "en": "agreed, okay"
+    }
+   ],
+   "phrases": [
+    {
+     "fr": "Je suis d'accord avec toi.",
+     "en": "I agree with you."
+    },
+    {
+     "fr": "T'as raison, j'avoue.",
+     "en": "You're right, I'll admit."
+    },
+    {
+     "fr": "Mouais, chais pas trop.",
+     "en": "Meh, I dunno. (skeptical)"
+    },
+    {
+     "fr": "Ça dépend, en fait.",
+     "en": "It depends, actually."
+    },
+    {
+     "fr": "N'importe quoi !",
+     "en": "That's nonsense!"
+    },
+    {
+     "fr": "Pas faux.",
+     "en": "Fair point."
+    },
+    {
+     "fr": "Après, c'est toi qui vois.",
+     "en": "Then again, it's your call."
+    }
+   ],
+   "dialogue": {
+    "title": "Streaming vs. the big screen",
+    "lines": [
+     {
+      "who": "Thomas",
+      "fr": "Franchement, le ciné, c'est fini. Avec le streaming, ça sert plus à rien.",
+      "en": "Honestly, movie theaters are done. With streaming, there's no point anymore."
+     },
+     {
+      "who": "Nadia",
+      "fr": "N'importe quoi ! Le grand écran, l'ambiance... c'est pas pareil du tout.",
+      "en": "Nonsense! The big screen, the atmosphere... it's not the same at all."
+     },
+     {
+      "who": "Thomas",
+      "fr": "Mouais... T'as vu le prix de la place ? Douze euros, genre.",
+      "en": "Meh... Have you seen ticket prices? Like, twelve euros."
+     },
+     {
+      "who": "Nadia",
+      "fr": "Pas faux. Mais je trouve que certains films méritent la salle.",
+      "en": "Fair point. But I think some movies deserve the theater."
+     },
+     {
+      "who": "Thomas",
+      "fr": "Ça dépend lesquels, en fait. Les gros films d'action, ok, j'avoue.",
+      "en": "Depends which ones, actually. Big action movies, okay, I'll admit."
+     },
+     {
+      "who": "Nadia",
+      "fr": "Tu vois ! Au fond, t'es d'accord avec moi.",
+      "en": "See! Deep down you agree with me."
+     },
+     {
+      "who": "Thomas",
+      "fr": "Bah non, je dis juste que t'as pas complètement tort. Nuance.",
+      "en": "Well no, I'm just saying you're not completely wrong. Big difference."
+     },
+     {
+      "who": "Nadia",
+      "fr": "Bref. On se fait une toile samedi ? C'est moi qui invite.",
+      "en": "Anyway. Wanna catch a movie Saturday? My treat."
+     }
+    ]
+   },
+   "culture": "Debating is practically a national sport in France — disagreeing openly at the dinner table isn't rude, it's a sign you're engaged and taking the other person seriously. A heated argument about films or politics often ends with 'bon, on mange ?' and zero hard feelings.",
+   "mission": "Review week: re-listen to the dialogue, clear your flashcards, then do a free Talk session using this week's theme. Read the culture note — it's your mingle fuel."
+  },
+  {
+   "week": 23,
+   "month": 6,
+   "cefr": "B1",
+   "theme": "Humor & banter",
+   "day": 133,
+   "id": "w23d1",
+   "title": "Second degré: cracking the French humor code — New ground I",
+   "kind": "new",
+   "grammar": {
+    "title": "L'ironie à la française — antiphrase, exclamations et 'hein'",
+    "explain": "French humor runs on 'le second degré': saying the opposite of what you mean with a straight face, and trusting the listener to catch it. The main tool is the antiphrase — 'Bravo, c'est malin !' (well done, real smart) actually means someone messed up. Exclamative structures carry the irony: 'quel(le) + noun' ('quelle bonne idée...'), 'qu'est-ce que + clause' ('qu'est-ce qu'il fait beau !' said in the pouring rain), and the deadpan 'c'est ça, oui'. Intonation and a flat delivery do most of the work, so listen for tone, not just words. If someone takes your joke literally, you can rescue it with 'je déconne !' (I'm kidding).",
+    "examples": [
+     {
+      "fr": "Bravo, c'est malin !",
+      "en": "Well done, real smart! (ironic)"
+     },
+     {
+      "fr": "Quelle bonne idée... vraiment.",
+      "en": "What a great idea... really. (ironic)"
+     },
+     {
+      "fr": "Qu'est-ce qu'il fait beau aujourd'hui !",
+      "en": "What gorgeous weather today! (ironic if it's raining)"
+     },
+     {
+      "fr": "Non mais je rêve !",
+      "en": "I can't believe this!"
+     },
+     {
+      "fr": "C'est ça, oui.",
+      "en": "Yeah, right. (sarcastic)"
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "une blague",
+     "en": "a joke"
+    },
+    {
+     "fr": "l'humour (m)",
+     "en": "humor"
+    },
+    {
+     "fr": "le second degré",
+     "en": "irony, not-meant-literally humor"
+    },
+    {
+     "fr": "au premier degré",
+     "en": "literally, at face value"
+    },
+    {
+     "fr": "une vanne",
+     "en": "a jab, a quip (informal)"
+    },
+    {
+     "fr": "un jeu de mots",
+     "en": "a pun, a play on words"
+    },
+    {
+     "fr": "un fou rire",
+     "en": "a fit of laughter, the giggles"
+    }
+   ],
+   "mission": "Read the grammar point aloud, listen to every example, then add today's vocab to your flashcards. Say each word out loud 3 times."
+  },
+  {
+   "week": 23,
+   "month": 6,
+   "cefr": "B1",
+   "theme": "Humor & banter",
+   "day": 134,
+   "id": "w23d2",
+   "title": "Second degré: cracking the French humor code — New ground II",
+   "kind": "new",
+   "vocab": [
+    {
+     "fr": "taquiner",
+     "en": "to tease"
+    },
+    {
+     "fr": "charrier",
+     "en": "to tease, to wind someone up (informal)"
+    },
+    {
+     "fr": "se moquer de",
+     "en": "to make fun of"
+    },
+    {
+     "fr": "rigoler",
+     "en": "to laugh, to joke around (informal)"
+    },
+    {
+     "fr": "marrant / marrante",
+     "en": "funny (informal)"
+    },
+    {
+     "fr": "ironique",
+     "en": "ironic"
+    },
+    {
+     "fr": "avoir le sens de l'humour",
+     "en": "to have a sense of humor"
+    }
+   ],
+   "phrases": [
+    {
+     "fr": "C'est une blague ?",
+     "en": "Are you kidding me?"
+    },
+    {
+     "fr": "Tu me charries, là ?",
+     "en": "You're winding me up, right? (informal)"
+    },
+    {
+     "fr": "Je déconne !",
+     "en": "I'm just kidding! (informal)"
+    },
+    {
+     "fr": "Elle est bonne, celle-là !",
+     "en": "Good one!"
+    },
+    {
+     "fr": "C'est du second degré, hein.",
+     "en": "That was irony, just so you know."
+    },
+    {
+     "fr": "Arrête, j'ai failli y croire !",
+     "en": "Stop it, I almost fell for that!"
+    },
+    {
+     "fr": "On rigole, on rigole...",
+     "en": "We laugh, but still... (half-serious)"
+    }
+   ],
+   "mission": "Learn today's vocab, then the phrases — these are chunks to memorize whole. Listen and repeat each phrase until it flows."
+  },
+  {
+   "week": 23,
+   "month": 6,
+   "cefr": "B1",
+   "theme": "Humor & banter",
+   "day": 135,
+   "id": "w23d3",
+   "title": "Second degré: cracking the French humor code — Dialogue day",
+   "kind": "dialogue",
+   "dialogue": {
+    "title": "The beaver farm announcement",
+    "lines": [
+     {
+      "who": "Karim",
+      "fr": "Bon, Manon, j'ai un truc à t'annoncer. Je pars vivre au Canada.",
+      "en": "So, Manon, I've got some news. I'm moving to Canada."
+     },
+     {
+      "who": "Manon",
+      "fr": "Quoi ?! Mais... et ton boulot ? Et l'appart ?",
+      "en": "What?! But... what about your job? And the apartment?"
+     },
+     {
+      "who": "Karim",
+      "fr": "Bah j'ai tout plaqué. Je vais élever des castors.",
+      "en": "Well, I quit everything. I'm gonna raise beavers."
+     },
+     {
+      "who": "Manon",
+      "fr": "Des cast... Attends. Tu me charries, là ?",
+      "en": "Bea... Wait. You're messing with me, aren't you?"
+     },
+     {
+      "who": "Karim",
+      "fr": "Évidemment que je déconne ! T'aurais vu ta tête !",
+      "en": "Of course I'm kidding! You should've seen your face!"
+     },
+     {
+      "who": "Manon",
+      "fr": "T'es bête, j'ai failli y croire ! Les castors, quand même...",
+      "en": "You're such a dork, I almost believed you! Beavers, seriously..."
+     },
+     {
+      "who": "Karim",
+      "fr": "Bah quoi, c'était crédible jusqu'aux castors, avoue.",
+      "en": "What? It was believable right up until the beavers, admit it."
+     },
+     {
+      "who": "Manon",
+      "fr": "Mouais. La prochaine fois, c'est moi qui te piège. Prépare-toi.",
+      "en": "Yeah, yeah. Next time I'm the one pranking you. Get ready."
+     }
+    ]
+   },
+   "mission": "Listen to the full dialogue twice. Then SHADOW it: play each line and speak along, copying the rhythm. Finish by recording the longest line in the Pronunciation Studio."
+  },
+  {
+   "week": 23,
+   "month": 6,
+   "cefr": "B1",
+   "theme": "Humor & banter",
+   "day": 136,
+   "id": "w23d4",
+   "title": "Second degré: cracking the French humor code — Drill day",
+   "kind": "drill",
+   "grammar": {
+    "title": "L'ironie à la française — antiphrase, exclamations et 'hein'",
+    "explain": "French humor runs on 'le second degré': saying the opposite of what you mean with a straight face, and trusting the listener to catch it. The main tool is the antiphrase — 'Bravo, c'est malin !' (well done, real smart) actually means someone messed up. Exclamative structures carry the irony: 'quel(le) + noun' ('quelle bonne idée...'), 'qu'est-ce que + clause' ('qu'est-ce qu'il fait beau !' said in the pouring rain), and the deadpan 'c'est ça, oui'. Intonation and a flat delivery do most of the work, so listen for tone, not just words. If someone takes your joke literally, you can rescue it with 'je déconne !' (I'm kidding).",
+    "examples": [
+     {
+      "fr": "Bravo, c'est malin !",
+      "en": "Well done, real smart! (ironic)"
+     },
+     {
+      "fr": "Quelle bonne idée... vraiment.",
+      "en": "What a great idea... really. (ironic)"
+     },
+     {
+      "fr": "Qu'est-ce qu'il fait beau aujourd'hui !",
+      "en": "What gorgeous weather today! (ironic if it's raining)"
+     },
+     {
+      "fr": "Non mais je rêve !",
+      "en": "I can't believe this!"
+     },
+     {
+      "fr": "C'est ça, oui.",
+      "en": "Yeah, right. (sarcastic)"
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "une blague",
+     "en": "a joke"
+    },
+    {
+     "fr": "l'humour (m)",
+     "en": "humor"
+    },
+    {
+     "fr": "le second degré",
+     "en": "irony, not-meant-literally humor"
+    },
+    {
+     "fr": "au premier degré",
+     "en": "literally, at face value"
+    },
+    {
+     "fr": "une vanne",
+     "en": "a jab, a quip (informal)"
+    },
+    {
+     "fr": "un jeu de mots",
+     "en": "a pun, a play on words"
+    },
+    {
+     "fr": "un fou rire",
+     "en": "a fit of laughter, the giggles"
+    },
+    {
+     "fr": "taquiner",
+     "en": "to tease"
+    },
+    {
+     "fr": "charrier",
+     "en": "to tease, to wind someone up (informal)"
+    },
+    {
+     "fr": "se moquer de",
+     "en": "to make fun of"
+    },
+    {
+     "fr": "rigoler",
+     "en": "to laugh, to joke around (informal)"
+    },
+    {
+     "fr": "marrant / marrante",
+     "en": "funny (informal)"
+    },
+    {
+     "fr": "ironique",
+     "en": "ironic"
+    },
+    {
+     "fr": "avoir le sens de l'humour",
+     "en": "to have a sense of humor"
+    }
+   ],
+   "mission": "Heavy drill day: clear your flashcard queue, run a conjugation sprint, and do a listening drill. Short lesson, long practice."
+  },
+  {
+   "week": 23,
+   "month": 6,
+   "cefr": "B1",
+   "theme": "Humor & banter",
+   "day": 137,
+   "id": "w23d5",
+   "title": "Second degré: cracking the French humor code — Scenario day",
+   "kind": "scenario",
+   "phrases": [
+    {
+     "fr": "C'est une blague ?",
+     "en": "Are you kidding me?"
+    },
+    {
+     "fr": "Tu me charries, là ?",
+     "en": "You're winding me up, right? (informal)"
+    },
+    {
+     "fr": "Je déconne !",
+     "en": "I'm just kidding! (informal)"
+    },
+    {
+     "fr": "Elle est bonne, celle-là !",
+     "en": "Good one!"
+    },
+    {
+     "fr": "C'est du second degré, hein.",
+     "en": "That was irony, just so you know."
+    },
+    {
+     "fr": "Arrête, j'ai failli y croire !",
+     "en": "Stop it, I almost fell for that!"
+    },
+    {
+     "fr": "On rigole, on rigole...",
+     "en": "We laugh, but still... (half-serious)"
+    }
+   ],
+   "scenario_hint": "Trade jokes and teasing with a French friend: try a deadpan fake announcement, catch their irony, and react like a native.",
+   "mission": "Trade jokes and teasing with a French friend: try a deadpan fake announcement, catch their irony, and react like a native."
+  },
+  {
+   "week": 23,
+   "month": 6,
+   "cefr": "B1",
+   "theme": "Humor & banter",
+   "day": 138,
+   "id": "w23d6",
+   "title": "Second degré: cracking the French humor code — Weekly review",
+   "kind": "review",
+   "vocab": [
+    {
+     "fr": "une blague",
+     "en": "a joke"
+    },
+    {
+     "fr": "l'humour (m)",
+     "en": "humor"
+    },
+    {
+     "fr": "le second degré",
+     "en": "irony, not-meant-literally humor"
+    },
+    {
+     "fr": "au premier degré",
+     "en": "literally, at face value"
+    },
+    {
+     "fr": "une vanne",
+     "en": "a jab, a quip (informal)"
+    },
+    {
+     "fr": "un jeu de mots",
+     "en": "a pun, a play on words"
+    },
+    {
+     "fr": "un fou rire",
+     "en": "a fit of laughter, the giggles"
+    },
+    {
+     "fr": "taquiner",
+     "en": "to tease"
+    },
+    {
+     "fr": "charrier",
+     "en": "to tease, to wind someone up (informal)"
+    },
+    {
+     "fr": "se moquer de",
+     "en": "to make fun of"
+    },
+    {
+     "fr": "rigoler",
+     "en": "to laugh, to joke around (informal)"
+    },
+    {
+     "fr": "marrant / marrante",
+     "en": "funny (informal)"
+    },
+    {
+     "fr": "ironique",
+     "en": "ironic"
+    },
+    {
+     "fr": "avoir le sens de l'humour",
+     "en": "to have a sense of humor"
+    }
+   ],
+   "phrases": [
+    {
+     "fr": "C'est une blague ?",
+     "en": "Are you kidding me?"
+    },
+    {
+     "fr": "Tu me charries, là ?",
+     "en": "You're winding me up, right? (informal)"
+    },
+    {
+     "fr": "Je déconne !",
+     "en": "I'm just kidding! (informal)"
+    },
+    {
+     "fr": "Elle est bonne, celle-là !",
+     "en": "Good one!"
+    },
+    {
+     "fr": "C'est du second degré, hein.",
+     "en": "That was irony, just so you know."
+    },
+    {
+     "fr": "Arrête, j'ai failli y croire !",
+     "en": "Stop it, I almost fell for that!"
+    },
+    {
+     "fr": "On rigole, on rigole...",
+     "en": "We laugh, but still... (half-serious)"
+    }
+   ],
+   "dialogue": {
+    "title": "The beaver farm announcement",
+    "lines": [
+     {
+      "who": "Karim",
+      "fr": "Bon, Manon, j'ai un truc à t'annoncer. Je pars vivre au Canada.",
+      "en": "So, Manon, I've got some news. I'm moving to Canada."
+     },
+     {
+      "who": "Manon",
+      "fr": "Quoi ?! Mais... et ton boulot ? Et l'appart ?",
+      "en": "What?! But... what about your job? And the apartment?"
+     },
+     {
+      "who": "Karim",
+      "fr": "Bah j'ai tout plaqué. Je vais élever des castors.",
+      "en": "Well, I quit everything. I'm gonna raise beavers."
+     },
+     {
+      "who": "Manon",
+      "fr": "Des cast... Attends. Tu me charries, là ?",
+      "en": "Bea... Wait. You're messing with me, aren't you?"
+     },
+     {
+      "who": "Karim",
+      "fr": "Évidemment que je déconne ! T'aurais vu ta tête !",
+      "en": "Of course I'm kidding! You should've seen your face!"
+     },
+     {
+      "who": "Manon",
+      "fr": "T'es bête, j'ai failli y croire ! Les castors, quand même...",
+      "en": "You're such a dork, I almost believed you! Beavers, seriously..."
+     },
+     {
+      "who": "Karim",
+      "fr": "Bah quoi, c'était crédible jusqu'aux castors, avoue.",
+      "en": "What? It was believable right up until the beavers, admit it."
+     },
+     {
+      "who": "Manon",
+      "fr": "Mouais. La prochaine fois, c'est moi qui te piège. Prépare-toi.",
+      "en": "Yeah, yeah. Next time I'm the one pranking you. Get ready."
+     }
+    ]
+   },
+   "culture": "In France, teasing your friends ('charrier') is a sign of affection — the closer you are, the more you get roasted. Taking everything 'au premier degré' (literally) is gently mocked, so when in doubt, assume there's a wink behind the words.",
+   "mission": "Review week: re-listen to the dialogue, clear your flashcards, then do a free Talk session using this week's theme. Read the culture note — it's your mingle fuel."
+  },
+  {
+   "week": 24,
+   "month": 6,
+   "cefr": "B1",
+   "theme": "Verlan & slang",
+   "day": 139,
+   "id": "w24d1",
+   "title": "Verlan decoded: street French, used wisely — New ground I",
+   "kind": "new",
+   "grammar": {
+    "title": "Le verlan — comment ça marche (et quand l'éviter)",
+    "explain": "Verlan is French back-slang: you flip the syllables of a word — 'femme' becomes 'meuf', 'fou' becomes 'ouf', 'louche' becomes 'chelou', 'lourd' becomes 'relou', 'énervé' becomes 'vénère'. Some verlan is now so common that all young and not-so-young French people use it, alongside classic informal words like 'bosser' (to work) and 'le fric' (money). The golden rule is register: totally fine with friends, risky with your boss, and out of place in an interview, an email, or with your partner's grandmother. Use it to understand and to bond, not to impress — one well-placed 'c'est ouf' beats ten forced slang words. When in doubt, listen first and mirror the people around you.",
+    "examples": [
+     {
+      "fr": "C'est un truc de ouf !",
+      "en": "That's insane! (very informal)"
+     },
+     {
+      "fr": "J'ai croisé une meuf trop sympa hier.",
+      "en": "I ran into a really nice girl yesterday. (very informal)"
+     },
+     {
+      "fr": "Ce quartier est chelou la nuit.",
+      "en": "This neighborhood is sketchy at night. (very informal)"
+     },
+     {
+      "fr": "Je kiffe trop cette chanson.",
+      "en": "I'm seriously loving this song. (very informal)"
+     },
+     {
+      "fr": "Il est relou, ton pote, en fait.",
+      "en": "Your buddy's actually really annoying. (very informal)"
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "une meuf",
+     "en": "a girl, a woman (very informal, verlan of 'femme')"
+    },
+    {
+     "fr": "un mec",
+     "en": "a guy (informal)"
+    },
+    {
+     "fr": "ouf",
+     "en": "crazy, insane (very informal, verlan of 'fou')"
+    },
+    {
+     "fr": "chelou",
+     "en": "sketchy, weird (very informal, verlan of 'louche')"
+    },
+    {
+     "fr": "relou",
+     "en": "annoying (very informal, verlan of 'lourd')"
+    },
+    {
+     "fr": "vénère",
+     "en": "angry, worked up (very informal, verlan of 'énervé')"
+    },
+    {
+     "fr": "kiffer",
+     "en": "to love, to be really into (very informal)"
+    }
+   ],
+   "mission": "Read the grammar point aloud, listen to every example, then add today's vocab to your flashcards. Say each word out loud 3 times."
+  },
+  {
+   "week": 24,
+   "month": 6,
+   "cefr": "B1",
+   "theme": "Verlan & slang",
+   "day": 140,
+   "id": "w24d2",
+   "title": "Verlan decoded: street French, used wisely — New ground II",
+   "kind": "new",
+   "vocab": [
+    {
+     "fr": "bosser",
+     "en": "to work (informal)"
+    },
+    {
+     "fr": "le boulot",
+     "en": "work, job (informal)"
+    },
+    {
+     "fr": "le fric",
+     "en": "money, cash (informal)"
+    },
+    {
+     "fr": "un pote",
+     "en": "a buddy, a mate (informal)"
+    },
+    {
+     "fr": "la bouffe",
+     "en": "food, grub (informal)"
+    },
+    {
+     "fr": "une caisse",
+     "en": "a car, a ride (informal)"
+    },
+    {
+     "fr": "un truc",
+     "en": "a thing, a whatsit (informal)"
+    }
+   ],
+   "phrases": [
+    {
+     "fr": "C'est ouf, quand même.",
+     "en": "That's wild, honestly. (very informal)"
+    },
+    {
+     "fr": "J'ai plus un rond.",
+     "en": "I'm flat broke. (informal)"
+    },
+    {
+     "fr": "Je kiffe grave.",
+     "en": "I'm totally loving it. (very informal)"
+    },
+    {
+     "fr": "Il est relou, lui.",
+     "en": "This guy is so annoying. (very informal)"
+    },
+    {
+     "fr": "On se fait une bouffe ?",
+     "en": "Wanna grab some food? (informal)"
+    },
+    {
+     "fr": "Chuis vénère, là.",
+     "en": "I'm so mad right now. (very informal)"
+    },
+    {
+     "fr": "Laisse tomber, c'est mort.",
+     "en": "Forget it, it's not happening. (informal)"
+    }
+   ],
+   "mission": "Learn today's vocab, then the phrases — these are chunks to memorize whole. Listen and repeat each phrase until it flows."
+  },
+  {
+   "week": 24,
+   "month": 6,
+   "cefr": "B1",
+   "theme": "Verlan & slang",
+   "day": 141,
+   "id": "w24d3",
+   "title": "Verlan decoded: street French, used wisely — Dialogue day",
+   "kind": "dialogue",
+   "dialogue": {
+    "title": "Slang slip-up at the office",
+    "lines": [
+     {
+      "who": "Léo",
+      "fr": "Inès, faut que je te raconte. J'ai dit « chelou » en pleine réunion.",
+      "en": "Inès, I've gotta tell you this. I said 'chelou' in the middle of a meeting."
+     },
+     {
+      "who": "Inès",
+      "fr": "Non, t'as pas fait ça ?! Devant ton chef ?",
+      "en": "No, you didn't?! In front of your boss?"
+     },
+     {
+      "who": "Léo",
+      "fr": "Bah si. J'ai dit « les chiffres sont chelous »... Gros silence.",
+      "en": "Yep. I said 'the numbers are sketchy'... Dead silence."
+     },
+     {
+      "who": "Inès",
+      "fr": "T'es un ouf, toi. Y'a des mots, tu les gardes pour les potes.",
+      "en": "You're insane. Some words you keep for your buddies."
+     },
+     {
+      "who": "Léo",
+      "fr": "Chais pas, ça sort tout seul ! Je bosse trop, chuis crevé.",
+      "en": "I dunno, it just slips out! I work too much, I'm exhausted."
+     },
+     {
+      "who": "Inès",
+      "fr": "Bon, et ton chef, il a dit quoi ?",
+      "en": "Okay, and your boss, what did he say?"
+     },
+     {
+      "who": "Léo",
+      "fr": "Il a rigolé, en fait. Il a dit « effectivement, c'est chelou ».",
+      "en": "He actually laughed. He said 'indeed, it is sketchy'."
+     },
+     {
+      "who": "Inès",
+      "fr": "T'as trop de chance. Bref, on fête ça ? Il me reste un peu de fric.",
+      "en": "You're so lucky. Anyway, shall we celebrate? I've still got a bit of cash."
+     }
+    ]
+   },
+   "mission": "Listen to the full dialogue twice. Then SHADOW it: play each line and speak along, copying the rhythm. Finish by recording the longest line in the Pronunciation Studio."
+  },
+  {
+   "week": 24,
+   "month": 6,
+   "cefr": "B1",
+   "theme": "Verlan & slang",
+   "day": 142,
+   "id": "w24d4",
+   "title": "Verlan decoded: street French, used wisely — Drill day",
+   "kind": "drill",
+   "grammar": {
+    "title": "Le verlan — comment ça marche (et quand l'éviter)",
+    "explain": "Verlan is French back-slang: you flip the syllables of a word — 'femme' becomes 'meuf', 'fou' becomes 'ouf', 'louche' becomes 'chelou', 'lourd' becomes 'relou', 'énervé' becomes 'vénère'. Some verlan is now so common that all young and not-so-young French people use it, alongside classic informal words like 'bosser' (to work) and 'le fric' (money). The golden rule is register: totally fine with friends, risky with your boss, and out of place in an interview, an email, or with your partner's grandmother. Use it to understand and to bond, not to impress — one well-placed 'c'est ouf' beats ten forced slang words. When in doubt, listen first and mirror the people around you.",
+    "examples": [
+     {
+      "fr": "C'est un truc de ouf !",
+      "en": "That's insane! (very informal)"
+     },
+     {
+      "fr": "J'ai croisé une meuf trop sympa hier.",
+      "en": "I ran into a really nice girl yesterday. (very informal)"
+     },
+     {
+      "fr": "Ce quartier est chelou la nuit.",
+      "en": "This neighborhood is sketchy at night. (very informal)"
+     },
+     {
+      "fr": "Je kiffe trop cette chanson.",
+      "en": "I'm seriously loving this song. (very informal)"
+     },
+     {
+      "fr": "Il est relou, ton pote, en fait.",
+      "en": "Your buddy's actually really annoying. (very informal)"
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "une meuf",
+     "en": "a girl, a woman (very informal, verlan of 'femme')"
+    },
+    {
+     "fr": "un mec",
+     "en": "a guy (informal)"
+    },
+    {
+     "fr": "ouf",
+     "en": "crazy, insane (very informal, verlan of 'fou')"
+    },
+    {
+     "fr": "chelou",
+     "en": "sketchy, weird (very informal, verlan of 'louche')"
+    },
+    {
+     "fr": "relou",
+     "en": "annoying (very informal, verlan of 'lourd')"
+    },
+    {
+     "fr": "vénère",
+     "en": "angry, worked up (very informal, verlan of 'énervé')"
+    },
+    {
+     "fr": "kiffer",
+     "en": "to love, to be really into (very informal)"
+    },
+    {
+     "fr": "bosser",
+     "en": "to work (informal)"
+    },
+    {
+     "fr": "le boulot",
+     "en": "work, job (informal)"
+    },
+    {
+     "fr": "le fric",
+     "en": "money, cash (informal)"
+    },
+    {
+     "fr": "un pote",
+     "en": "a buddy, a mate (informal)"
+    },
+    {
+     "fr": "la bouffe",
+     "en": "food, grub (informal)"
+    },
+    {
+     "fr": "une caisse",
+     "en": "a car, a ride (informal)"
+    },
+    {
+     "fr": "un truc",
+     "en": "a thing, a whatsit (informal)"
+    }
+   ],
+   "mission": "Heavy drill day: clear your flashcard queue, run a conjugation sprint, and do a listening drill. Short lesson, long practice."
+  },
+  {
+   "week": 24,
+   "month": 6,
+   "cefr": "B1",
+   "theme": "Verlan & slang",
+   "day": 143,
+   "id": "w24d5",
+   "title": "Verlan decoded: street French, used wisely — Scenario day",
+   "kind": "scenario",
+   "phrases": [
+    {
+     "fr": "C'est ouf, quand même.",
+     "en": "That's wild, honestly. (very informal)"
+    },
+    {
+     "fr": "J'ai plus un rond.",
+     "en": "I'm flat broke. (informal)"
+    },
+    {
+     "fr": "Je kiffe grave.",
+     "en": "I'm totally loving it. (very informal)"
+    },
+    {
+     "fr": "Il est relou, lui.",
+     "en": "This guy is so annoying. (very informal)"
+    },
+    {
+     "fr": "On se fait une bouffe ?",
+     "en": "Wanna grab some food? (informal)"
+    },
+    {
+     "fr": "Chuis vénère, là.",
+     "en": "I'm so mad right now. (very informal)"
+    },
+    {
+     "fr": "Laisse tomber, c'est mort.",
+     "en": "Forget it, it's not happening. (informal)"
+    }
+   ],
+   "scenario_hint": "Tell a close friend about your crazy day using this week's slang, then retell the same story in neutral French as if speaking to your boss.",
+   "mission": "Tell a close friend about your crazy day using this week's slang, then retell the same story in neutral French as if speaking to your boss."
+  },
+  {
+   "week": 24,
+   "month": 6,
+   "cefr": "B1",
+   "theme": "Verlan & slang",
+   "day": 144,
+   "id": "w24d6",
+   "title": "Verlan decoded: street French, used wisely — Weekly review",
+   "kind": "review",
+   "vocab": [
+    {
+     "fr": "une meuf",
+     "en": "a girl, a woman (very informal, verlan of 'femme')"
+    },
+    {
+     "fr": "un mec",
+     "en": "a guy (informal)"
+    },
+    {
+     "fr": "ouf",
+     "en": "crazy, insane (very informal, verlan of 'fou')"
+    },
+    {
+     "fr": "chelou",
+     "en": "sketchy, weird (very informal, verlan of 'louche')"
+    },
+    {
+     "fr": "relou",
+     "en": "annoying (very informal, verlan of 'lourd')"
+    },
+    {
+     "fr": "vénère",
+     "en": "angry, worked up (very informal, verlan of 'énervé')"
+    },
+    {
+     "fr": "kiffer",
+     "en": "to love, to be really into (very informal)"
+    },
+    {
+     "fr": "bosser",
+     "en": "to work (informal)"
+    },
+    {
+     "fr": "le boulot",
+     "en": "work, job (informal)"
+    },
+    {
+     "fr": "le fric",
+     "en": "money, cash (informal)"
+    },
+    {
+     "fr": "un pote",
+     "en": "a buddy, a mate (informal)"
+    },
+    {
+     "fr": "la bouffe",
+     "en": "food, grub (informal)"
+    },
+    {
+     "fr": "une caisse",
+     "en": "a car, a ride (informal)"
+    },
+    {
+     "fr": "un truc",
+     "en": "a thing, a whatsit (informal)"
+    }
+   ],
+   "phrases": [
+    {
+     "fr": "C'est ouf, quand même.",
+     "en": "That's wild, honestly. (very informal)"
+    },
+    {
+     "fr": "J'ai plus un rond.",
+     "en": "I'm flat broke. (informal)"
+    },
+    {
+     "fr": "Je kiffe grave.",
+     "en": "I'm totally loving it. (very informal)"
+    },
+    {
+     "fr": "Il est relou, lui.",
+     "en": "This guy is so annoying. (very informal)"
+    },
+    {
+     "fr": "On se fait une bouffe ?",
+     "en": "Wanna grab some food? (informal)"
+    },
+    {
+     "fr": "Chuis vénère, là.",
+     "en": "I'm so mad right now. (very informal)"
+    },
+    {
+     "fr": "Laisse tomber, c'est mort.",
+     "en": "Forget it, it's not happening. (informal)"
+    }
+   ],
+   "dialogue": {
+    "title": "Slang slip-up at the office",
+    "lines": [
+     {
+      "who": "Léo",
+      "fr": "Inès, faut que je te raconte. J'ai dit « chelou » en pleine réunion.",
+      "en": "Inès, I've gotta tell you this. I said 'chelou' in the middle of a meeting."
+     },
+     {
+      "who": "Inès",
+      "fr": "Non, t'as pas fait ça ?! Devant ton chef ?",
+      "en": "No, you didn't?! In front of your boss?"
+     },
+     {
+      "who": "Léo",
+      "fr": "Bah si. J'ai dit « les chiffres sont chelous »... Gros silence.",
+      "en": "Yep. I said 'the numbers are sketchy'... Dead silence."
+     },
+     {
+      "who": "Inès",
+      "fr": "T'es un ouf, toi. Y'a des mots, tu les gardes pour les potes.",
+      "en": "You're insane. Some words you keep for your buddies."
+     },
+     {
+      "who": "Léo",
+      "fr": "Chais pas, ça sort tout seul ! Je bosse trop, chuis crevé.",
+      "en": "I dunno, it just slips out! I work too much, I'm exhausted."
+     },
+     {
+      "who": "Inès",
+      "fr": "Bon, et ton chef, il a dit quoi ?",
+      "en": "Okay, and your boss, what did he say?"
+     },
+     {
+      "who": "Léo",
+      "fr": "Il a rigolé, en fait. Il a dit « effectivement, c'est chelou ».",
+      "en": "He actually laughed. He said 'indeed, it is sketchy'."
+     },
+     {
+      "who": "Inès",
+      "fr": "T'as trop de chance. Bref, on fête ça ? Il me reste un peu de fric.",
+      "en": "You're so lucky. Anyway, shall we celebrate? I've still got a bit of cash."
+     }
+    ]
+   },
+   "culture": "Verlan was born in the working-class suburbs of Paris and spread through music and film until words like 'meuf' and 'ouf' made it into the dictionary. The French code-switch constantly: the same person says 'chuis vénère' to a friend and 'je suis contrarié' to a client — mastering when NOT to use slang is the real skill.",
+   "mission": "Review week: re-listen to the dialogue, clear your flashcards, then do a free Talk session using this week's theme. Read the culture note — it's your mingle fuel.",
+   "checkpoint": "Complete a full 'day in France' scenario chain: café, métro problem, work meeting, apéro with friends — all in French"
+  }
+ ],
+ "themes": [
+  "Necessity & desires",
+  "Debating & opinions",
+  "Humor & banter",
+  "Verlan & slang"
+ ]
+}

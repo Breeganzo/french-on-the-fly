@@ -1,0 +1,58 @@
+{
+  "week": 16,
+  "month": 4,
+  "cefr": "A2",
+  "theme": "Pronouns y & en + quantities — beaucoup de, assez de",
+  "title": "Y and En: Tiny Words, Huge Mileage",
+  "grammar": {
+    "title": "Les pronoms y et en + quantities",
+    "explain": "Y replaces à + a place (or thing): tu vas au marché ? j'y vais — it's the « there » French refuses to leave out. En replaces de + something, especially quantities: tu veux du café ? j'en veux bien; des tomates ? j'en prends un kilo. Both sit right before the verb, like le and la. Quantity words are refreshingly simple: beaucoup de, assez de, trop de, un peu de — always plain de, never du or des. These two pronouns are everywhere in spoken French (on y va ! j'en peux plus !), so let your ear collect the set phrases first.",
+    "examples": [
+      {"fr": "Tu vas au marché ? — Oui, j'y vais maintenant.", "en": "Are you going to the market? — Yes, I'm heading there now."},
+      {"fr": "Tu veux du café ? — Oui, j'en veux bien.", "en": "Do you want coffee? — Yes, I'd love some."},
+      {"fr": "Des tomates ? J'en ai acheté un kilo.", "en": "Tomatoes? I bought a kilo."},
+      {"fr": "Il y a beaucoup de monde ici.", "en": "There are a lot of people here."},
+      {"fr": "Tu as assez d'argent ? — Non, je n'en ai pas assez.", "en": "Do you have enough money? — No, I don't have enough."}
+    ]
+  },
+  "vocab": [
+    {"fr": "beaucoup de", "en": "a lot of"},
+    {"fr": "assez de", "en": "enough"},
+    {"fr": "trop de", "en": "too much, too many"},
+    {"fr": "un peu de", "en": "a little"},
+    {"fr": "un kilo de", "en": "a kilo of"},
+    {"fr": "une bouteille de", "en": "a bottle of"},
+    {"fr": "un morceau de", "en": "a piece of"},
+    {"fr": "le marché", "en": "the market"},
+    {"fr": "les fruits", "en": "fruit"},
+    {"fr": "les légumes", "en": "vegetables"},
+    {"fr": "le fromage", "en": "cheese"},
+    {"fr": "le pain", "en": "bread"},
+    {"fr": "acheter", "en": "to buy"},
+    {"fr": "goûter", "en": "to taste, to try"}
+  ],
+  "phrases": [
+    {"fr": "J'y vais !", "en": "I'm off!"},
+    {"fr": "On y va ?", "en": "Shall we go?"},
+    {"fr": "T'en veux ?", "en": "Want some?"},
+    {"fr": "Y'en a plus.", "en": "There's none left."},
+    {"fr": "J'en peux plus.", "en": "I can't take it anymore."},
+    {"fr": "T'inquiète, je m'en occupe.", "en": "Don't worry, I'll take care of it."},
+    {"fr": "Y'a trop de monde.", "en": "It's way too crowded."}
+  ],
+  "dialogue": {
+    "title": "At the Sunday market",
+    "lines": [
+      {"who": "Rémi", "fr": "Bon, il nous faut quoi pour ce soir ?", "en": "OK, what do we need for tonight?"},
+      {"who": "Awa", "fr": "Des tomates. Prends-en un kilo, on fait une grosse salade.", "en": "Tomatoes. Get a kilo — we're making a big salad."},
+      {"who": "Rémi", "fr": "Et du fromage ? Je vais en prendre trois, non ? Le chèvre a l'air incroyable.", "en": "And cheese? I'll grab three, right? The goat cheese looks amazing."},
+      {"who": "Awa", "fr": "Trois fromages pour deux personnes ? T'en as pas déjà plein le frigo ?", "en": "Three cheeses for two people? Isn't your fridge already full of it?"},
+      {"who": "Rémi", "fr": "Bah... y'en a plus, en fait. J'ai tout mangé hier soir.", "en": "Well... there's none left, actually. I ate it all last night."},
+      {"who": "Awa", "fr": "T'es pas possible. Bon, et le pain ? On en prend une ou deux baguettes ?", "en": "You're unbelievable. OK, and bread? Are we getting one baguette or two?"},
+      {"who": "Rémi", "fr": "Deux. Et après, on va au café d'à côté ? J'y ai vu une terrasse super.", "en": "Two. And afterwards, how about the café next door? I spotted a great terrace there."},
+      {"who": "Awa", "fr": "Vendu. Mais c'est toi qui portes les courses !", "en": "Sold. But you're carrying the groceries!"}
+    ]
+  },
+  "culture": "The Sunday-morning open-air market is a ritual in most French towns: vendors expect you to chat and taste before buying — but never handle the produce yourself without asking first.",
+  "scenario_hint": "Do your market shopping: ask for quantities, turn down extras, and answer the vendor's questions using en and y."
+}

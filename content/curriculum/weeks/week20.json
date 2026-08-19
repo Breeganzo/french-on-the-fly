@@ -1,0 +1,59 @@
+{
+  "week": 20,
+  "month": 5,
+  "cefr": "A2-B1",
+  "theme": "Comparatives & superlatives — feedback & recommendations",
+  "title": "The Best Choice: Comparing and Recommending",
+  "grammar": {
+    "title": "Comparatives and superlatives",
+    "explain": "To compare, wrap an adjective in plus... que (more than), moins... que (less than) or aussi... que (as... as): cette option est plus rapide que l'autre. For the superlative, add le/la/les: c'est la solution la plus simple, or with a group, le meilleur restaurant du quartier. Two irregulars trip everyone up: bon becomes meilleur (better, adjective) while bien becomes mieux (better, adverb) — so un meilleur outil, but ça marche mieux. Nail meilleur vs mieux and you can give feedback, rank options and make recommendations like a pro.",
+    "examples": [
+      {"fr": "Cette solution est plus simple que l'autre.", "en": "This solution is simpler than the other one."},
+      {"fr": "C'est le meilleur restaurant du quartier.", "en": "It's the best restaurant in the neighborhood."},
+      {"fr": "Ton idée est aussi intéressante que la mienne.", "en": "Your idea is as interesting as mine."},
+      {"fr": "Ça marche mieux qu'avant.", "en": "It works better than before."},
+      {"fr": "C'est l'option la moins chère, mais pas la plus rapide.", "en": "It's the cheapest option, but not the fastest."}
+    ]
+  },
+  "vocab": [
+    {"fr": "meilleur(e)", "en": "better, best (adjective)"},
+    {"fr": "mieux", "en": "better (adverb)"},
+    {"fr": "pire", "en": "worse"},
+    {"fr": "plus... que", "en": "more... than"},
+    {"fr": "moins... que", "en": "less... than"},
+    {"fr": "aussi... que", "en": "as... as"},
+    {"fr": "efficace", "en": "efficient, effective"},
+    {"fr": "cher / chère", "en": "expensive"},
+    {"fr": "rapide", "en": "fast"},
+    {"fr": "fiable", "en": "reliable"},
+    {"fr": "une option", "en": "an option"},
+    {"fr": "un choix", "en": "a choice"},
+    {"fr": "recommander", "en": "to recommend"},
+    {"fr": "comparer", "en": "to compare"}
+  ],
+  "phrases": [
+    {"fr": "C'est mieux comme ça.", "en": "It's better this way."},
+    {"fr": "Y'a pas mieux.", "en": "You can't beat it."},
+    {"fr": "Franchement, c'est le top.", "en": "Honestly, it's the best."},
+    {"fr": "C'est de mieux en mieux.", "en": "It keeps getting better."},
+    {"fr": "Ça pourrait être pire.", "en": "It could be worse."},
+    {"fr": "Je te le recommande à fond.", "en": "I totally recommend it."},
+    {"fr": "Entre les deux, mon cœur balance.", "en": "I'm torn between the two."}
+  ],
+  "dialogue": {
+    "title": "Choosing the new tool",
+    "lines": [
+      {"who": "Sophie", "fr": "Bon, Laurent, il faut trancher : on prend quel outil pour le projet ?", "en": "OK Laurent, we need to make a call: which tool are we going with for the project?"},
+      {"who": "Laurent", "fr": "Pour moi, le premier est plus simple à installer, mais le deuxième est beaucoup plus fiable.", "en": "For me, the first one is easier to install, but the second is way more reliable."},
+      {"who": "Sophie", "fr": "Oui, mais le deuxième est aussi deux fois plus cher. Le client va adorer...", "en": "Yes, but the second one is also twice as expensive. The client's going to love that..."},
+      {"who": "Laurent", "fr": "Bah, en fait, il est moins cher qu'avant. Ils ont baissé leurs prix le mois dernier.", "en": "Well, actually, it's cheaper than it used to be. They lowered their prices last month."},
+      {"who": "Sophie", "fr": "Ah, ça change tout. Et niveau support, c'est lequel le mieux ?", "en": "Ah, that changes everything. And support-wise, which one's better?"},
+      {"who": "Laurent", "fr": "Le deuxième, sans hésiter. Leur équipe répond plus vite, et franchement, la doc est bien meilleure.", "en": "The second, hands down. Their team responds faster, and honestly, the documentation is much better."},
+      {"who": "Sophie", "fr": "Du coup, c'est décidé : on recommande le deuxième au client. T'es d'accord ?", "en": "So it's settled: we recommend the second one to the client. Agreed?"},
+      {"who": "Laurent", "fr": "À cent pour cent. C'est le meilleur choix. Et la meilleure nouvelle, c'est qu'on finit la réunion en avance !", "en": "A hundred percent. It's the best choice. And the best news is we're finishing the meeting early!"}
+    ]
+  },
+  "culture": "French professional praise runs on understatement: « c'est pas mal » often means « really good », and a recommendation is expected to come with ranked reasons — your comparison will be challenged, so defend it with a smile.",
+  "scenario_hint": "Compare two options for a work decision — price, speed, reliability — and convince your colleague which one is the best choice.",
+  "checkpoint": "Describe your job and compare two options a colleague proposed, entirely in French."
+}

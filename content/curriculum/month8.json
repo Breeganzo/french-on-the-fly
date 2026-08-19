@@ -1,0 +1,1916 @@
+{
+ "month": 8,
+ "cefr": "B1-B2",
+ "lessons": [
+  {
+   "week": 29,
+   "month": 8,
+   "cefr": "B1-B2",
+   "theme": "Professional meetings",
+   "day": 169,
+   "id": "w29d1",
+   "title": "Taking the floor: meetings that flow — New ground I",
+   "kind": "new",
+   "grammar": {
+    "title": "Structuring your speech — d'abord, ensuite, du coup",
+    "explain": "French listeners expect your ideas to arrive with signposts: 'd'abord' (first), 'ensuite' (then), 'enfin' (finally) frame a presentation, while 'du coup' (so / as a result) is the glue of everyday spoken French, linking a cause to what happens next. 'Donc' does the same job but sounds a touch more formal, and 'bref' lets you cut a long story short. In a meeting, opening with 'D'abord, je vais vous présenter...' instantly makes you sound organized, even if your French is imperfect. The trick is to say the connector first, pause, then deliver the idea — the connector buys you thinking time.",
+    "examples": [
+     {
+      "fr": "D'abord, je vais vous présenter le contexte, ensuite on verra les chiffres.",
+      "en": "First I'll walk you through the context, then we'll look at the numbers."
+     },
+     {
+      "fr": "Le serveur est tombé en panne, du coup on a pris du retard.",
+      "en": "The server went down, so we fell behind."
+     },
+     {
+      "fr": "Ensuite, on passera aux questions, si vous voulez bien.",
+      "en": "After that, we'll move on to questions, if that's alright."
+     },
+     {
+      "fr": "Bref, il nous faut une semaine de plus.",
+      "en": "Long story short, we need one more week."
+     },
+     {
+      "fr": "Enfin, je terminerai par les prochaines étapes.",
+      "en": "Finally, I'll wrap up with the next steps."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "une réunion",
+     "en": "a meeting"
+    },
+    {
+     "fr": "l'ordre du jour",
+     "en": "the agenda"
+    },
+    {
+     "fr": "un compte rendu",
+     "en": "meeting minutes, a recap"
+    },
+    {
+     "fr": "une diapo",
+     "en": "a slide (short for 'diapositive')"
+    },
+    {
+     "fr": "un livrable",
+     "en": "a deliverable"
+    },
+    {
+     "fr": "une échéance",
+     "en": "a deadline, a due date"
+    },
+    {
+     "fr": "prendre la parole",
+     "en": "to take the floor, to start speaking"
+    }
+   ],
+   "mission": "Read the grammar point aloud, listen to every example, then add today's vocab to your flashcards. Say each word out loud 3 times."
+  },
+  {
+   "week": 29,
+   "month": 8,
+   "cefr": "B1-B2",
+   "theme": "Professional meetings",
+   "day": 170,
+   "id": "w29d2",
+   "title": "Taking the floor: meetings that flow — New ground II",
+   "kind": "new",
+   "vocab": [
+    {
+     "fr": "un point d'étape",
+     "en": "a progress check-in"
+    },
+    {
+     "fr": "une piste",
+     "en": "a lead, a possible approach"
+    },
+    {
+     "fr": "un retour",
+     "en": "feedback"
+    },
+    {
+     "fr": "reporter",
+     "en": "to postpone"
+    },
+    {
+     "fr": "trancher",
+     "en": "to make the final call, to decide"
+    },
+    {
+     "fr": "avancer",
+     "en": "to make progress"
+    },
+    {
+     "fr": "un enjeu",
+     "en": "what's at stake, a key issue"
+    }
+   ],
+   "phrases": [
+    {
+     "fr": "Je me permets de vous interrompre deux secondes.",
+     "en": "Sorry to interrupt you for just a second."
+    },
+    {
+     "fr": "Si je peux me permettre, j'ajouterais un truc.",
+     "en": "If I may, I'd add one thing."
+    },
+    {
+     "fr": "On peut passer au point suivant ?",
+     "en": "Can we move on to the next item?"
+    },
+    {
+     "fr": "Pour résumer, on est d'accord sur l'essentiel.",
+     "en": "To sum up, we agree on the main points."
+    },
+    {
+     "fr": "Je reviens vers vous d'ici demain.",
+     "en": "I'll get back to you by tomorrow."
+    },
+    {
+     "fr": "Du coup, on part là-dessus ?",
+     "en": "So, are we going with that?"
+    },
+    {
+     "fr": "Attends, j'ai pas fini mon idée.",
+     "en": "Hang on, I haven't finished my point."
+    }
+   ],
+   "mission": "Learn today's vocab, then the phrases — these are chunks to memorize whole. Listen and repeat each phrase until it flows."
+  },
+  {
+   "week": 29,
+   "month": 8,
+   "cefr": "B1-B2",
+   "theme": "Professional meetings",
+   "day": 171,
+   "id": "w29d3",
+   "title": "Taking the floor: meetings that flow — Dialogue day",
+   "kind": "dialogue",
+   "dialogue": {
+    "title": "The Monday team check-in",
+    "lines": [
+     {
+      "who": "Claire",
+      "fr": "Bon, d'abord un point rapide sur le projet : on a fini la phase de test vendredi.",
+      "en": "Right, first a quick project update: we finished the testing phase on Friday."
+     },
+     {
+      "who": "Karim",
+      "fr": "Nickel. Et du coup, on lance la mise en prod quand ?",
+      "en": "Great. So when do we go live?"
+     },
+     {
+      "who": "Claire",
+      "fr": "Justement, j'ai une idée. D'abord on déploie sur dix pour cent des utilisateurs, ensuite on élargit si tout tient.",
+      "en": "Funny you should ask — I have an idea. First we roll out to ten percent of users, then we widen it if everything holds."
+     },
+     {
+      "who": "Karim",
+      "fr": "Je me permets de t'interrompre deux secondes : le client est au courant ?",
+      "en": "Let me jump in for two seconds — does the client know?"
+     },
+     {
+      "who": "Claire",
+      "fr": "Pas encore, je voulais valider avec l'équipe avant.",
+      "en": "Not yet, I wanted to run it by the team first."
+     },
+     {
+      "who": "Karim",
+      "fr": "OK. Moi je dis banco, mais du coup faut le prévenir aujourd'hui, hein.",
+      "en": "OK. I say go for it, but then we need to give him a heads-up today, right."
+     },
+     {
+      "who": "Claire",
+      "fr": "Bah oui, t'as raison. Je l'appelle juste après la réunion.",
+      "en": "Yeah, you're right. I'll call him right after the meeting."
+     },
+     {
+      "who": "Karim",
+      "fr": "Parfait. Bref, on tient enfin un vrai plan !",
+      "en": "Perfect. Anyway — we finally have an actual plan!"
+     }
+    ]
+   },
+   "mission": "Listen to the full dialogue twice. Then SHADOW it: play each line and speak along, copying the rhythm. Finish by recording the longest line in the Pronunciation Studio."
+  },
+  {
+   "week": 29,
+   "month": 8,
+   "cefr": "B1-B2",
+   "theme": "Professional meetings",
+   "day": 172,
+   "id": "w29d4",
+   "title": "Taking the floor: meetings that flow — Drill day",
+   "kind": "drill",
+   "grammar": {
+    "title": "Structuring your speech — d'abord, ensuite, du coup",
+    "explain": "French listeners expect your ideas to arrive with signposts: 'd'abord' (first), 'ensuite' (then), 'enfin' (finally) frame a presentation, while 'du coup' (so / as a result) is the glue of everyday spoken French, linking a cause to what happens next. 'Donc' does the same job but sounds a touch more formal, and 'bref' lets you cut a long story short. In a meeting, opening with 'D'abord, je vais vous présenter...' instantly makes you sound organized, even if your French is imperfect. The trick is to say the connector first, pause, then deliver the idea — the connector buys you thinking time.",
+    "examples": [
+     {
+      "fr": "D'abord, je vais vous présenter le contexte, ensuite on verra les chiffres.",
+      "en": "First I'll walk you through the context, then we'll look at the numbers."
+     },
+     {
+      "fr": "Le serveur est tombé en panne, du coup on a pris du retard.",
+      "en": "The server went down, so we fell behind."
+     },
+     {
+      "fr": "Ensuite, on passera aux questions, si vous voulez bien.",
+      "en": "After that, we'll move on to questions, if that's alright."
+     },
+     {
+      "fr": "Bref, il nous faut une semaine de plus.",
+      "en": "Long story short, we need one more week."
+     },
+     {
+      "fr": "Enfin, je terminerai par les prochaines étapes.",
+      "en": "Finally, I'll wrap up with the next steps."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "une réunion",
+     "en": "a meeting"
+    },
+    {
+     "fr": "l'ordre du jour",
+     "en": "the agenda"
+    },
+    {
+     "fr": "un compte rendu",
+     "en": "meeting minutes, a recap"
+    },
+    {
+     "fr": "une diapo",
+     "en": "a slide (short for 'diapositive')"
+    },
+    {
+     "fr": "un livrable",
+     "en": "a deliverable"
+    },
+    {
+     "fr": "une échéance",
+     "en": "a deadline, a due date"
+    },
+    {
+     "fr": "prendre la parole",
+     "en": "to take the floor, to start speaking"
+    },
+    {
+     "fr": "un point d'étape",
+     "en": "a progress check-in"
+    },
+    {
+     "fr": "une piste",
+     "en": "a lead, a possible approach"
+    },
+    {
+     "fr": "un retour",
+     "en": "feedback"
+    },
+    {
+     "fr": "reporter",
+     "en": "to postpone"
+    },
+    {
+     "fr": "trancher",
+     "en": "to make the final call, to decide"
+    },
+    {
+     "fr": "avancer",
+     "en": "to make progress"
+    },
+    {
+     "fr": "un enjeu",
+     "en": "what's at stake, a key issue"
+    }
+   ],
+   "mission": "Heavy drill day: clear your flashcard queue, run a conjugation sprint, and do a listening drill. Short lesson, long practice."
+  },
+  {
+   "week": 29,
+   "month": 8,
+   "cefr": "B1-B2",
+   "theme": "Professional meetings",
+   "day": 173,
+   "id": "w29d5",
+   "title": "Taking the floor: meetings that flow — Scenario day",
+   "kind": "scenario",
+   "phrases": [
+    {
+     "fr": "Je me permets de vous interrompre deux secondes.",
+     "en": "Sorry to interrupt you for just a second."
+    },
+    {
+     "fr": "Si je peux me permettre, j'ajouterais un truc.",
+     "en": "If I may, I'd add one thing."
+    },
+    {
+     "fr": "On peut passer au point suivant ?",
+     "en": "Can we move on to the next item?"
+    },
+    {
+     "fr": "Pour résumer, on est d'accord sur l'essentiel.",
+     "en": "To sum up, we agree on the main points."
+    },
+    {
+     "fr": "Je reviens vers vous d'ici demain.",
+     "en": "I'll get back to you by tomorrow."
+    },
+    {
+     "fr": "Du coup, on part là-dessus ?",
+     "en": "So, are we going with that?"
+    },
+    {
+     "fr": "Attends, j'ai pas fini mon idée.",
+     "en": "Hang on, I haven't finished my point."
+    }
+   ],
+   "scenario_hint": "Roleplay presenting a project idea in a team meeting: structure it with 'd'abord / ensuite / du coup' and handle one polite interruption.",
+   "mission": "Roleplay presenting a project idea in a team meeting: structure it with 'd'abord / ensuite / du coup' and handle one polite interruption."
+  },
+  {
+   "week": 29,
+   "month": 8,
+   "cefr": "B1-B2",
+   "theme": "Professional meetings",
+   "day": 174,
+   "id": "w29d6",
+   "title": "Taking the floor: meetings that flow — Weekly review",
+   "kind": "review",
+   "vocab": [
+    {
+     "fr": "une réunion",
+     "en": "a meeting"
+    },
+    {
+     "fr": "l'ordre du jour",
+     "en": "the agenda"
+    },
+    {
+     "fr": "un compte rendu",
+     "en": "meeting minutes, a recap"
+    },
+    {
+     "fr": "une diapo",
+     "en": "a slide (short for 'diapositive')"
+    },
+    {
+     "fr": "un livrable",
+     "en": "a deliverable"
+    },
+    {
+     "fr": "une échéance",
+     "en": "a deadline, a due date"
+    },
+    {
+     "fr": "prendre la parole",
+     "en": "to take the floor, to start speaking"
+    },
+    {
+     "fr": "un point d'étape",
+     "en": "a progress check-in"
+    },
+    {
+     "fr": "une piste",
+     "en": "a lead, a possible approach"
+    },
+    {
+     "fr": "un retour",
+     "en": "feedback"
+    },
+    {
+     "fr": "reporter",
+     "en": "to postpone"
+    },
+    {
+     "fr": "trancher",
+     "en": "to make the final call, to decide"
+    },
+    {
+     "fr": "avancer",
+     "en": "to make progress"
+    },
+    {
+     "fr": "un enjeu",
+     "en": "what's at stake, a key issue"
+    }
+   ],
+   "phrases": [
+    {
+     "fr": "Je me permets de vous interrompre deux secondes.",
+     "en": "Sorry to interrupt you for just a second."
+    },
+    {
+     "fr": "Si je peux me permettre, j'ajouterais un truc.",
+     "en": "If I may, I'd add one thing."
+    },
+    {
+     "fr": "On peut passer au point suivant ?",
+     "en": "Can we move on to the next item?"
+    },
+    {
+     "fr": "Pour résumer, on est d'accord sur l'essentiel.",
+     "en": "To sum up, we agree on the main points."
+    },
+    {
+     "fr": "Je reviens vers vous d'ici demain.",
+     "en": "I'll get back to you by tomorrow."
+    },
+    {
+     "fr": "Du coup, on part là-dessus ?",
+     "en": "So, are we going with that?"
+    },
+    {
+     "fr": "Attends, j'ai pas fini mon idée.",
+     "en": "Hang on, I haven't finished my point."
+    }
+   ],
+   "dialogue": {
+    "title": "The Monday team check-in",
+    "lines": [
+     {
+      "who": "Claire",
+      "fr": "Bon, d'abord un point rapide sur le projet : on a fini la phase de test vendredi.",
+      "en": "Right, first a quick project update: we finished the testing phase on Friday."
+     },
+     {
+      "who": "Karim",
+      "fr": "Nickel. Et du coup, on lance la mise en prod quand ?",
+      "en": "Great. So when do we go live?"
+     },
+     {
+      "who": "Claire",
+      "fr": "Justement, j'ai une idée. D'abord on déploie sur dix pour cent des utilisateurs, ensuite on élargit si tout tient.",
+      "en": "Funny you should ask — I have an idea. First we roll out to ten percent of users, then we widen it if everything holds."
+     },
+     {
+      "who": "Karim",
+      "fr": "Je me permets de t'interrompre deux secondes : le client est au courant ?",
+      "en": "Let me jump in for two seconds — does the client know?"
+     },
+     {
+      "who": "Claire",
+      "fr": "Pas encore, je voulais valider avec l'équipe avant.",
+      "en": "Not yet, I wanted to run it by the team first."
+     },
+     {
+      "who": "Karim",
+      "fr": "OK. Moi je dis banco, mais du coup faut le prévenir aujourd'hui, hein.",
+      "en": "OK. I say go for it, but then we need to give him a heads-up today, right."
+     },
+     {
+      "who": "Claire",
+      "fr": "Bah oui, t'as raison. Je l'appelle juste après la réunion.",
+      "en": "Yeah, you're right. I'll call him right after the meeting."
+     },
+     {
+      "who": "Karim",
+      "fr": "Parfait. Bref, on tient enfin un vrai plan !",
+      "en": "Perfect. Anyway — we finally have an actual plan!"
+     }
+    ]
+   },
+   "culture": "French meetings often open with a 'tour de table' where everyone speaks in turn, and brief interruptions are read as engagement rather than rudeness — as long as you frame them with 'je me permets' or 'juste une seconde'. Whoever writes the 'compte rendu' quietly holds real power: it becomes the official version of what was decided.",
+   "mission": "Review week: re-listen to the dialogue, clear your flashcards, then do a free Talk session using this week's theme. Read the culture note — it's your mingle fuel."
+  },
+  {
+   "week": 30,
+   "month": 8,
+   "cefr": "B1-B2",
+   "theme": "Disagreement & negotiation",
+   "day": 175,
+   "id": "w30d1",
+   "title": "Pushing back without burning bridges — New ground I",
+   "kind": "new",
+   "grammar": {
+    "title": "The diplomatic conditional — softening what you say",
+    "explain": "To disagree in French without sounding aggressive, swap the present for the conditional: 'il faut' becomes 'il faudrait' (we should probably), 'je vois' becomes 'je verrais plutôt' (I'd rather see). Pair it with hedges like 'peut-être' and 'plutôt' and your objection lands as a suggestion. Another key move: 'je ne suis pas sûr que' triggers the subjunctive ('que ce soit') and is far more diplomatic than a flat 'non'. Finally, 'à ta place, je...' plus the conditional lets you give strong advice while pretending it's just a thought experiment.",
+    "examples": [
+     {
+      "fr": "Je verrais plutôt les choses autrement.",
+      "en": "I'd see things a bit differently."
+     },
+     {
+      "fr": "Il faudrait peut-être revoir le planning.",
+      "en": "We should maybe rethink the schedule."
+     },
+     {
+      "fr": "Je ne suis pas sûr que ce soit la bonne approche.",
+      "en": "I'm not sure that's the right approach."
+     },
+     {
+      "fr": "On pourrait couper la poire en deux, non ?",
+      "en": "We could meet halfway, couldn't we?"
+     },
+     {
+      "fr": "À ta place, j'attendrais le retour du client.",
+      "en": "If I were you, I'd wait for the client's feedback."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "un désaccord",
+     "en": "a disagreement"
+    },
+    {
+     "fr": "un compromis",
+     "en": "a compromise"
+    },
+    {
+     "fr": "une concession",
+     "en": "a concession"
+    },
+    {
+     "fr": "céder",
+     "en": "to give in"
+    },
+    {
+     "fr": "négocier",
+     "en": "to negotiate"
+    },
+    {
+     "fr": "un point de blocage",
+     "en": "a sticking point"
+    },
+    {
+     "fr": "une contrepartie",
+     "en": "something in return, a trade-off"
+    }
+   ],
+   "mission": "Read the grammar point aloud, listen to every example, then add today's vocab to your flashcards. Say each word out loud 3 times."
+  },
+  {
+   "week": 30,
+   "month": 8,
+   "cefr": "B1-B2",
+   "theme": "Disagreement & negotiation",
+   "day": 176,
+   "id": "w30d2",
+   "title": "Pushing back without burning bridges — New ground II",
+   "kind": "new",
+   "vocab": [
+    {
+     "fr": "faire une croix sur",
+     "en": "to give up on, to write off"
+    },
+    {
+     "fr": "revoir à la baisse",
+     "en": "to scale down, to lower (expectations, a target)"
+    },
+    {
+     "fr": "un terrain d'entente",
+     "en": "common ground"
+    },
+    {
+     "fr": "nuancer",
+     "en": "to qualify, to add nuance"
+    },
+    {
+     "fr": "s'aligner",
+     "en": "to get on the same page"
+    },
+    {
+     "fr": "une marge de manœuvre",
+     "en": "room for maneuver, wiggle room"
+    },
+    {
+     "fr": "assouplir",
+     "en": "to soften, to relax (a position, a rule)"
+    }
+   ],
+   "phrases": [
+    {
+     "fr": "Je vois ce que tu veux dire, mais...",
+     "en": "I see what you mean, but..."
+    },
+    {
+     "fr": "On n'est pas obligés de trancher aujourd'hui.",
+     "en": "We don't have to decide today."
+    },
+    {
+     "fr": "Coupons la poire en deux.",
+     "en": "Let's split the difference."
+    },
+    {
+     "fr": "En l'état, ça me semble compliqué.",
+     "en": "As it stands, that seems tricky to me."
+    },
+    {
+     "fr": "Qu'est-ce que tu proposes, concrètement ?",
+     "en": "What do you suggest, concretely?"
+    },
+    {
+     "fr": "Là-dessus, je te rejoins.",
+     "en": "On that point, I'm with you."
+    },
+    {
+     "fr": "OK, mais en contrepartie, on décale la deadline.",
+     "en": "OK, but in exchange, we push the deadline."
+    }
+   ],
+   "mission": "Learn today's vocab, then the phrases — these are chunks to memorize whole. Listen and repeat each phrase until it flows."
+  },
+  {
+   "week": 30,
+   "month": 8,
+   "cefr": "B1-B2",
+   "theme": "Disagreement & negotiation",
+   "day": 177,
+   "id": "w30d3",
+   "title": "Pushing back without burning bridges — Dialogue day",
+   "kind": "dialogue",
+   "dialogue": {
+    "title": "The impossible deadline",
+    "lines": [
+     {
+      "who": "Sophie",
+      "fr": "Bon, le client veut tout pour vendredi. Je sais, je sais...",
+      "en": "So, the client wants everything by Friday. I know, I know..."
+     },
+     {
+      "who": "Julien",
+      "fr": "Vendredi ? Franchement, c'est pas jouable. On a trois jours de tests rien que sur le paiement.",
+      "en": "Friday? Honestly, that's not doable. We've got three days of testing just on the payment module."
+     },
+     {
+      "who": "Sophie",
+      "fr": "Je vois ce que tu veux dire, mais on peut pas se permettre de le braquer.",
+      "en": "I see what you mean, but we can't afford to get his back up."
+     },
+     {
+      "who": "Julien",
+      "fr": "Et moi je suis pas sûr que livrer un truc bancal, ce soit mieux, hein.",
+      "en": "And I'm not sure shipping something shaky is any better, you know."
+     },
+     {
+      "who": "Sophie",
+      "fr": "OK. Et si on livrait l'essentiel vendredi, et le paiement mardi ?",
+      "en": "OK. What if we delivered the core on Friday, and payments on Tuesday?"
+     },
+     {
+      "who": "Julien",
+      "fr": "Ça, ça me semble jouable. Mais en contrepartie, personne me rajoute de tickets d'ici là.",
+      "en": "Now that seems doable. But in exchange, nobody piles more tickets on my plate before then."
+     },
+     {
+      "who": "Sophie",
+      "fr": "Marché conclu. Je gèle le périmètre, promis.",
+      "en": "Deal. I'll freeze the scope, promise."
+     },
+     {
+      "who": "Julien",
+      "fr": "Bah tu vois, quand tu veux ! On l'a trouvé, notre terrain d'entente.",
+      "en": "See, you can do it when you try! We found our common ground."
+     }
+    ]
+   },
+   "mission": "Listen to the full dialogue twice. Then SHADOW it: play each line and speak along, copying the rhythm. Finish by recording the longest line in the Pronunciation Studio."
+  },
+  {
+   "week": 30,
+   "month": 8,
+   "cefr": "B1-B2",
+   "theme": "Disagreement & negotiation",
+   "day": 178,
+   "id": "w30d4",
+   "title": "Pushing back without burning bridges — Drill day",
+   "kind": "drill",
+   "grammar": {
+    "title": "The diplomatic conditional — softening what you say",
+    "explain": "To disagree in French without sounding aggressive, swap the present for the conditional: 'il faut' becomes 'il faudrait' (we should probably), 'je vois' becomes 'je verrais plutôt' (I'd rather see). Pair it with hedges like 'peut-être' and 'plutôt' and your objection lands as a suggestion. Another key move: 'je ne suis pas sûr que' triggers the subjunctive ('que ce soit') and is far more diplomatic than a flat 'non'. Finally, 'à ta place, je...' plus the conditional lets you give strong advice while pretending it's just a thought experiment.",
+    "examples": [
+     {
+      "fr": "Je verrais plutôt les choses autrement.",
+      "en": "I'd see things a bit differently."
+     },
+     {
+      "fr": "Il faudrait peut-être revoir le planning.",
+      "en": "We should maybe rethink the schedule."
+     },
+     {
+      "fr": "Je ne suis pas sûr que ce soit la bonne approche.",
+      "en": "I'm not sure that's the right approach."
+     },
+     {
+      "fr": "On pourrait couper la poire en deux, non ?",
+      "en": "We could meet halfway, couldn't we?"
+     },
+     {
+      "fr": "À ta place, j'attendrais le retour du client.",
+      "en": "If I were you, I'd wait for the client's feedback."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "un désaccord",
+     "en": "a disagreement"
+    },
+    {
+     "fr": "un compromis",
+     "en": "a compromise"
+    },
+    {
+     "fr": "une concession",
+     "en": "a concession"
+    },
+    {
+     "fr": "céder",
+     "en": "to give in"
+    },
+    {
+     "fr": "négocier",
+     "en": "to negotiate"
+    },
+    {
+     "fr": "un point de blocage",
+     "en": "a sticking point"
+    },
+    {
+     "fr": "une contrepartie",
+     "en": "something in return, a trade-off"
+    },
+    {
+     "fr": "faire une croix sur",
+     "en": "to give up on, to write off"
+    },
+    {
+     "fr": "revoir à la baisse",
+     "en": "to scale down, to lower (expectations, a target)"
+    },
+    {
+     "fr": "un terrain d'entente",
+     "en": "common ground"
+    },
+    {
+     "fr": "nuancer",
+     "en": "to qualify, to add nuance"
+    },
+    {
+     "fr": "s'aligner",
+     "en": "to get on the same page"
+    },
+    {
+     "fr": "une marge de manœuvre",
+     "en": "room for maneuver, wiggle room"
+    },
+    {
+     "fr": "assouplir",
+     "en": "to soften, to relax (a position, a rule)"
+    }
+   ],
+   "mission": "Heavy drill day: clear your flashcard queue, run a conjugation sprint, and do a listening drill. Short lesson, long practice."
+  },
+  {
+   "week": 30,
+   "month": 8,
+   "cefr": "B1-B2",
+   "theme": "Disagreement & negotiation",
+   "day": 179,
+   "id": "w30d5",
+   "title": "Pushing back without burning bridges — Scenario day",
+   "kind": "scenario",
+   "phrases": [
+    {
+     "fr": "Je vois ce que tu veux dire, mais...",
+     "en": "I see what you mean, but..."
+    },
+    {
+     "fr": "On n'est pas obligés de trancher aujourd'hui.",
+     "en": "We don't have to decide today."
+    },
+    {
+     "fr": "Coupons la poire en deux.",
+     "en": "Let's split the difference."
+    },
+    {
+     "fr": "En l'état, ça me semble compliqué.",
+     "en": "As it stands, that seems tricky to me."
+    },
+    {
+     "fr": "Qu'est-ce que tu proposes, concrètement ?",
+     "en": "What do you suggest, concretely?"
+    },
+    {
+     "fr": "Là-dessus, je te rejoins.",
+     "en": "On that point, I'm with you."
+    },
+    {
+     "fr": "OK, mais en contrepartie, on décale la deadline.",
+     "en": "OK, but in exchange, we push the deadline."
+    }
+   ],
+   "scenario_hint": "Roleplay negotiating a deadline with a project manager: push back diplomatically, then propose a compromise with a 'contrepartie'.",
+   "mission": "Roleplay negotiating a deadline with a project manager: push back diplomatically, then propose a compromise with a 'contrepartie'."
+  },
+  {
+   "week": 30,
+   "month": 8,
+   "cefr": "B1-B2",
+   "theme": "Disagreement & negotiation",
+   "day": 180,
+   "id": "w30d6",
+   "title": "Pushing back without burning bridges — Weekly review",
+   "kind": "review",
+   "vocab": [
+    {
+     "fr": "un désaccord",
+     "en": "a disagreement"
+    },
+    {
+     "fr": "un compromis",
+     "en": "a compromise"
+    },
+    {
+     "fr": "une concession",
+     "en": "a concession"
+    },
+    {
+     "fr": "céder",
+     "en": "to give in"
+    },
+    {
+     "fr": "négocier",
+     "en": "to negotiate"
+    },
+    {
+     "fr": "un point de blocage",
+     "en": "a sticking point"
+    },
+    {
+     "fr": "une contrepartie",
+     "en": "something in return, a trade-off"
+    },
+    {
+     "fr": "faire une croix sur",
+     "en": "to give up on, to write off"
+    },
+    {
+     "fr": "revoir à la baisse",
+     "en": "to scale down, to lower (expectations, a target)"
+    },
+    {
+     "fr": "un terrain d'entente",
+     "en": "common ground"
+    },
+    {
+     "fr": "nuancer",
+     "en": "to qualify, to add nuance"
+    },
+    {
+     "fr": "s'aligner",
+     "en": "to get on the same page"
+    },
+    {
+     "fr": "une marge de manœuvre",
+     "en": "room for maneuver, wiggle room"
+    },
+    {
+     "fr": "assouplir",
+     "en": "to soften, to relax (a position, a rule)"
+    }
+   ],
+   "phrases": [
+    {
+     "fr": "Je vois ce que tu veux dire, mais...",
+     "en": "I see what you mean, but..."
+    },
+    {
+     "fr": "On n'est pas obligés de trancher aujourd'hui.",
+     "en": "We don't have to decide today."
+    },
+    {
+     "fr": "Coupons la poire en deux.",
+     "en": "Let's split the difference."
+    },
+    {
+     "fr": "En l'état, ça me semble compliqué.",
+     "en": "As it stands, that seems tricky to me."
+    },
+    {
+     "fr": "Qu'est-ce que tu proposes, concrètement ?",
+     "en": "What do you suggest, concretely?"
+    },
+    {
+     "fr": "Là-dessus, je te rejoins.",
+     "en": "On that point, I'm with you."
+    },
+    {
+     "fr": "OK, mais en contrepartie, on décale la deadline.",
+     "en": "OK, but in exchange, we push the deadline."
+    }
+   ],
+   "dialogue": {
+    "title": "The impossible deadline",
+    "lines": [
+     {
+      "who": "Sophie",
+      "fr": "Bon, le client veut tout pour vendredi. Je sais, je sais...",
+      "en": "So, the client wants everything by Friday. I know, I know..."
+     },
+     {
+      "who": "Julien",
+      "fr": "Vendredi ? Franchement, c'est pas jouable. On a trois jours de tests rien que sur le paiement.",
+      "en": "Friday? Honestly, that's not doable. We've got three days of testing just on the payment module."
+     },
+     {
+      "who": "Sophie",
+      "fr": "Je vois ce que tu veux dire, mais on peut pas se permettre de le braquer.",
+      "en": "I see what you mean, but we can't afford to get his back up."
+     },
+     {
+      "who": "Julien",
+      "fr": "Et moi je suis pas sûr que livrer un truc bancal, ce soit mieux, hein.",
+      "en": "And I'm not sure shipping something shaky is any better, you know."
+     },
+     {
+      "who": "Sophie",
+      "fr": "OK. Et si on livrait l'essentiel vendredi, et le paiement mardi ?",
+      "en": "OK. What if we delivered the core on Friday, and payments on Tuesday?"
+     },
+     {
+      "who": "Julien",
+      "fr": "Ça, ça me semble jouable. Mais en contrepartie, personne me rajoute de tickets d'ici là.",
+      "en": "Now that seems doable. But in exchange, nobody piles more tickets on my plate before then."
+     },
+     {
+      "who": "Sophie",
+      "fr": "Marché conclu. Je gèle le périmètre, promis.",
+      "en": "Deal. I'll freeze the scope, promise."
+     },
+     {
+      "who": "Julien",
+      "fr": "Bah tu vois, quand tu veux ! On l'a trouvé, notre terrain d'entente.",
+      "en": "See, you can do it when you try! We found our common ground."
+     }
+    ]
+   },
+   "culture": "In French work culture, open disagreement is not a crisis — a firm 'non' is often the opening move of a negotiation, not the end of it. What matters is form: wrap your pushback in conditionals and 'oui, mais...' and you'll be seen as rigorous rather than difficult.",
+   "mission": "Review week: re-listen to the dialogue, clear your flashcards, then do a free Talk session using this week's theme. Read the culture note — it's your mingle fuel."
+  },
+  {
+   "week": 31,
+   "month": 8,
+   "cefr": "B1-B2",
+   "theme": "Regional France",
+   "day": 181,
+   "id": "w31d1",
+   "title": "One country, many Frenches — New ground I",
+   "kind": "new",
+   "grammar": {
+    "title": "Decoding fast, regional spoken French",
+    "explain": "Real-life French gets compressed: 'je ne sais pas' becomes 'chais pas', 'il y a' becomes 'y'a', 'tu as' becomes 't'as' — learn to hear these reductions and fast speech suddenly slows down. On top of that, regions add their own flavor: in the South, silent final e's come back to life ('mainten-euh'), in the North the ch'ti accent turns 'c'est' into 'ch'est', and Québec French keeps old contractions like 'j'suis' and words France has forgotten. You don't need to imitate any accent — your job is recognition. When you're lost, listen for the anchors (subject, verb, 'pas') and let the rest fall into place.",
+    "examples": [
+     {
+      "fr": "Chais pas, demande à Marc.",
+      "en": "Dunno, ask Marc. (= je ne sais pas)"
+     },
+     {
+      "fr": "Y'a dégun sur la plage ce matin !",
+      "en": "There's nobody on the beach this morning! (Marseille)"
+     },
+     {
+      "fr": "T'inquiète, ça va le faire.",
+      "en": "Don't worry, it'll work out. (= ne t'inquiète pas)"
+     },
+     {
+      "fr": "Ch'est toudis comme cha ichi !",
+      "en": "It's always like that around here! (ch'ti for 'c'est toujours comme ça ici')"
+     },
+     {
+      "fr": "J'suis tanné de c't'hiver-là.",
+      "en": "I'm so sick of this winter. (Québec)"
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "peuchère",
+     "en": "oh dear / poor thing (Marseille)"
+    },
+    {
+     "fr": "dégun",
+     "en": "nobody — 'y'a dégun' = there's no one around (Marseille)"
+    },
+    {
+     "fr": "fada",
+     "en": "crazy, nuts — affectionately (Marseille)"
+    },
+    {
+     "fr": "tarpin",
+     "en": "really, super — 'c'est tarpin bon' (Marseille)"
+    },
+    {
+     "fr": "un cagnard",
+     "en": "blazing sun, scorching heat (the South)"
+    },
+    {
+     "fr": "un gone",
+     "en": "a kid (Lyon)"
+    },
+    {
+     "fr": "le pélo",
+     "en": "the guy, the dude (Lyon)"
+    }
+   ],
+   "mission": "Read the grammar point aloud, listen to every example, then add today's vocab to your flashcards. Say each word out loud 3 times."
+  },
+  {
+   "week": 31,
+   "month": 8,
+   "cefr": "B1-B2",
+   "theme": "Regional France",
+   "day": 182,
+   "id": "w31d2",
+   "title": "One country, many Frenches — New ground II",
+   "kind": "new",
+   "vocab": [
+    {
+     "fr": "la vogue",
+     "en": "the funfair (Lyon)"
+    },
+    {
+     "fr": "biloute",
+     "en": "mate, buddy (the North, ch'ti)"
+    },
+    {
+     "fr": "dracher",
+     "en": "to pour down rain (the North & Belgium)"
+    },
+    {
+     "fr": "braire",
+     "en": "to cry, to whine — lit. 'to bray' (the North)"
+    },
+    {
+     "fr": "un char",
+     "en": "a car (Québec)"
+    },
+    {
+     "fr": "une blonde",
+     "en": "a girlfriend (Québec)"
+    },
+    {
+     "fr": "jaser",
+     "en": "to chat (Québec)"
+    }
+   ],
+   "phrases": [
+    {
+     "fr": "Tu peux répéter moins vite ?",
+     "en": "Can you say that again, a bit slower?"
+    },
+    {
+     "fr": "Il vient d'où, ton accent ?",
+     "en": "Where's your accent from?"
+    },
+    {
+     "fr": "Ça se dit chez toi, ça ?",
+     "en": "Do people actually say that where you're from?"
+    },
+    {
+     "fr": "J'ai rien capté, désolé.",
+     "en": "I didn't catch any of that, sorry."
+    },
+    {
+     "fr": "Chez nous, on dit pas ça du tout.",
+     "en": "Back home, we don't say that at all."
+    },
+    {
+     "fr": "Vas-y mollo sur l'accent !",
+     "en": "Go easy on the accent!"
+    },
+    {
+     "fr": "Ça veut dire quoi, ça, exactement ?",
+     "en": "What does that mean, exactly?"
+    }
+   ],
+   "mission": "Learn today's vocab, then the phrases — these are chunks to memorize whole. Listen and repeat each phrase until it flows."
+  },
+  {
+   "week": 31,
+   "month": 8,
+   "cefr": "B1-B2",
+   "theme": "Regional France",
+   "day": 183,
+   "id": "w31d3",
+   "title": "One country, many Frenches — Dialogue day",
+   "kind": "dialogue",
+   "dialogue": {
+    "title": "Marseille vs Lille, coffee-machine showdown",
+    "lines": [
+     {
+      "who": "Magali",
+      "fr": "Oh peuchère, t'as vu cette pluie ? Chez moi à Marseille, y'a jamais ça.",
+      "en": "Oh good grief, have you seen this rain? Back home in Marseille, we never get this."
+     },
+     {
+      "who": "Baptiste",
+      "fr": "Ça ? C'est rien, biloute. Chez nous dans le Nord, on dit qu'il drache.",
+      "en": "This? This is nothing, pal. Up North we say it's 'draching' — bucketing down."
+     },
+     {
+      "who": "Magali",
+      "fr": "Il « drache » ? T'es fada, ça existe pas ce mot !",
+      "en": "It's 'draching'? You're nuts, that's not even a word!"
+     },
+     {
+      "who": "Baptiste",
+      "fr": "Bah si ! Et « fada », ça veut dire quoi, hein ?",
+      "en": "Sure it is! And what's 'fada' supposed to mean, huh?"
+     },
+     {
+      "who": "Magali",
+      "fr": "Ça veut dire fou, mais gentiment. Comme toi, quoi.",
+      "en": "It means crazy, but in a nice way. Like you, basically."
+     },
+     {
+      "who": "Baptiste",
+      "fr": "Eh, doucement ! Chez nous, quelqu'un qui pleure, on dit qu'il brait.",
+      "en": "Hey, easy now! Where I'm from, when someone cries, we say they're 'braying'."
+     },
+     {
+      "who": "Magali",
+      "fr": "Comme un âne ? Elles sont tarpin bizarres, vos expressions.",
+      "en": "Like a donkey? Your expressions are seriously weird."
+     },
+     {
+      "who": "Baptiste",
+      "fr": "« Tarpin » ? Bon, OK... on a chacun notre dialecte, hein !",
+      "en": "'Tarpin'? Alright, fair enough... we've each got our own dialect!"
+     }
+    ]
+   },
+   "mission": "Listen to the full dialogue twice. Then SHADOW it: play each line and speak along, copying the rhythm. Finish by recording the longest line in the Pronunciation Studio."
+  },
+  {
+   "week": 31,
+   "month": 8,
+   "cefr": "B1-B2",
+   "theme": "Regional France",
+   "day": 184,
+   "id": "w31d4",
+   "title": "One country, many Frenches — Drill day",
+   "kind": "drill",
+   "grammar": {
+    "title": "Decoding fast, regional spoken French",
+    "explain": "Real-life French gets compressed: 'je ne sais pas' becomes 'chais pas', 'il y a' becomes 'y'a', 'tu as' becomes 't'as' — learn to hear these reductions and fast speech suddenly slows down. On top of that, regions add their own flavor: in the South, silent final e's come back to life ('mainten-euh'), in the North the ch'ti accent turns 'c'est' into 'ch'est', and Québec French keeps old contractions like 'j'suis' and words France has forgotten. You don't need to imitate any accent — your job is recognition. When you're lost, listen for the anchors (subject, verb, 'pas') and let the rest fall into place.",
+    "examples": [
+     {
+      "fr": "Chais pas, demande à Marc.",
+      "en": "Dunno, ask Marc. (= je ne sais pas)"
+     },
+     {
+      "fr": "Y'a dégun sur la plage ce matin !",
+      "en": "There's nobody on the beach this morning! (Marseille)"
+     },
+     {
+      "fr": "T'inquiète, ça va le faire.",
+      "en": "Don't worry, it'll work out. (= ne t'inquiète pas)"
+     },
+     {
+      "fr": "Ch'est toudis comme cha ichi !",
+      "en": "It's always like that around here! (ch'ti for 'c'est toujours comme ça ici')"
+     },
+     {
+      "fr": "J'suis tanné de c't'hiver-là.",
+      "en": "I'm so sick of this winter. (Québec)"
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "peuchère",
+     "en": "oh dear / poor thing (Marseille)"
+    },
+    {
+     "fr": "dégun",
+     "en": "nobody — 'y'a dégun' = there's no one around (Marseille)"
+    },
+    {
+     "fr": "fada",
+     "en": "crazy, nuts — affectionately (Marseille)"
+    },
+    {
+     "fr": "tarpin",
+     "en": "really, super — 'c'est tarpin bon' (Marseille)"
+    },
+    {
+     "fr": "un cagnard",
+     "en": "blazing sun, scorching heat (the South)"
+    },
+    {
+     "fr": "un gone",
+     "en": "a kid (Lyon)"
+    },
+    {
+     "fr": "le pélo",
+     "en": "the guy, the dude (Lyon)"
+    },
+    {
+     "fr": "la vogue",
+     "en": "the funfair (Lyon)"
+    },
+    {
+     "fr": "biloute",
+     "en": "mate, buddy (the North, ch'ti)"
+    },
+    {
+     "fr": "dracher",
+     "en": "to pour down rain (the North & Belgium)"
+    },
+    {
+     "fr": "braire",
+     "en": "to cry, to whine — lit. 'to bray' (the North)"
+    },
+    {
+     "fr": "un char",
+     "en": "a car (Québec)"
+    },
+    {
+     "fr": "une blonde",
+     "en": "a girlfriend (Québec)"
+    },
+    {
+     "fr": "jaser",
+     "en": "to chat (Québec)"
+    }
+   ],
+   "mission": "Heavy drill day: clear your flashcard queue, run a conjugation sprint, and do a listening drill. Short lesson, long practice."
+  },
+  {
+   "week": 31,
+   "month": 8,
+   "cefr": "B1-B2",
+   "theme": "Regional France",
+   "day": 185,
+   "id": "w31d5",
+   "title": "One country, many Frenches — Scenario day",
+   "kind": "scenario",
+   "phrases": [
+    {
+     "fr": "Tu peux répéter moins vite ?",
+     "en": "Can you say that again, a bit slower?"
+    },
+    {
+     "fr": "Il vient d'où, ton accent ?",
+     "en": "Where's your accent from?"
+    },
+    {
+     "fr": "Ça se dit chez toi, ça ?",
+     "en": "Do people actually say that where you're from?"
+    },
+    {
+     "fr": "J'ai rien capté, désolé.",
+     "en": "I didn't catch any of that, sorry."
+    },
+    {
+     "fr": "Chez nous, on dit pas ça du tout.",
+     "en": "Back home, we don't say that at all."
+    },
+    {
+     "fr": "Vas-y mollo sur l'accent !",
+     "en": "Go easy on the accent!"
+    },
+    {
+     "fr": "Ça veut dire quoi, ça, exactement ?",
+     "en": "What does that mean, exactly?"
+    }
+   ],
+   "scenario_hint": "Roleplay a coffee break with a fast-talking colleague from Marseille: ask them to slow down, get them to explain two local expressions, and teach them one of yours.",
+   "mission": "Roleplay a coffee break with a fast-talking colleague from Marseille: ask them to slow down, get them to explain two local expressions, and teach them one of yours."
+  },
+  {
+   "week": 31,
+   "month": 8,
+   "cefr": "B1-B2",
+   "theme": "Regional France",
+   "day": 186,
+   "id": "w31d6",
+   "title": "One country, many Frenches — Weekly review",
+   "kind": "review",
+   "vocab": [
+    {
+     "fr": "peuchère",
+     "en": "oh dear / poor thing (Marseille)"
+    },
+    {
+     "fr": "dégun",
+     "en": "nobody — 'y'a dégun' = there's no one around (Marseille)"
+    },
+    {
+     "fr": "fada",
+     "en": "crazy, nuts — affectionately (Marseille)"
+    },
+    {
+     "fr": "tarpin",
+     "en": "really, super — 'c'est tarpin bon' (Marseille)"
+    },
+    {
+     "fr": "un cagnard",
+     "en": "blazing sun, scorching heat (the South)"
+    },
+    {
+     "fr": "un gone",
+     "en": "a kid (Lyon)"
+    },
+    {
+     "fr": "le pélo",
+     "en": "the guy, the dude (Lyon)"
+    },
+    {
+     "fr": "la vogue",
+     "en": "the funfair (Lyon)"
+    },
+    {
+     "fr": "biloute",
+     "en": "mate, buddy (the North, ch'ti)"
+    },
+    {
+     "fr": "dracher",
+     "en": "to pour down rain (the North & Belgium)"
+    },
+    {
+     "fr": "braire",
+     "en": "to cry, to whine — lit. 'to bray' (the North)"
+    },
+    {
+     "fr": "un char",
+     "en": "a car (Québec)"
+    },
+    {
+     "fr": "une blonde",
+     "en": "a girlfriend (Québec)"
+    },
+    {
+     "fr": "jaser",
+     "en": "to chat (Québec)"
+    }
+   ],
+   "phrases": [
+    {
+     "fr": "Tu peux répéter moins vite ?",
+     "en": "Can you say that again, a bit slower?"
+    },
+    {
+     "fr": "Il vient d'où, ton accent ?",
+     "en": "Where's your accent from?"
+    },
+    {
+     "fr": "Ça se dit chez toi, ça ?",
+     "en": "Do people actually say that where you're from?"
+    },
+    {
+     "fr": "J'ai rien capté, désolé.",
+     "en": "I didn't catch any of that, sorry."
+    },
+    {
+     "fr": "Chez nous, on dit pas ça du tout.",
+     "en": "Back home, we don't say that at all."
+    },
+    {
+     "fr": "Vas-y mollo sur l'accent !",
+     "en": "Go easy on the accent!"
+    },
+    {
+     "fr": "Ça veut dire quoi, ça, exactement ?",
+     "en": "What does that mean, exactly?"
+    }
+   ],
+   "dialogue": {
+    "title": "Marseille vs Lille, coffee-machine showdown",
+    "lines": [
+     {
+      "who": "Magali",
+      "fr": "Oh peuchère, t'as vu cette pluie ? Chez moi à Marseille, y'a jamais ça.",
+      "en": "Oh good grief, have you seen this rain? Back home in Marseille, we never get this."
+     },
+     {
+      "who": "Baptiste",
+      "fr": "Ça ? C'est rien, biloute. Chez nous dans le Nord, on dit qu'il drache.",
+      "en": "This? This is nothing, pal. Up North we say it's 'draching' — bucketing down."
+     },
+     {
+      "who": "Magali",
+      "fr": "Il « drache » ? T'es fada, ça existe pas ce mot !",
+      "en": "It's 'draching'? You're nuts, that's not even a word!"
+     },
+     {
+      "who": "Baptiste",
+      "fr": "Bah si ! Et « fada », ça veut dire quoi, hein ?",
+      "en": "Sure it is! And what's 'fada' supposed to mean, huh?"
+     },
+     {
+      "who": "Magali",
+      "fr": "Ça veut dire fou, mais gentiment. Comme toi, quoi.",
+      "en": "It means crazy, but in a nice way. Like you, basically."
+     },
+     {
+      "who": "Baptiste",
+      "fr": "Eh, doucement ! Chez nous, quelqu'un qui pleure, on dit qu'il brait.",
+      "en": "Hey, easy now! Where I'm from, when someone cries, we say they're 'braying'."
+     },
+     {
+      "who": "Magali",
+      "fr": "Comme un âne ? Elles sont tarpin bizarres, vos expressions.",
+      "en": "Like a donkey? Your expressions are seriously weird."
+     },
+     {
+      "who": "Baptiste",
+      "fr": "« Tarpin » ? Bon, OK... on a chacun notre dialecte, hein !",
+      "en": "'Tarpin'? Alright, fair enough... we've each got our own dialect!"
+     }
+    ]
+   },
+   "culture": "France has long stigmatized regional accents — there's even a word for it, 'la glottophobie' — and southern or ch'ti speakers still get teased in Parisian offices, though regional pride is making a strong comeback. Québec French, meanwhile, isn't 'old-fashioned French' but a living variety that preserved words and vowels mainland France dropped.",
+   "mission": "Review week: re-listen to the dialogue, clear your flashcards, then do a free Talk session using this week's theme. Read the culture note — it's your mingle fuel."
+  },
+  {
+   "week": 32,
+   "month": 8,
+   "cefr": "B1-B2",
+   "theme": "Idioms & imagery",
+   "day": 187,
+   "id": "w32d1",
+   "title": "Rabbits, cats and cockroaches: idioms you can't live without — New ground I",
+   "kind": "new",
+   "grammar": {
+    "title": "Making idioms fit — frozen pronouns 'en' and 'y'",
+    "explain": "Many French idioms come with a pronoun welded on: 'en' in 's'en faire' (to worry), 'en avoir marre' (to be fed up), 'en faire tout un fromage', and 'y' in 'y arriver' (to manage). The rule: conjugate the verb normally, but never drop the frozen pronoun — 'j'en ai marre', 't'en fais pas', 'on y arrive'. Idioms with a direct object slot take the person where you'd expect: 'poser un lapin à quelqu'un' becomes 'elle m'a posé un lapin'. Learn each idiom as a complete chunk with its pronouns in place, and conjugation stops being scary.",
+    "examples": [
+     {
+      "fr": "T'en fais pas, ça va aller.",
+      "en": "Don't worry about it, it'll be fine."
+     },
+     {
+      "fr": "J'en ai marre de ce dossier.",
+      "en": "I'm fed up with this file."
+     },
+     {
+      "fr": "Elle m'a posé un lapin hier soir.",
+      "en": "She stood me up last night."
+     },
+     {
+      "fr": "On n'y arrivera jamais à ce rythme.",
+      "en": "We'll never manage at this pace."
+     },
+     {
+      "fr": "Il en fait toujours tout un fromage.",
+      "en": "He always makes a huge deal out of everything."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "poser un lapin à quelqu'un",
+     "en": "to stand someone up (lit. 'to put a rabbit on someone')"
+    },
+    {
+     "fr": "avoir le cafard",
+     "en": "to feel down, have the blues (lit. 'to have the cockroach')"
+    },
+    {
+     "fr": "coûter un bras",
+     "en": "to cost an arm and a leg (lit. 'to cost an arm')"
+    },
+    {
+     "fr": "donner sa langue au chat",
+     "en": "to give up guessing (lit. 'to give one's tongue to the cat')"
+    },
+    {
+     "fr": "avoir un poil dans la main",
+     "en": "to be bone idle (lit. 'to have a hair in one's hand')"
+    },
+    {
+     "fr": "raconter des salades",
+     "en": "to spin tales, talk nonsense (lit. 'to tell salads')"
+    },
+    {
+     "fr": "tomber dans les pommes",
+     "en": "to faint (lit. 'to fall into the apples')"
+    }
+   ],
+   "mission": "Read the grammar point aloud, listen to every example, then add today's vocab to your flashcards. Say each word out loud 3 times."
+  },
+  {
+   "week": 32,
+   "month": 8,
+   "cefr": "B1-B2",
+   "theme": "Idioms & imagery",
+   "day": 188,
+   "id": "w32d2",
+   "title": "Rabbits, cats and cockroaches: idioms you can't live without — New ground II",
+   "kind": "new",
+   "vocab": [
+    {
+     "fr": "mettre son grain de sel",
+     "en": "to stick one's oar in (lit. 'to add one's grain of salt')"
+    },
+    {
+     "fr": "avoir d'autres chats à fouetter",
+     "en": "to have bigger fish to fry (lit. 'to have other cats to whip')"
+    },
+    {
+     "fr": "casser les pieds à quelqu'un",
+     "en": "to get on someone's nerves (lit. 'to break someone's feet')"
+    },
+    {
+     "fr": "être au bout du rouleau",
+     "en": "to be at the end of one's rope (lit. 'at the end of the roll')"
+    },
+    {
+     "fr": "faire la grasse matinée",
+     "en": "to sleep in (lit. 'to do the fat morning')"
+    },
+    {
+     "fr": "en faire tout un fromage",
+     "en": "to make a mountain out of a molehill (lit. 'to make a whole cheese of it')"
+    },
+    {
+     "fr": "passer une nuit blanche",
+     "en": "to pull an all-nighter (lit. 'to spend a white night')"
+    }
+   ],
+   "phrases": [
+    {
+     "fr": "Laisse tomber, il a d'autres chats à fouetter.",
+     "en": "Drop it, he's got bigger fish to fry."
+    },
+    {
+     "fr": "Je donne ma langue au chat, c'est quoi la réponse ?",
+     "en": "I give up — what's the answer?"
+    },
+    {
+     "fr": "Arrête de me raconter des salades.",
+     "en": "Stop feeding me nonsense."
+    },
+    {
+     "fr": "Ça m'a coûté un bras, ce billet d'avion.",
+     "en": "That plane ticket cost me an arm and a leg."
+    },
+    {
+     "fr": "J'ai le cafard depuis dimanche soir.",
+     "en": "I've had the blues since Sunday evening."
+    },
+    {
+     "fr": "Il commence à me casser les pieds avec ses mails.",
+     "en": "He's starting to get on my nerves with his emails."
+    },
+    {
+     "fr": "J'ai fait la grasse mat' jusqu'à midi, le bonheur.",
+     "en": "I slept in till noon — pure bliss."
+    }
+   ],
+   "mission": "Learn today's vocab, then the phrases — these are chunks to memorize whole. Listen and repeat each phrase until it flows."
+  },
+  {
+   "week": 32,
+   "month": 8,
+   "cefr": "B1-B2",
+   "theme": "Idioms & imagery",
+   "day": 189,
+   "id": "w32d3",
+   "title": "Rabbits, cats and cockroaches: idioms you can't live without — Dialogue day",
+   "kind": "dialogue",
+   "dialogue": {
+    "title": "Théo's very rough Monday",
+    "lines": [
+     {
+      "who": "Inès",
+      "fr": "Bah alors, t'as une tête de déterré ! Ça va pas ?",
+      "en": "Whoa, you look like death warmed up! You okay?"
+     },
+     {
+      "who": "Théo",
+      "fr": "J'ai passé une nuit blanche. Le rapport pour ce matin, tu vois le genre.",
+      "en": "I pulled an all-nighter. The report due this morning — you know the drill."
+     },
+     {
+      "who": "Inès",
+      "fr": "Encore ? T'es au bout du rouleau, toi. Faut lever le pied.",
+      "en": "Again? You're at the end of your rope. You need to ease off."
+     },
+     {
+      "who": "Théo",
+      "fr": "Et c'est pas tout : Camille m'a posé un lapin samedi soir.",
+      "en": "And that's not all: Camille stood me up on Saturday night."
+     },
+     {
+      "who": "Inès",
+      "fr": "Non ! Du coup t'as le cafard, c'est ça ?",
+      "en": "No! So that's why you've got the blues, right?"
+     },
+     {
+      "who": "Théo",
+      "fr": "Un peu. En plus elle m'a raconté des salades, genre panne de voiture...",
+      "en": "A bit. Plus she fed me some nonsense, like her car broke down..."
+     },
+     {
+      "who": "Inès",
+      "fr": "Bon, n'en fais pas tout un fromage. Ce week-end : grasse matinée obligatoire.",
+      "en": "Okay, don't make a mountain out of it. This weekend: mandatory sleep-in."
+     },
+     {
+      "who": "Théo",
+      "fr": "T'as raison. Et si elle rappelle, j'aurai d'autres chats à fouetter.",
+      "en": "You're right. And if she calls back, I'll have bigger fish to fry."
+     }
+    ]
+   },
+   "mission": "Listen to the full dialogue twice. Then SHADOW it: play each line and speak along, copying the rhythm. Finish by recording the longest line in the Pronunciation Studio."
+  },
+  {
+   "week": 32,
+   "month": 8,
+   "cefr": "B1-B2",
+   "theme": "Idioms & imagery",
+   "day": 190,
+   "id": "w32d4",
+   "title": "Rabbits, cats and cockroaches: idioms you can't live without — Drill day",
+   "kind": "drill",
+   "grammar": {
+    "title": "Making idioms fit — frozen pronouns 'en' and 'y'",
+    "explain": "Many French idioms come with a pronoun welded on: 'en' in 's'en faire' (to worry), 'en avoir marre' (to be fed up), 'en faire tout un fromage', and 'y' in 'y arriver' (to manage). The rule: conjugate the verb normally, but never drop the frozen pronoun — 'j'en ai marre', 't'en fais pas', 'on y arrive'. Idioms with a direct object slot take the person where you'd expect: 'poser un lapin à quelqu'un' becomes 'elle m'a posé un lapin'. Learn each idiom as a complete chunk with its pronouns in place, and conjugation stops being scary.",
+    "examples": [
+     {
+      "fr": "T'en fais pas, ça va aller.",
+      "en": "Don't worry about it, it'll be fine."
+     },
+     {
+      "fr": "J'en ai marre de ce dossier.",
+      "en": "I'm fed up with this file."
+     },
+     {
+      "fr": "Elle m'a posé un lapin hier soir.",
+      "en": "She stood me up last night."
+     },
+     {
+      "fr": "On n'y arrivera jamais à ce rythme.",
+      "en": "We'll never manage at this pace."
+     },
+     {
+      "fr": "Il en fait toujours tout un fromage.",
+      "en": "He always makes a huge deal out of everything."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "poser un lapin à quelqu'un",
+     "en": "to stand someone up (lit. 'to put a rabbit on someone')"
+    },
+    {
+     "fr": "avoir le cafard",
+     "en": "to feel down, have the blues (lit. 'to have the cockroach')"
+    },
+    {
+     "fr": "coûter un bras",
+     "en": "to cost an arm and a leg (lit. 'to cost an arm')"
+    },
+    {
+     "fr": "donner sa langue au chat",
+     "en": "to give up guessing (lit. 'to give one's tongue to the cat')"
+    },
+    {
+     "fr": "avoir un poil dans la main",
+     "en": "to be bone idle (lit. 'to have a hair in one's hand')"
+    },
+    {
+     "fr": "raconter des salades",
+     "en": "to spin tales, talk nonsense (lit. 'to tell salads')"
+    },
+    {
+     "fr": "tomber dans les pommes",
+     "en": "to faint (lit. 'to fall into the apples')"
+    },
+    {
+     "fr": "mettre son grain de sel",
+     "en": "to stick one's oar in (lit. 'to add one's grain of salt')"
+    },
+    {
+     "fr": "avoir d'autres chats à fouetter",
+     "en": "to have bigger fish to fry (lit. 'to have other cats to whip')"
+    },
+    {
+     "fr": "casser les pieds à quelqu'un",
+     "en": "to get on someone's nerves (lit. 'to break someone's feet')"
+    },
+    {
+     "fr": "être au bout du rouleau",
+     "en": "to be at the end of one's rope (lit. 'at the end of the roll')"
+    },
+    {
+     "fr": "faire la grasse matinée",
+     "en": "to sleep in (lit. 'to do the fat morning')"
+    },
+    {
+     "fr": "en faire tout un fromage",
+     "en": "to make a mountain out of a molehill (lit. 'to make a whole cheese of it')"
+    },
+    {
+     "fr": "passer une nuit blanche",
+     "en": "to pull an all-nighter (lit. 'to spend a white night')"
+    }
+   ],
+   "mission": "Heavy drill day: clear your flashcard queue, run a conjugation sprint, and do a listening drill. Short lesson, long practice."
+  },
+  {
+   "week": 32,
+   "month": 8,
+   "cefr": "B1-B2",
+   "theme": "Idioms & imagery",
+   "day": 191,
+   "id": "w32d5",
+   "title": "Rabbits, cats and cockroaches: idioms you can't live without — Scenario day",
+   "kind": "scenario",
+   "phrases": [
+    {
+     "fr": "Laisse tomber, il a d'autres chats à fouetter.",
+     "en": "Drop it, he's got bigger fish to fry."
+    },
+    {
+     "fr": "Je donne ma langue au chat, c'est quoi la réponse ?",
+     "en": "I give up — what's the answer?"
+    },
+    {
+     "fr": "Arrête de me raconter des salades.",
+     "en": "Stop feeding me nonsense."
+    },
+    {
+     "fr": "Ça m'a coûté un bras, ce billet d'avion.",
+     "en": "That plane ticket cost me an arm and a leg."
+    },
+    {
+     "fr": "J'ai le cafard depuis dimanche soir.",
+     "en": "I've had the blues since Sunday evening."
+    },
+    {
+     "fr": "Il commence à me casser les pieds avec ses mails.",
+     "en": "He's starting to get on my nerves with his emails."
+    },
+    {
+     "fr": "J'ai fait la grasse mat' jusqu'à midi, le bonheur.",
+     "en": "I slept in till noon — pure bliss."
+    }
+   ],
+   "scenario_hint": "Roleplay telling a friend about your terrible week, working at least four idioms in naturally while they guess what each one means.",
+   "mission": "Roleplay telling a friend about your terrible week, working at least four idioms in naturally while they guess what each one means."
+  },
+  {
+   "week": 32,
+   "month": 8,
+   "cefr": "B1-B2",
+   "theme": "Idioms & imagery",
+   "day": 192,
+   "id": "w32d6",
+   "title": "Rabbits, cats and cockroaches: idioms you can't live without — Weekly review",
+   "kind": "review",
+   "vocab": [
+    {
+     "fr": "poser un lapin à quelqu'un",
+     "en": "to stand someone up (lit. 'to put a rabbit on someone')"
+    },
+    {
+     "fr": "avoir le cafard",
+     "en": "to feel down, have the blues (lit. 'to have the cockroach')"
+    },
+    {
+     "fr": "coûter un bras",
+     "en": "to cost an arm and a leg (lit. 'to cost an arm')"
+    },
+    {
+     "fr": "donner sa langue au chat",
+     "en": "to give up guessing (lit. 'to give one's tongue to the cat')"
+    },
+    {
+     "fr": "avoir un poil dans la main",
+     "en": "to be bone idle (lit. 'to have a hair in one's hand')"
+    },
+    {
+     "fr": "raconter des salades",
+     "en": "to spin tales, talk nonsense (lit. 'to tell salads')"
+    },
+    {
+     "fr": "tomber dans les pommes",
+     "en": "to faint (lit. 'to fall into the apples')"
+    },
+    {
+     "fr": "mettre son grain de sel",
+     "en": "to stick one's oar in (lit. 'to add one's grain of salt')"
+    },
+    {
+     "fr": "avoir d'autres chats à fouetter",
+     "en": "to have bigger fish to fry (lit. 'to have other cats to whip')"
+    },
+    {
+     "fr": "casser les pieds à quelqu'un",
+     "en": "to get on someone's nerves (lit. 'to break someone's feet')"
+    },
+    {
+     "fr": "être au bout du rouleau",
+     "en": "to be at the end of one's rope (lit. 'at the end of the roll')"
+    },
+    {
+     "fr": "faire la grasse matinée",
+     "en": "to sleep in (lit. 'to do the fat morning')"
+    },
+    {
+     "fr": "en faire tout un fromage",
+     "en": "to make a mountain out of a molehill (lit. 'to make a whole cheese of it')"
+    },
+    {
+     "fr": "passer une nuit blanche",
+     "en": "to pull an all-nighter (lit. 'to spend a white night')"
+    }
+   ],
+   "phrases": [
+    {
+     "fr": "Laisse tomber, il a d'autres chats à fouetter.",
+     "en": "Drop it, he's got bigger fish to fry."
+    },
+    {
+     "fr": "Je donne ma langue au chat, c'est quoi la réponse ?",
+     "en": "I give up — what's the answer?"
+    },
+    {
+     "fr": "Arrête de me raconter des salades.",
+     "en": "Stop feeding me nonsense."
+    },
+    {
+     "fr": "Ça m'a coûté un bras, ce billet d'avion.",
+     "en": "That plane ticket cost me an arm and a leg."
+    },
+    {
+     "fr": "J'ai le cafard depuis dimanche soir.",
+     "en": "I've had the blues since Sunday evening."
+    },
+    {
+     "fr": "Il commence à me casser les pieds avec ses mails.",
+     "en": "He's starting to get on my nerves with his emails."
+    },
+    {
+     "fr": "J'ai fait la grasse mat' jusqu'à midi, le bonheur.",
+     "en": "I slept in till noon — pure bliss."
+    }
+   ],
+   "dialogue": {
+    "title": "Théo's very rough Monday",
+    "lines": [
+     {
+      "who": "Inès",
+      "fr": "Bah alors, t'as une tête de déterré ! Ça va pas ?",
+      "en": "Whoa, you look like death warmed up! You okay?"
+     },
+     {
+      "who": "Théo",
+      "fr": "J'ai passé une nuit blanche. Le rapport pour ce matin, tu vois le genre.",
+      "en": "I pulled an all-nighter. The report due this morning — you know the drill."
+     },
+     {
+      "who": "Inès",
+      "fr": "Encore ? T'es au bout du rouleau, toi. Faut lever le pied.",
+      "en": "Again? You're at the end of your rope. You need to ease off."
+     },
+     {
+      "who": "Théo",
+      "fr": "Et c'est pas tout : Camille m'a posé un lapin samedi soir.",
+      "en": "And that's not all: Camille stood me up on Saturday night."
+     },
+     {
+      "who": "Inès",
+      "fr": "Non ! Du coup t'as le cafard, c'est ça ?",
+      "en": "No! So that's why you've got the blues, right?"
+     },
+     {
+      "who": "Théo",
+      "fr": "Un peu. En plus elle m'a raconté des salades, genre panne de voiture...",
+      "en": "A bit. Plus she fed me some nonsense, like her car broke down..."
+     },
+     {
+      "who": "Inès",
+      "fr": "Bon, n'en fais pas tout un fromage. Ce week-end : grasse matinée obligatoire.",
+      "en": "Okay, don't make a mountain out of it. This weekend: mandatory sleep-in."
+     },
+     {
+      "who": "Théo",
+      "fr": "T'as raison. Et si elle rappelle, j'aurai d'autres chats à fouetter.",
+      "en": "You're right. And if she calls back, I'll have bigger fish to fry."
+     }
+    ]
+   },
+   "culture": "French idioms lean heavily on food and animals — cheese, salads, cats, rabbits — a window into what the culture holds dear. Dropping one well-placed idiom ('je donne ma langue au chat !') earns you instant credit with natives, but stick to the classics: an obscure or slightly-off idiom sounds stranger than plain French.",
+   "mission": "Review week: re-listen to the dialogue, clear your flashcards, then do a free Talk session using this week's theme. Read the culture note — it's your mingle fuel."
+  }
+ ],
+ "themes": [
+  "Professional meetings",
+  "Disagreement & negotiation",
+  "Regional France",
+  "Idioms & imagery"
+ ]
+}

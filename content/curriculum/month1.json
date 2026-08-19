@@ -1,0 +1,1917 @@
+{
+ "month": 1,
+ "cefr": "A1",
+ "lessons": [
+  {
+   "week": 1,
+   "month": 1,
+   "cefr": "A0",
+   "theme": "First sounds & survival greetings",
+   "day": 1,
+   "id": "w01d1",
+   "title": "Bonjour ! Your first real French — New ground I",
+   "kind": "new",
+   "grammar": {
+    "title": "Être (to be) + tu vs vous",
+    "explain": "Être is the most used verb in French. Learn its present forms as sounds, not spellings. French has two words for 'you': 'tu' for friends, family, kids — 'vous' for strangers, elders, shops, work. When in doubt in France, start with 'vous'; locals will offer 'on peut se tutoyer' (we can say tu) when it's time.",
+    "examples": [
+     {
+      "fr": "Je suis Anthony.",
+      "en": "I am Anthony."
+     },
+     {
+      "fr": "Tu es prêt ?",
+      "en": "Are you ready? (informal)"
+     },
+     {
+      "fr": "Vous êtes français ?",
+      "en": "Are you French? (formal)"
+     },
+     {
+      "fr": "C'est super !",
+      "en": "That's great!"
+     },
+     {
+      "fr": "On est là.",
+      "en": "We're here. (spoken French loves 'on' for 'we')"
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "bonjour",
+     "en": "hello / good morning"
+    },
+    {
+     "fr": "bonsoir",
+     "en": "good evening"
+    },
+    {
+     "fr": "salut",
+     "en": "hi / bye (informal)"
+    },
+    {
+     "fr": "au revoir",
+     "en": "goodbye"
+    },
+    {
+     "fr": "merci (beaucoup)",
+     "en": "thank you (very much)"
+    },
+    {
+     "fr": "s'il vous plaît",
+     "en": "please (formal)"
+    },
+    {
+     "fr": "s'il te plaît",
+     "en": "please (informal)"
+    }
+   ],
+   "mission": "Read the grammar point aloud, listen to every example, then add today's vocab to your flashcards. Say each word out loud 3 times."
+  },
+  {
+   "week": 1,
+   "month": 1,
+   "cefr": "A0",
+   "theme": "First sounds & survival greetings",
+   "day": 2,
+   "id": "w01d2",
+   "title": "Bonjour ! Your first real French — New ground II",
+   "kind": "new",
+   "vocab": [
+    {
+     "fr": "oui / non",
+     "en": "yes / no"
+    },
+    {
+     "fr": "pardon",
+     "en": "sorry / excuse me"
+    },
+    {
+     "fr": "excusez-moi",
+     "en": "excuse me (to get attention)"
+    },
+    {
+     "fr": "de rien",
+     "en": "you're welcome"
+    },
+    {
+     "fr": "monsieur / madame",
+     "en": "sir / ma'am"
+    },
+    {
+     "fr": "ça va",
+     "en": "it's going fine / how's it going"
+    },
+    {
+     "fr": "à bientôt",
+     "en": "see you soon"
+    }
+   ],
+   "phrases": [
+    {
+     "fr": "Bonjour, ça va ?",
+     "en": "Hi, how are you?"
+    },
+    {
+     "fr": "Ça va bien, merci. Et toi ?",
+     "en": "I'm good thanks. And you?"
+    },
+    {
+     "fr": "Je ne comprends pas.",
+     "en": "I don't understand."
+    },
+    {
+     "fr": "Vous pouvez répéter, s'il vous plaît ?",
+     "en": "Can you repeat, please?"
+    },
+    {
+     "fr": "Plus lentement, s'il vous plaît.",
+     "en": "Slower, please."
+    },
+    {
+     "fr": "Comment on dit... en français ?",
+     "en": "How do you say... in French?"
+    },
+    {
+     "fr": "Bonne journée !",
+     "en": "Have a good day!"
+    }
+   ],
+   "mission": "Learn today's vocab, then the phrases — these are chunks to memorize whole. Listen and repeat each phrase until it flows."
+  },
+  {
+   "week": 1,
+   "month": 1,
+   "cefr": "A0",
+   "theme": "First sounds & survival greetings",
+   "day": 3,
+   "id": "w01d3",
+   "title": "Bonjour ! Your first real French — Dialogue day",
+   "kind": "dialogue",
+   "dialogue": {
+    "title": "First hello at the boulangerie",
+    "lines": [
+     {
+      "who": "Anthony",
+      "fr": "Bonjour, madame !",
+      "en": "Good morning, ma'am!"
+     },
+     {
+      "who": "Camille",
+      "fr": "Bonjour, monsieur ! Ça va ?",
+      "en": "Good morning, sir! How's it going?"
+     },
+     {
+      "who": "Anthony",
+      "fr": "Ça va bien, merci. Et vous ?",
+      "en": "I'm fine, thanks. And you?"
+     },
+     {
+      "who": "Camille",
+      "fr": "Très bien ! Vous êtes en vacances ici ?",
+      "en": "Very well! Are you on holiday here?"
+     },
+     {
+      "who": "Anthony",
+      "fr": "Non, je suis ici pour le travail.",
+      "en": "No, I'm here for work."
+     },
+     {
+      "who": "Camille",
+      "fr": "Ah, super ! Bienvenue en France !",
+      "en": "Oh, great! Welcome to France!"
+     },
+     {
+      "who": "Anthony",
+      "fr": "Merci beaucoup ! Au revoir !",
+      "en": "Thank you very much! Goodbye!"
+     },
+     {
+      "who": "Camille",
+      "fr": "Au revoir, bonne journée !",
+      "en": "Goodbye, have a good day!"
+     }
+    ]
+   },
+   "mission": "Listen to the full dialogue twice. Then SHADOW it: play each line and speak along, copying the rhythm. Finish by recording the longest line in the Pronunciation Studio."
+  },
+  {
+   "week": 1,
+   "month": 1,
+   "cefr": "A0",
+   "theme": "First sounds & survival greetings",
+   "day": 4,
+   "id": "w01d4",
+   "title": "Bonjour ! Your first real French — Drill day",
+   "kind": "drill",
+   "grammar": {
+    "title": "Être (to be) + tu vs vous",
+    "explain": "Être is the most used verb in French. Learn its present forms as sounds, not spellings. French has two words for 'you': 'tu' for friends, family, kids — 'vous' for strangers, elders, shops, work. When in doubt in France, start with 'vous'; locals will offer 'on peut se tutoyer' (we can say tu) when it's time.",
+    "examples": [
+     {
+      "fr": "Je suis Anthony.",
+      "en": "I am Anthony."
+     },
+     {
+      "fr": "Tu es prêt ?",
+      "en": "Are you ready? (informal)"
+     },
+     {
+      "fr": "Vous êtes français ?",
+      "en": "Are you French? (formal)"
+     },
+     {
+      "fr": "C'est super !",
+      "en": "That's great!"
+     },
+     {
+      "fr": "On est là.",
+      "en": "We're here. (spoken French loves 'on' for 'we')"
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "bonjour",
+     "en": "hello / good morning"
+    },
+    {
+     "fr": "bonsoir",
+     "en": "good evening"
+    },
+    {
+     "fr": "salut",
+     "en": "hi / bye (informal)"
+    },
+    {
+     "fr": "au revoir",
+     "en": "goodbye"
+    },
+    {
+     "fr": "merci (beaucoup)",
+     "en": "thank you (very much)"
+    },
+    {
+     "fr": "s'il vous plaît",
+     "en": "please (formal)"
+    },
+    {
+     "fr": "s'il te plaît",
+     "en": "please (informal)"
+    },
+    {
+     "fr": "oui / non",
+     "en": "yes / no"
+    },
+    {
+     "fr": "pardon",
+     "en": "sorry / excuse me"
+    },
+    {
+     "fr": "excusez-moi",
+     "en": "excuse me (to get attention)"
+    },
+    {
+     "fr": "de rien",
+     "en": "you're welcome"
+    },
+    {
+     "fr": "monsieur / madame",
+     "en": "sir / ma'am"
+    },
+    {
+     "fr": "ça va",
+     "en": "it's going fine / how's it going"
+    },
+    {
+     "fr": "à bientôt",
+     "en": "see you soon"
+    }
+   ],
+   "mission": "Heavy drill day: clear your flashcard queue, run a conjugation sprint, and do a listening drill. Short lesson, long practice."
+  },
+  {
+   "week": 1,
+   "month": 1,
+   "cefr": "A0",
+   "theme": "First sounds & survival greetings",
+   "day": 5,
+   "id": "w01d5",
+   "title": "Bonjour ! Your first real French — Scenario day",
+   "kind": "scenario",
+   "phrases": [
+    {
+     "fr": "Bonjour, ça va ?",
+     "en": "Hi, how are you?"
+    },
+    {
+     "fr": "Ça va bien, merci. Et toi ?",
+     "en": "I'm good thanks. And you?"
+    },
+    {
+     "fr": "Je ne comprends pas.",
+     "en": "I don't understand."
+    },
+    {
+     "fr": "Vous pouvez répéter, s'il vous plaît ?",
+     "en": "Can you repeat, please?"
+    },
+    {
+     "fr": "Plus lentement, s'il vous plaît.",
+     "en": "Slower, please."
+    },
+    {
+     "fr": "Comment on dit... en français ?",
+     "en": "How do you say... in French?"
+    },
+    {
+     "fr": "Bonne journée !",
+     "en": "Have a good day!"
+    }
+   ],
+   "scenario_hint": "In Talk, do the Boulangerie scenario: greet, exchange 'ça va', say goodbye — nothing more, just make it automatic.",
+   "mission": "In Talk, do the Boulangerie scenario: greet, exchange 'ça va', say goodbye — nothing more, just make it automatic."
+  },
+  {
+   "week": 1,
+   "month": 1,
+   "cefr": "A0",
+   "theme": "First sounds & survival greetings",
+   "day": 6,
+   "id": "w01d6",
+   "title": "Bonjour ! Your first real French — Weekly review",
+   "kind": "review",
+   "vocab": [
+    {
+     "fr": "bonjour",
+     "en": "hello / good morning"
+    },
+    {
+     "fr": "bonsoir",
+     "en": "good evening"
+    },
+    {
+     "fr": "salut",
+     "en": "hi / bye (informal)"
+    },
+    {
+     "fr": "au revoir",
+     "en": "goodbye"
+    },
+    {
+     "fr": "merci (beaucoup)",
+     "en": "thank you (very much)"
+    },
+    {
+     "fr": "s'il vous plaît",
+     "en": "please (formal)"
+    },
+    {
+     "fr": "s'il te plaît",
+     "en": "please (informal)"
+    },
+    {
+     "fr": "oui / non",
+     "en": "yes / no"
+    },
+    {
+     "fr": "pardon",
+     "en": "sorry / excuse me"
+    },
+    {
+     "fr": "excusez-moi",
+     "en": "excuse me (to get attention)"
+    },
+    {
+     "fr": "de rien",
+     "en": "you're welcome"
+    },
+    {
+     "fr": "monsieur / madame",
+     "en": "sir / ma'am"
+    },
+    {
+     "fr": "ça va",
+     "en": "it's going fine / how's it going"
+    },
+    {
+     "fr": "à bientôt",
+     "en": "see you soon"
+    }
+   ],
+   "phrases": [
+    {
+     "fr": "Bonjour, ça va ?",
+     "en": "Hi, how are you?"
+    },
+    {
+     "fr": "Ça va bien, merci. Et toi ?",
+     "en": "I'm good thanks. And you?"
+    },
+    {
+     "fr": "Je ne comprends pas.",
+     "en": "I don't understand."
+    },
+    {
+     "fr": "Vous pouvez répéter, s'il vous plaît ?",
+     "en": "Can you repeat, please?"
+    },
+    {
+     "fr": "Plus lentement, s'il vous plaît.",
+     "en": "Slower, please."
+    },
+    {
+     "fr": "Comment on dit... en français ?",
+     "en": "How do you say... in French?"
+    },
+    {
+     "fr": "Bonne journée !",
+     "en": "Have a good day!"
+    }
+   ],
+   "dialogue": {
+    "title": "First hello at the boulangerie",
+    "lines": [
+     {
+      "who": "Anthony",
+      "fr": "Bonjour, madame !",
+      "en": "Good morning, ma'am!"
+     },
+     {
+      "who": "Camille",
+      "fr": "Bonjour, monsieur ! Ça va ?",
+      "en": "Good morning, sir! How's it going?"
+     },
+     {
+      "who": "Anthony",
+      "fr": "Ça va bien, merci. Et vous ?",
+      "en": "I'm fine, thanks. And you?"
+     },
+     {
+      "who": "Camille",
+      "fr": "Très bien ! Vous êtes en vacances ici ?",
+      "en": "Very well! Are you on holiday here?"
+     },
+     {
+      "who": "Anthony",
+      "fr": "Non, je suis ici pour le travail.",
+      "en": "No, I'm here for work."
+     },
+     {
+      "who": "Camille",
+      "fr": "Ah, super ! Bienvenue en France !",
+      "en": "Oh, great! Welcome to France!"
+     },
+     {
+      "who": "Anthony",
+      "fr": "Merci beaucoup ! Au revoir !",
+      "en": "Thank you very much! Goodbye!"
+     },
+     {
+      "who": "Camille",
+      "fr": "Au revoir, bonne journée !",
+      "en": "Goodbye, have a good day!"
+     }
+    ]
+   },
+   "culture": "In France, ALWAYS say 'Bonjour' when entering a shop and 'Au revoir' when leaving — skipping it reads as genuinely rude. It's the single highest-value habit a visitor can learn.",
+   "mission": "Review week: re-listen to the dialogue, clear your flashcards, then do a free Talk session using this week's theme. Read the culture note — it's your mingle fuel."
+  },
+  {
+   "week": 2,
+   "month": 1,
+   "cefr": "A0-A1",
+   "theme": "Introducing yourself",
+   "day": 7,
+   "id": "w02d1",
+   "title": "Who are you? Name, work, numbers — New ground I",
+   "kind": "new",
+   "grammar": {
+    "title": "Avoir (to have) + numbers 0-69",
+    "explain": "Avoir gives your age ('j'ai 30 ans' — in French you HAVE years, you aren't them), what you own, and later builds the past tense. Learn 'j'ai, tu as, il a, on a, vous avez' by ear. Numbers 0-69 are regular; drill them until phone numbers stop being scary — the French read phone numbers in pairs (06 12 34...).",
+    "examples": [
+     {
+      "fr": "J'ai trente-deux ans.",
+      "en": "I'm 32 years old."
+     },
+     {
+      "fr": "Tu as des questions ?",
+      "en": "Do you have questions?"
+     },
+     {
+      "fr": "Elle a un chat.",
+      "en": "She has a cat."
+     },
+     {
+      "fr": "On a le temps.",
+      "en": "We have time."
+     },
+     {
+      "fr": "Vous avez raison.",
+      "en": "You're right. (lit. 'you have reason')"
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "je m'appelle...",
+     "en": "my name is..."
+    },
+    {
+     "fr": "le prénom",
+     "en": "first name"
+    },
+    {
+     "fr": "le travail",
+     "en": "work / job"
+    },
+    {
+     "fr": "un(e) informaticien(ne)",
+     "en": "IT specialist"
+    },
+    {
+     "fr": "un(e) collègue",
+     "en": "colleague"
+    },
+    {
+     "fr": "l'entreprise",
+     "en": "company"
+    },
+    {
+     "fr": "indien / indienne",
+     "en": "Indian (m/f)"
+    }
+   ],
+   "mission": "Read the grammar point aloud, listen to every example, then add today's vocab to your flashcards. Say each word out loud 3 times."
+  },
+  {
+   "week": 2,
+   "month": 1,
+   "cefr": "A0-A1",
+   "theme": "Introducing yourself",
+   "day": 8,
+   "id": "w02d2",
+   "title": "Who are you? Name, work, numbers — New ground II",
+   "kind": "new",
+   "vocab": [
+    {
+     "fr": "la ville",
+     "en": "city"
+    },
+    {
+     "fr": "le pays",
+     "en": "country"
+    },
+    {
+     "fr": "parler",
+     "en": "to speak"
+    },
+    {
+     "fr": "un peu",
+     "en": "a little"
+    },
+    {
+     "fr": "l'anglais / le français",
+     "en": "English / French"
+    },
+    {
+     "fr": "habiter",
+     "en": "to live (somewhere)"
+    },
+    {
+     "fr": "enchanté(e)",
+     "en": "nice to meet you"
+    }
+   ],
+   "phrases": [
+    {
+     "fr": "Je m'appelle Anthony, et toi ?",
+     "en": "My name is Anthony, and you?"
+    },
+    {
+     "fr": "Je viens d'Inde.",
+     "en": "I come from India."
+    },
+    {
+     "fr": "Je travaille dans l'informatique.",
+     "en": "I work in IT."
+    },
+    {
+     "fr": "J'habite à Bangalore.",
+     "en": "I live in Bangalore."
+    },
+    {
+     "fr": "Je parle un peu français.",
+     "en": "I speak a little French."
+    },
+    {
+     "fr": "J'apprends le français depuis un mois.",
+     "en": "I've been learning French for a month."
+    },
+    {
+     "fr": "Enchanté !",
+     "en": "Nice to meet you!"
+    }
+   ],
+   "mission": "Learn today's vocab, then the phrases — these are chunks to memorize whole. Listen and repeat each phrase until it flows."
+  },
+  {
+   "week": 2,
+   "month": 1,
+   "cefr": "A0-A1",
+   "theme": "Introducing yourself",
+   "day": 9,
+   "id": "w02d3",
+   "title": "Who are you? Name, work, numbers — Dialogue day",
+   "kind": "dialogue",
+   "dialogue": {
+    "title": "Meeting a new colleague",
+    "lines": [
+     {
+      "who": "Léa",
+      "fr": "Bonjour ! Moi c'est Léa. Et vous ?",
+      "en": "Hello! I'm Léa. And you?"
+     },
+     {
+      "who": "Anthony",
+      "fr": "Enchanté, je m'appelle Anthony.",
+      "en": "Nice to meet you, my name is Anthony."
+     },
+     {
+      "who": "Léa",
+      "fr": "Vous venez d'où, Anthony ?",
+      "en": "Where are you from, Anthony?"
+     },
+     {
+      "who": "Anthony",
+      "fr": "Je viens d'Inde. Je travaille dans l'informatique.",
+      "en": "I'm from India. I work in IT."
+     },
+     {
+      "who": "Léa",
+      "fr": "Ah super ! Et vous parlez déjà bien français !",
+      "en": "Oh great! And you already speak good French!"
+     },
+     {
+      "who": "Anthony",
+      "fr": "Merci, je parle un peu. J'apprends tous les jours.",
+      "en": "Thanks, I speak a little. I'm learning every day."
+     },
+     {
+      "who": "Léa",
+      "fr": "Bah c'est génial, ça. Bienvenue dans l'équipe !",
+      "en": "Well that's great. Welcome to the team!"
+     },
+     {
+      "who": "Anthony",
+      "fr": "Merci beaucoup, Léa !",
+      "en": "Thank you very much, Léa!"
+     }
+    ]
+   },
+   "mission": "Listen to the full dialogue twice. Then SHADOW it: play each line and speak along, copying the rhythm. Finish by recording the longest line in the Pronunciation Studio."
+  },
+  {
+   "week": 2,
+   "month": 1,
+   "cefr": "A0-A1",
+   "theme": "Introducing yourself",
+   "day": 10,
+   "id": "w02d4",
+   "title": "Who are you? Name, work, numbers — Drill day",
+   "kind": "drill",
+   "grammar": {
+    "title": "Avoir (to have) + numbers 0-69",
+    "explain": "Avoir gives your age ('j'ai 30 ans' — in French you HAVE years, you aren't them), what you own, and later builds the past tense. Learn 'j'ai, tu as, il a, on a, vous avez' by ear. Numbers 0-69 are regular; drill them until phone numbers stop being scary — the French read phone numbers in pairs (06 12 34...).",
+    "examples": [
+     {
+      "fr": "J'ai trente-deux ans.",
+      "en": "I'm 32 years old."
+     },
+     {
+      "fr": "Tu as des questions ?",
+      "en": "Do you have questions?"
+     },
+     {
+      "fr": "Elle a un chat.",
+      "en": "She has a cat."
+     },
+     {
+      "fr": "On a le temps.",
+      "en": "We have time."
+     },
+     {
+      "fr": "Vous avez raison.",
+      "en": "You're right. (lit. 'you have reason')"
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "je m'appelle...",
+     "en": "my name is..."
+    },
+    {
+     "fr": "le prénom",
+     "en": "first name"
+    },
+    {
+     "fr": "le travail",
+     "en": "work / job"
+    },
+    {
+     "fr": "un(e) informaticien(ne)",
+     "en": "IT specialist"
+    },
+    {
+     "fr": "un(e) collègue",
+     "en": "colleague"
+    },
+    {
+     "fr": "l'entreprise",
+     "en": "company"
+    },
+    {
+     "fr": "indien / indienne",
+     "en": "Indian (m/f)"
+    },
+    {
+     "fr": "la ville",
+     "en": "city"
+    },
+    {
+     "fr": "le pays",
+     "en": "country"
+    },
+    {
+     "fr": "parler",
+     "en": "to speak"
+    },
+    {
+     "fr": "un peu",
+     "en": "a little"
+    },
+    {
+     "fr": "l'anglais / le français",
+     "en": "English / French"
+    },
+    {
+     "fr": "habiter",
+     "en": "to live (somewhere)"
+    },
+    {
+     "fr": "enchanté(e)",
+     "en": "nice to meet you"
+    }
+   ],
+   "mission": "Heavy drill day: clear your flashcard queue, run a conjugation sprint, and do a listening drill. Short lesson, long practice."
+  },
+  {
+   "week": 2,
+   "month": 1,
+   "cefr": "A0-A1",
+   "theme": "Introducing yourself",
+   "day": 11,
+   "id": "w02d5",
+   "title": "Who are you? Name, work, numbers — Scenario day",
+   "kind": "scenario",
+   "phrases": [
+    {
+     "fr": "Je m'appelle Anthony, et toi ?",
+     "en": "My name is Anthony, and you?"
+    },
+    {
+     "fr": "Je viens d'Inde.",
+     "en": "I come from India."
+    },
+    {
+     "fr": "Je travaille dans l'informatique.",
+     "en": "I work in IT."
+    },
+    {
+     "fr": "J'habite à Bangalore.",
+     "en": "I live in Bangalore."
+    },
+    {
+     "fr": "Je parle un peu français.",
+     "en": "I speak a little French."
+    },
+    {
+     "fr": "J'apprends le français depuis un mois.",
+     "en": "I've been learning French for a month."
+    },
+    {
+     "fr": "Enchanté !",
+     "en": "Nice to meet you!"
+    }
+   ],
+   "scenario_hint": "In Talk, roleplay meeting a colleague: introduce yourself, your country, your job, and ask them two questions back.",
+   "mission": "In Talk, roleplay meeting a colleague: introduce yourself, your country, your job, and ask them two questions back."
+  },
+  {
+   "week": 2,
+   "month": 1,
+   "cefr": "A0-A1",
+   "theme": "Introducing yourself",
+   "day": 12,
+   "id": "w02d6",
+   "title": "Who are you? Name, work, numbers — Weekly review",
+   "kind": "review",
+   "vocab": [
+    {
+     "fr": "je m'appelle...",
+     "en": "my name is..."
+    },
+    {
+     "fr": "le prénom",
+     "en": "first name"
+    },
+    {
+     "fr": "le travail",
+     "en": "work / job"
+    },
+    {
+     "fr": "un(e) informaticien(ne)",
+     "en": "IT specialist"
+    },
+    {
+     "fr": "un(e) collègue",
+     "en": "colleague"
+    },
+    {
+     "fr": "l'entreprise",
+     "en": "company"
+    },
+    {
+     "fr": "indien / indienne",
+     "en": "Indian (m/f)"
+    },
+    {
+     "fr": "la ville",
+     "en": "city"
+    },
+    {
+     "fr": "le pays",
+     "en": "country"
+    },
+    {
+     "fr": "parler",
+     "en": "to speak"
+    },
+    {
+     "fr": "un peu",
+     "en": "a little"
+    },
+    {
+     "fr": "l'anglais / le français",
+     "en": "English / French"
+    },
+    {
+     "fr": "habiter",
+     "en": "to live (somewhere)"
+    },
+    {
+     "fr": "enchanté(e)",
+     "en": "nice to meet you"
+    }
+   ],
+   "phrases": [
+    {
+     "fr": "Je m'appelle Anthony, et toi ?",
+     "en": "My name is Anthony, and you?"
+    },
+    {
+     "fr": "Je viens d'Inde.",
+     "en": "I come from India."
+    },
+    {
+     "fr": "Je travaille dans l'informatique.",
+     "en": "I work in IT."
+    },
+    {
+     "fr": "J'habite à Bangalore.",
+     "en": "I live in Bangalore."
+    },
+    {
+     "fr": "Je parle un peu français.",
+     "en": "I speak a little French."
+    },
+    {
+     "fr": "J'apprends le français depuis un mois.",
+     "en": "I've been learning French for a month."
+    },
+    {
+     "fr": "Enchanté !",
+     "en": "Nice to meet you!"
+    }
+   ],
+   "dialogue": {
+    "title": "Meeting a new colleague",
+    "lines": [
+     {
+      "who": "Léa",
+      "fr": "Bonjour ! Moi c'est Léa. Et vous ?",
+      "en": "Hello! I'm Léa. And you?"
+     },
+     {
+      "who": "Anthony",
+      "fr": "Enchanté, je m'appelle Anthony.",
+      "en": "Nice to meet you, my name is Anthony."
+     },
+     {
+      "who": "Léa",
+      "fr": "Vous venez d'où, Anthony ?",
+      "en": "Where are you from, Anthony?"
+     },
+     {
+      "who": "Anthony",
+      "fr": "Je viens d'Inde. Je travaille dans l'informatique.",
+      "en": "I'm from India. I work in IT."
+     },
+     {
+      "who": "Léa",
+      "fr": "Ah super ! Et vous parlez déjà bien français !",
+      "en": "Oh great! And you already speak good French!"
+     },
+     {
+      "who": "Anthony",
+      "fr": "Merci, je parle un peu. J'apprends tous les jours.",
+      "en": "Thanks, I speak a little. I'm learning every day."
+     },
+     {
+      "who": "Léa",
+      "fr": "Bah c'est génial, ça. Bienvenue dans l'équipe !",
+      "en": "Well that's great. Welcome to the team!"
+     },
+     {
+      "who": "Anthony",
+      "fr": "Merci beaucoup, Léa !",
+      "en": "Thank you very much, Léa!"
+     }
+    ]
+   },
+   "culture": "French colleagues shake hands the first time each day; close colleagues may do 'la bise' (cheek kisses). Watch what others do and follow — and introducing yourself with just your first name is normal at work.",
+   "mission": "Review week: re-listen to the dialogue, clear your flashcards, then do a free Talk session using this week's theme. Read the culture note — it's your mingle fuel."
+  },
+  {
+   "week": 3,
+   "month": 1,
+   "cefr": "A1",
+   "theme": "Café & food",
+   "day": 13,
+   "id": "w03d1",
+   "title": "Ordering like a local — New ground I",
+   "kind": "new",
+   "grammar": {
+    "title": "Articles: un/une/des, le/la/les + 'je voudrais'",
+    "explain": "Every French noun has a gender, and articles carry it: 'un café' (a coffee, m.), 'une bière' (a beer, f.), 'des croissants' (some croissants). 'Le/la/les' means 'the'. Don't memorize rules — learn each noun WITH its article as one sound. To order politely, 'je voudrais...' (I would like) or the very common 'je vais prendre...' (I'll have) work everywhere.",
+    "examples": [
+     {
+      "fr": "Je voudrais un café, s'il vous plaît.",
+      "en": "I'd like a coffee, please."
+     },
+     {
+      "fr": "Je vais prendre le menu du jour.",
+      "en": "I'll have the daily set menu."
+     },
+     {
+      "fr": "Une carafe d'eau, s'il vous plaît.",
+      "en": "A jug of (free) tap water, please."
+     },
+     {
+      "fr": "L'addition, s'il vous plaît !",
+      "en": "The bill, please!"
+     },
+     {
+      "fr": "C'est pour emporter.",
+      "en": "It's to take away."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "un café / un crème",
+     "en": "an espresso / a coffee with milk"
+    },
+    {
+     "fr": "un thé",
+     "en": "a tea"
+    },
+    {
+     "fr": "une bière",
+     "en": "a beer"
+    },
+    {
+     "fr": "un verre de vin",
+     "en": "a glass of wine"
+    },
+    {
+     "fr": "l'eau (une carafe d'eau)",
+     "en": "water (jug of tap water)"
+    },
+    {
+     "fr": "un croissant",
+     "en": "a croissant"
+    },
+    {
+     "fr": "une baguette",
+     "en": "a baguette"
+    }
+   ],
+   "mission": "Read the grammar point aloud, listen to every example, then add today's vocab to your flashcards. Say each word out loud 3 times."
+  },
+  {
+   "week": 3,
+   "month": 1,
+   "cefr": "A1",
+   "theme": "Café & food",
+   "day": 14,
+   "id": "w03d2",
+   "title": "Ordering like a local — New ground II",
+   "kind": "new",
+   "vocab": [
+    {
+     "fr": "le pain",
+     "en": "bread"
+    },
+    {
+     "fr": "le fromage",
+     "en": "cheese"
+    },
+    {
+     "fr": "le poulet",
+     "en": "chicken"
+    },
+    {
+     "fr": "végétarien(ne)",
+     "en": "vegetarian"
+    },
+    {
+     "fr": "l'addition",
+     "en": "the bill"
+    },
+    {
+     "fr": "la carte",
+     "en": "the menu (card)"
+    },
+    {
+     "fr": "délicieux / délicieuse",
+     "en": "delicious"
+    }
+   ],
+   "phrases": [
+    {
+     "fr": "Je vais prendre un café, s'il vous plaît.",
+     "en": "I'll have a coffee, please."
+    },
+    {
+     "fr": "Qu'est-ce que vous me conseillez ?",
+     "en": "What do you recommend?"
+    },
+    {
+     "fr": "C'est quoi, le plat du jour ?",
+     "en": "What's the dish of the day?"
+    },
+    {
+     "fr": "Je suis végétarien.",
+     "en": "I'm vegetarian."
+    },
+    {
+     "fr": "C'était délicieux !",
+     "en": "It was delicious!"
+    },
+    {
+     "fr": "L'addition, s'il vous plaît.",
+     "en": "The bill, please."
+    },
+    {
+     "fr": "On peut payer par carte ?",
+     "en": "Can we pay by card?"
+    }
+   ],
+   "mission": "Learn today's vocab, then the phrases — these are chunks to memorize whole. Listen and repeat each phrase until it flows."
+  },
+  {
+   "week": 3,
+   "month": 1,
+   "cefr": "A1",
+   "theme": "Café & food",
+   "day": 15,
+   "id": "w03d3",
+   "title": "Ordering like a local — Dialogue day",
+   "kind": "dialogue",
+   "dialogue": {
+    "title": "Lunch at the café-brasserie",
+    "lines": [
+     {
+      "who": "Serveur",
+      "fr": "Bonjour ! Vous avez choisi ?",
+      "en": "Hello! Have you decided?"
+     },
+     {
+      "who": "Anthony",
+      "fr": "Bonjour ! C'est quoi, le plat du jour ?",
+      "en": "Hello! What's today's special?"
+     },
+     {
+      "who": "Serveur",
+      "fr": "Poulet rôti avec des frites. Il est très bon !",
+      "en": "Roast chicken with fries. It's very good!"
+     },
+     {
+      "who": "Anthony",
+      "fr": "Parfait, je vais prendre ça. Et une carafe d'eau, s'il vous plaît.",
+      "en": "Perfect, I'll have that. And a jug of water, please."
+     },
+     {
+      "who": "Serveur",
+      "fr": "Très bien. Et comme boisson ?",
+      "en": "Very well. And to drink?"
+     },
+     {
+      "who": "Anthony",
+      "fr": "Un café après le repas, s'il vous plaît.",
+      "en": "A coffee after the meal, please."
+     },
+     {
+      "who": "Serveur",
+      "fr": "Ça marche ! Je vous apporte ça.",
+      "en": "You got it! I'll bring that right over."
+     },
+     {
+      "who": "Anthony",
+      "fr": "Merci beaucoup !",
+      "en": "Thank you very much!"
+     }
+    ]
+   },
+   "mission": "Listen to the full dialogue twice. Then SHADOW it: play each line and speak along, copying the rhythm. Finish by recording the longest line in the Pronunciation Studio."
+  },
+  {
+   "week": 3,
+   "month": 1,
+   "cefr": "A1",
+   "theme": "Café & food",
+   "day": 16,
+   "id": "w03d4",
+   "title": "Ordering like a local — Drill day",
+   "kind": "drill",
+   "grammar": {
+    "title": "Articles: un/une/des, le/la/les + 'je voudrais'",
+    "explain": "Every French noun has a gender, and articles carry it: 'un café' (a coffee, m.), 'une bière' (a beer, f.), 'des croissants' (some croissants). 'Le/la/les' means 'the'. Don't memorize rules — learn each noun WITH its article as one sound. To order politely, 'je voudrais...' (I would like) or the very common 'je vais prendre...' (I'll have) work everywhere.",
+    "examples": [
+     {
+      "fr": "Je voudrais un café, s'il vous plaît.",
+      "en": "I'd like a coffee, please."
+     },
+     {
+      "fr": "Je vais prendre le menu du jour.",
+      "en": "I'll have the daily set menu."
+     },
+     {
+      "fr": "Une carafe d'eau, s'il vous plaît.",
+      "en": "A jug of (free) tap water, please."
+     },
+     {
+      "fr": "L'addition, s'il vous plaît !",
+      "en": "The bill, please!"
+     },
+     {
+      "fr": "C'est pour emporter.",
+      "en": "It's to take away."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "un café / un crème",
+     "en": "an espresso / a coffee with milk"
+    },
+    {
+     "fr": "un thé",
+     "en": "a tea"
+    },
+    {
+     "fr": "une bière",
+     "en": "a beer"
+    },
+    {
+     "fr": "un verre de vin",
+     "en": "a glass of wine"
+    },
+    {
+     "fr": "l'eau (une carafe d'eau)",
+     "en": "water (jug of tap water)"
+    },
+    {
+     "fr": "un croissant",
+     "en": "a croissant"
+    },
+    {
+     "fr": "une baguette",
+     "en": "a baguette"
+    },
+    {
+     "fr": "le pain",
+     "en": "bread"
+    },
+    {
+     "fr": "le fromage",
+     "en": "cheese"
+    },
+    {
+     "fr": "le poulet",
+     "en": "chicken"
+    },
+    {
+     "fr": "végétarien(ne)",
+     "en": "vegetarian"
+    },
+    {
+     "fr": "l'addition",
+     "en": "the bill"
+    },
+    {
+     "fr": "la carte",
+     "en": "the menu (card)"
+    },
+    {
+     "fr": "délicieux / délicieuse",
+     "en": "delicious"
+    }
+   ],
+   "mission": "Heavy drill day: clear your flashcard queue, run a conjugation sprint, and do a listening drill. Short lesson, long practice."
+  },
+  {
+   "week": 3,
+   "month": 1,
+   "cefr": "A1",
+   "theme": "Café & food",
+   "day": 17,
+   "id": "w03d5",
+   "title": "Ordering like a local — Scenario day",
+   "kind": "scenario",
+   "phrases": [
+    {
+     "fr": "Je vais prendre un café, s'il vous plaît.",
+     "en": "I'll have a coffee, please."
+    },
+    {
+     "fr": "Qu'est-ce que vous me conseillez ?",
+     "en": "What do you recommend?"
+    },
+    {
+     "fr": "C'est quoi, le plat du jour ?",
+     "en": "What's the dish of the day?"
+    },
+    {
+     "fr": "Je suis végétarien.",
+     "en": "I'm vegetarian."
+    },
+    {
+     "fr": "C'était délicieux !",
+     "en": "It was delicious!"
+    },
+    {
+     "fr": "L'addition, s'il vous plaît.",
+     "en": "The bill, please."
+    },
+    {
+     "fr": "On peut payer par carte ?",
+     "en": "Can we pay by card?"
+    }
+   ],
+   "scenario_hint": "In Talk, do the Café scenario: ask about the menu, order a main and a drink, ask for the bill and pay by card.",
+   "mission": "In Talk, do the Café scenario: ask about the menu, order a main and a drink, ask for the bill and pay by card."
+  },
+  {
+   "week": 3,
+   "month": 1,
+   "cefr": "A1",
+   "theme": "Café & food",
+   "day": 18,
+   "id": "w03d6",
+   "title": "Ordering like a local — Weekly review",
+   "kind": "review",
+   "vocab": [
+    {
+     "fr": "un café / un crème",
+     "en": "an espresso / a coffee with milk"
+    },
+    {
+     "fr": "un thé",
+     "en": "a tea"
+    },
+    {
+     "fr": "une bière",
+     "en": "a beer"
+    },
+    {
+     "fr": "un verre de vin",
+     "en": "a glass of wine"
+    },
+    {
+     "fr": "l'eau (une carafe d'eau)",
+     "en": "water (jug of tap water)"
+    },
+    {
+     "fr": "un croissant",
+     "en": "a croissant"
+    },
+    {
+     "fr": "une baguette",
+     "en": "a baguette"
+    },
+    {
+     "fr": "le pain",
+     "en": "bread"
+    },
+    {
+     "fr": "le fromage",
+     "en": "cheese"
+    },
+    {
+     "fr": "le poulet",
+     "en": "chicken"
+    },
+    {
+     "fr": "végétarien(ne)",
+     "en": "vegetarian"
+    },
+    {
+     "fr": "l'addition",
+     "en": "the bill"
+    },
+    {
+     "fr": "la carte",
+     "en": "the menu (card)"
+    },
+    {
+     "fr": "délicieux / délicieuse",
+     "en": "delicious"
+    }
+   ],
+   "phrases": [
+    {
+     "fr": "Je vais prendre un café, s'il vous plaît.",
+     "en": "I'll have a coffee, please."
+    },
+    {
+     "fr": "Qu'est-ce que vous me conseillez ?",
+     "en": "What do you recommend?"
+    },
+    {
+     "fr": "C'est quoi, le plat du jour ?",
+     "en": "What's the dish of the day?"
+    },
+    {
+     "fr": "Je suis végétarien.",
+     "en": "I'm vegetarian."
+    },
+    {
+     "fr": "C'était délicieux !",
+     "en": "It was delicious!"
+    },
+    {
+     "fr": "L'addition, s'il vous plaît.",
+     "en": "The bill, please."
+    },
+    {
+     "fr": "On peut payer par carte ?",
+     "en": "Can we pay by card?"
+    }
+   ],
+   "dialogue": {
+    "title": "Lunch at the café-brasserie",
+    "lines": [
+     {
+      "who": "Serveur",
+      "fr": "Bonjour ! Vous avez choisi ?",
+      "en": "Hello! Have you decided?"
+     },
+     {
+      "who": "Anthony",
+      "fr": "Bonjour ! C'est quoi, le plat du jour ?",
+      "en": "Hello! What's today's special?"
+     },
+     {
+      "who": "Serveur",
+      "fr": "Poulet rôti avec des frites. Il est très bon !",
+      "en": "Roast chicken with fries. It's very good!"
+     },
+     {
+      "who": "Anthony",
+      "fr": "Parfait, je vais prendre ça. Et une carafe d'eau, s'il vous plaît.",
+      "en": "Perfect, I'll have that. And a jug of water, please."
+     },
+     {
+      "who": "Serveur",
+      "fr": "Très bien. Et comme boisson ?",
+      "en": "Very well. And to drink?"
+     },
+     {
+      "who": "Anthony",
+      "fr": "Un café après le repas, s'il vous plaît.",
+      "en": "A coffee after the meal, please."
+     },
+     {
+      "who": "Serveur",
+      "fr": "Ça marche ! Je vous apporte ça.",
+      "en": "You got it! I'll bring that right over."
+     },
+     {
+      "who": "Anthony",
+      "fr": "Merci beaucoup !",
+      "en": "Thank you very much!"
+     }
+    ]
+   },
+   "culture": "In France a 'carafe d'eau' (tap water) and bread are free with a meal — just ask. Coffee comes AFTER dessert, never with it, and lunch at noon is sacred: many offices genuinely stop for it.",
+   "mission": "Review week: re-listen to the dialogue, clear your flashcards, then do a free Talk session using this week's theme. Read the culture note — it's your mingle fuel."
+  },
+  {
+   "week": 4,
+   "month": 1,
+   "cefr": "A1",
+   "theme": "City & directions",
+   "day": 19,
+   "id": "w04d1",
+   "title": "Finding your way (and surviving French numbers) — New ground I",
+   "kind": "new",
+   "grammar": {
+    "title": "Aller (to go) + à/au/à la + numbers 70-100",
+    "explain": "Aller is irregular and essential: 'je vais, tu vas, on va, vous allez'. 'À' (to/at) contracts with 'le' to make 'au' ('au bureau' — to the office) and stays 'à la' with feminine nouns ('à la gare'). Numbers 70-99 are famously weird: 70 = soixante-dix (60+10), 80 = quatre-vingts (4×20), 90 = quatre-vingt-dix (4×20+10). Laugh at them, then drill them — prices and addresses depend on it.",
+    "examples": [
+     {
+      "fr": "Je vais au bureau.",
+      "en": "I'm going to the office."
+     },
+     {
+      "fr": "On va à la gare.",
+      "en": "We're going to the station."
+     },
+     {
+      "fr": "Vous allez où ?",
+      "en": "Where are you going?"
+     },
+     {
+      "fr": "C'est à quatre-vingt-dix euros.",
+      "en": "It's 90 euros."
+     },
+     {
+      "fr": "Le bus soixante-douze arrive.",
+      "en": "Bus 72 is coming."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "où",
+     "en": "where"
+    },
+    {
+     "fr": "la gare",
+     "en": "train station"
+    },
+    {
+     "fr": "le métro",
+     "en": "the metro"
+    },
+    {
+     "fr": "l'arrêt de bus",
+     "en": "bus stop"
+    },
+    {
+     "fr": "la rue",
+     "en": "street"
+    },
+    {
+     "fr": "à gauche / à droite",
+     "en": "left / right"
+    },
+    {
+     "fr": "tout droit",
+     "en": "straight ahead"
+    }
+   ],
+   "mission": "Read the grammar point aloud, listen to every example, then add today's vocab to your flashcards. Say each word out loud 3 times."
+  },
+  {
+   "week": 4,
+   "month": 1,
+   "cefr": "A1",
+   "theme": "City & directions",
+   "day": 20,
+   "id": "w04d2",
+   "title": "Finding your way (and surviving French numbers) — New ground II",
+   "kind": "new",
+   "vocab": [
+    {
+     "fr": "près de / loin de",
+     "en": "near / far from"
+    },
+    {
+     "fr": "ici / là-bas",
+     "en": "here / over there"
+    },
+    {
+     "fr": "la pharmacie",
+     "en": "pharmacy"
+    },
+    {
+     "fr": "le supermarché",
+     "en": "supermarket"
+    },
+    {
+     "fr": "un billet / un ticket",
+     "en": "a (train) ticket / (metro) ticket"
+    },
+    {
+     "fr": "la sortie",
+     "en": "exit"
+    },
+    {
+     "fr": "perdu(e)",
+     "en": "lost"
+    }
+   ],
+   "phrases": [
+    {
+     "fr": "Excusez-moi, je cherche la gare.",
+     "en": "Excuse me, I'm looking for the station."
+    },
+    {
+     "fr": "C'est loin d'ici ?",
+     "en": "Is it far from here?"
+    },
+    {
+     "fr": "Vous pouvez me montrer sur la carte ?",
+     "en": "Can you show me on the map?"
+    },
+    {
+     "fr": "C'est quelle direction ?",
+     "en": "Which direction is it?"
+    },
+    {
+     "fr": "Je suis un peu perdu.",
+     "en": "I'm a bit lost."
+    },
+    {
+     "fr": "Un ticket, s'il vous plaît.",
+     "en": "One ticket, please."
+    },
+    {
+     "fr": "Ça prend combien de temps ?",
+     "en": "How long does it take?"
+    }
+   ],
+   "mission": "Learn today's vocab, then the phrases — these are chunks to memorize whole. Listen and repeat each phrase until it flows."
+  },
+  {
+   "week": 4,
+   "month": 1,
+   "cefr": "A1",
+   "theme": "City & directions",
+   "day": 21,
+   "id": "w04d3",
+   "title": "Finding your way (and surviving French numbers) — Dialogue day",
+   "kind": "dialogue",
+   "dialogue": {
+    "title": "Lost near the métro",
+    "lines": [
+     {
+      "who": "Anthony",
+      "fr": "Excusez-moi, madame. Je cherche la station Châtelet.",
+      "en": "Excuse me, ma'am. I'm looking for Châtelet station."
+     },
+     {
+      "who": "Inès",
+      "fr": "Châtelet ? C'est tout droit, puis à gauche après la pharmacie.",
+      "en": "Châtelet? Straight ahead, then left after the pharmacy."
+     },
+     {
+      "who": "Anthony",
+      "fr": "C'est loin d'ici ?",
+      "en": "Is it far from here?"
+     },
+     {
+      "who": "Inès",
+      "fr": "Non, non, cinq minutes à pied, c'est tout près.",
+      "en": "No, no, five minutes on foot, it's really close."
+     },
+     {
+      "who": "Anthony",
+      "fr": "Super. Et pour un ticket, je fais comment ?",
+      "en": "Great. And how do I get a ticket?"
+     },
+     {
+      "who": "Inès",
+      "fr": "Y'a des machines à l'entrée, elles parlent anglais aussi.",
+      "en": "There are machines at the entrance, they speak English too."
+     },
+     {
+      "who": "Anthony",
+      "fr": "Parfait. Merci beaucoup, madame !",
+      "en": "Perfect. Thank you so much, ma'am!"
+     },
+     {
+      "who": "Inès",
+      "fr": "De rien, bonne journée !",
+      "en": "You're welcome, have a good day!"
+     }
+    ]
+   },
+   "mission": "Listen to the full dialogue twice. Then SHADOW it: play each line and speak along, copying the rhythm. Finish by recording the longest line in the Pronunciation Studio."
+  },
+  {
+   "week": 4,
+   "month": 1,
+   "cefr": "A1",
+   "theme": "City & directions",
+   "day": 22,
+   "id": "w04d4",
+   "title": "Finding your way (and surviving French numbers) — Drill day",
+   "kind": "drill",
+   "grammar": {
+    "title": "Aller (to go) + à/au/à la + numbers 70-100",
+    "explain": "Aller is irregular and essential: 'je vais, tu vas, on va, vous allez'. 'À' (to/at) contracts with 'le' to make 'au' ('au bureau' — to the office) and stays 'à la' with feminine nouns ('à la gare'). Numbers 70-99 are famously weird: 70 = soixante-dix (60+10), 80 = quatre-vingts (4×20), 90 = quatre-vingt-dix (4×20+10). Laugh at them, then drill them — prices and addresses depend on it.",
+    "examples": [
+     {
+      "fr": "Je vais au bureau.",
+      "en": "I'm going to the office."
+     },
+     {
+      "fr": "On va à la gare.",
+      "en": "We're going to the station."
+     },
+     {
+      "fr": "Vous allez où ?",
+      "en": "Where are you going?"
+     },
+     {
+      "fr": "C'est à quatre-vingt-dix euros.",
+      "en": "It's 90 euros."
+     },
+     {
+      "fr": "Le bus soixante-douze arrive.",
+      "en": "Bus 72 is coming."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "où",
+     "en": "where"
+    },
+    {
+     "fr": "la gare",
+     "en": "train station"
+    },
+    {
+     "fr": "le métro",
+     "en": "the metro"
+    },
+    {
+     "fr": "l'arrêt de bus",
+     "en": "bus stop"
+    },
+    {
+     "fr": "la rue",
+     "en": "street"
+    },
+    {
+     "fr": "à gauche / à droite",
+     "en": "left / right"
+    },
+    {
+     "fr": "tout droit",
+     "en": "straight ahead"
+    },
+    {
+     "fr": "près de / loin de",
+     "en": "near / far from"
+    },
+    {
+     "fr": "ici / là-bas",
+     "en": "here / over there"
+    },
+    {
+     "fr": "la pharmacie",
+     "en": "pharmacy"
+    },
+    {
+     "fr": "le supermarché",
+     "en": "supermarket"
+    },
+    {
+     "fr": "un billet / un ticket",
+     "en": "a (train) ticket / (metro) ticket"
+    },
+    {
+     "fr": "la sortie",
+     "en": "exit"
+    },
+    {
+     "fr": "perdu(e)",
+     "en": "lost"
+    }
+   ],
+   "mission": "Heavy drill day: clear your flashcard queue, run a conjugation sprint, and do a listening drill. Short lesson, long practice."
+  },
+  {
+   "week": 4,
+   "month": 1,
+   "cefr": "A1",
+   "theme": "City & directions",
+   "day": 23,
+   "id": "w04d5",
+   "title": "Finding your way (and surviving French numbers) — Scenario day",
+   "kind": "scenario",
+   "phrases": [
+    {
+     "fr": "Excusez-moi, je cherche la gare.",
+     "en": "Excuse me, I'm looking for the station."
+    },
+    {
+     "fr": "C'est loin d'ici ?",
+     "en": "Is it far from here?"
+    },
+    {
+     "fr": "Vous pouvez me montrer sur la carte ?",
+     "en": "Can you show me on the map?"
+    },
+    {
+     "fr": "C'est quelle direction ?",
+     "en": "Which direction is it?"
+    },
+    {
+     "fr": "Je suis un peu perdu.",
+     "en": "I'm a bit lost."
+    },
+    {
+     "fr": "Un ticket, s'il vous plaît.",
+     "en": "One ticket, please."
+    },
+    {
+     "fr": "Ça prend combien de temps ?",
+     "en": "How long does it take?"
+    }
+   ],
+   "scenario_hint": "In Talk, do the Métro scenario: you're lost, ask directions, ask how far it is and where to buy a ticket.",
+   "mission": "In Talk, do the Métro scenario: you're lost, ask directions, ask how far it is and where to buy a ticket."
+  },
+  {
+   "week": 4,
+   "month": 1,
+   "cefr": "A1",
+   "theme": "City & directions",
+   "day": 24,
+   "id": "w04d6",
+   "title": "Finding your way (and surviving French numbers) — Weekly review",
+   "kind": "review",
+   "vocab": [
+    {
+     "fr": "où",
+     "en": "where"
+    },
+    {
+     "fr": "la gare",
+     "en": "train station"
+    },
+    {
+     "fr": "le métro",
+     "en": "the metro"
+    },
+    {
+     "fr": "l'arrêt de bus",
+     "en": "bus stop"
+    },
+    {
+     "fr": "la rue",
+     "en": "street"
+    },
+    {
+     "fr": "à gauche / à droite",
+     "en": "left / right"
+    },
+    {
+     "fr": "tout droit",
+     "en": "straight ahead"
+    },
+    {
+     "fr": "près de / loin de",
+     "en": "near / far from"
+    },
+    {
+     "fr": "ici / là-bas",
+     "en": "here / over there"
+    },
+    {
+     "fr": "la pharmacie",
+     "en": "pharmacy"
+    },
+    {
+     "fr": "le supermarché",
+     "en": "supermarket"
+    },
+    {
+     "fr": "un billet / un ticket",
+     "en": "a (train) ticket / (metro) ticket"
+    },
+    {
+     "fr": "la sortie",
+     "en": "exit"
+    },
+    {
+     "fr": "perdu(e)",
+     "en": "lost"
+    }
+   ],
+   "phrases": [
+    {
+     "fr": "Excusez-moi, je cherche la gare.",
+     "en": "Excuse me, I'm looking for the station."
+    },
+    {
+     "fr": "C'est loin d'ici ?",
+     "en": "Is it far from here?"
+    },
+    {
+     "fr": "Vous pouvez me montrer sur la carte ?",
+     "en": "Can you show me on the map?"
+    },
+    {
+     "fr": "C'est quelle direction ?",
+     "en": "Which direction is it?"
+    },
+    {
+     "fr": "Je suis un peu perdu.",
+     "en": "I'm a bit lost."
+    },
+    {
+     "fr": "Un ticket, s'il vous plaît.",
+     "en": "One ticket, please."
+    },
+    {
+     "fr": "Ça prend combien de temps ?",
+     "en": "How long does it take?"
+    }
+   ],
+   "dialogue": {
+    "title": "Lost near the métro",
+    "lines": [
+     {
+      "who": "Anthony",
+      "fr": "Excusez-moi, madame. Je cherche la station Châtelet.",
+      "en": "Excuse me, ma'am. I'm looking for Châtelet station."
+     },
+     {
+      "who": "Inès",
+      "fr": "Châtelet ? C'est tout droit, puis à gauche après la pharmacie.",
+      "en": "Châtelet? Straight ahead, then left after the pharmacy."
+     },
+     {
+      "who": "Anthony",
+      "fr": "C'est loin d'ici ?",
+      "en": "Is it far from here?"
+     },
+     {
+      "who": "Inès",
+      "fr": "Non, non, cinq minutes à pied, c'est tout près.",
+      "en": "No, no, five minutes on foot, it's really close."
+     },
+     {
+      "who": "Anthony",
+      "fr": "Super. Et pour un ticket, je fais comment ?",
+      "en": "Great. And how do I get a ticket?"
+     },
+     {
+      "who": "Inès",
+      "fr": "Y'a des machines à l'entrée, elles parlent anglais aussi.",
+      "en": "There are machines at the entrance, they speak English too."
+     },
+     {
+      "who": "Anthony",
+      "fr": "Parfait. Merci beaucoup, madame !",
+      "en": "Perfect. Thank you so much, ma'am!"
+     },
+     {
+      "who": "Inès",
+      "fr": "De rien, bonne journée !",
+      "en": "You're welcome, have a good day!"
+     }
+    ]
+   },
+   "culture": "Parisians have a rushed reputation, but a polite 'Excusez-moi de vous déranger' (sorry to bother you) opens almost every door. In the métro, stand right on escalators — the left side is for walkers, and this rule is enforced by glares.",
+   "mission": "Review week: re-listen to the dialogue, clear your flashcards, then do a free Talk session using this week's theme. Read the culture note — it's your mingle fuel.",
+   "checkpoint": "Month 1 checkpoint: greet, introduce yourself, order lunch and ask your way — four scenes back-to-back without switching to English."
+  }
+ ],
+ "themes": [
+  "First sounds & survival greetings",
+  "Introducing yourself",
+  "Café & food",
+  "City & directions"
+ ]
+}

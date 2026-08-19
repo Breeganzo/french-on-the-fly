@@ -1,0 +1,58 @@
+{
+  "week": 1,
+  "month": 1,
+  "cefr": "A0",
+  "theme": "First sounds & survival greetings",
+  "title": "Bonjour ! Your first real French",
+  "grammar": {
+    "title": "Être (to be) + tu vs vous",
+    "explain": "Être is the most used verb in French. Learn its present forms as sounds, not spellings. French has two words for 'you': 'tu' for friends, family, kids — 'vous' for strangers, elders, shops, work. When in doubt in France, start with 'vous'; locals will offer 'on peut se tutoyer' (we can say tu) when it's time.",
+    "examples": [
+      {"fr": "Je suis Anthony.", "en": "I am Anthony."},
+      {"fr": "Tu es prêt ?", "en": "Are you ready? (informal)"},
+      {"fr": "Vous êtes français ?", "en": "Are you French? (formal)"},
+      {"fr": "C'est super !", "en": "That's great!"},
+      {"fr": "On est là.", "en": "We're here. (spoken French loves 'on' for 'we')"}
+    ]
+  },
+  "vocab": [
+    {"fr": "bonjour", "en": "hello / good morning"},
+    {"fr": "bonsoir", "en": "good evening"},
+    {"fr": "salut", "en": "hi / bye (informal)"},
+    {"fr": "au revoir", "en": "goodbye"},
+    {"fr": "merci (beaucoup)", "en": "thank you (very much)"},
+    {"fr": "s'il vous plaît", "en": "please (formal)"},
+    {"fr": "s'il te plaît", "en": "please (informal)"},
+    {"fr": "oui / non", "en": "yes / no"},
+    {"fr": "pardon", "en": "sorry / excuse me"},
+    {"fr": "excusez-moi", "en": "excuse me (to get attention)"},
+    {"fr": "de rien", "en": "you're welcome"},
+    {"fr": "monsieur / madame", "en": "sir / ma'am"},
+    {"fr": "ça va", "en": "it's going fine / how's it going"},
+    {"fr": "à bientôt", "en": "see you soon"}
+  ],
+  "phrases": [
+    {"fr": "Bonjour, ça va ?", "en": "Hi, how are you?"},
+    {"fr": "Ça va bien, merci. Et toi ?", "en": "I'm good thanks. And you?"},
+    {"fr": "Je ne comprends pas.", "en": "I don't understand."},
+    {"fr": "Vous pouvez répéter, s'il vous plaît ?", "en": "Can you repeat, please?"},
+    {"fr": "Plus lentement, s'il vous plaît.", "en": "Slower, please."},
+    {"fr": "Comment on dit... en français ?", "en": "How do you say... in French?"},
+    {"fr": "Bonne journée !", "en": "Have a good day!"}
+  ],
+  "dialogue": {
+    "title": "First hello at the boulangerie",
+    "lines": [
+      {"who": "Anthony", "fr": "Bonjour, madame !", "en": "Good morning, ma'am!"},
+      {"who": "Camille", "fr": "Bonjour, monsieur ! Ça va ?", "en": "Good morning, sir! How's it going?"},
+      {"who": "Anthony", "fr": "Ça va bien, merci. Et vous ?", "en": "I'm fine, thanks. And you?"},
+      {"who": "Camille", "fr": "Très bien ! Vous êtes en vacances ici ?", "en": "Very well! Are you on holiday here?"},
+      {"who": "Anthony", "fr": "Non, je suis ici pour le travail.", "en": "No, I'm here for work."},
+      {"who": "Camille", "fr": "Ah, super ! Bienvenue en France !", "en": "Oh, great! Welcome to France!"},
+      {"who": "Anthony", "fr": "Merci beaucoup ! Au revoir !", "en": "Thank you very much! Goodbye!"},
+      {"who": "Camille", "fr": "Au revoir, bonne journée !", "en": "Goodbye, have a good day!"}
+    ]
+  },
+  "culture": "In France, ALWAYS say 'Bonjour' when entering a shop and 'Au revoir' when leaving — skipping it reads as genuinely rude. It's the single highest-value habit a visitor can learn.",
+  "scenario_hint": "In Talk, do the Boulangerie scenario: greet, exchange 'ça va', say goodbye — nothing more, just make it automatic."
+}

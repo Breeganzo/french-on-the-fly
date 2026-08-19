@@ -1,0 +1,8 @@
+streamlit>=1.41
+groq>=0.13
+edge-tts>=6.1
+huggingface_hub>=0.27
+numpy>=1.26
+pandas>=2.2
+plotly>=5.24
+Pillow>=10.4

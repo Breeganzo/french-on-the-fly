@@ -1,0 +1,58 @@
+{
+  "week": 18,
+  "month": 5,
+  "cefr": "A2-B1",
+  "theme": "Workplace French — meetings, teams, polite formulas",
+  "title": "Office Ready: Meetings, Emails, and Getting Things Done",
+  "grammar": {
+    "title": "Le conditionnel de politesse — polite requests",
+    "explain": "At work, French softens requests with the conditional: je voudrais (I'd like), j'aimerais (I'd love to), pourriez-vous... ? (could you...?), ce serait possible de... ? (would it be possible to...?). You don't need the full conditional system yet — just these ready-made forms, which turn a blunt order into a polite ask. Two more office essentials: on pourrait (we could) for suggesting, and j'aurais une question for raising a point without sounding demanding. Pair all of this with « vous » until a colleague explicitly offers « tu », and you'll fit right in.",
+    "examples": [
+      {"fr": "Je voudrais revenir sur un point de la réunion.", "en": "I'd like to go back to a point from the meeting."},
+      {"fr": "Pourriez-vous m'envoyer le document avant midi ?", "en": "Could you send me the document before noon?"},
+      {"fr": "Est-ce que ce serait possible de décaler la réunion ?", "en": "Would it be possible to push back the meeting?"},
+      {"fr": "On pourrait faire un point demain matin.", "en": "We could have a quick catch-up tomorrow morning."},
+      {"fr": "J'aurais une petite question.", "en": "I have a quick question."}
+    ]
+  },
+  "vocab": [
+    {"fr": "une réunion", "en": "a meeting"},
+    {"fr": "une équipe", "en": "a team"},
+    {"fr": "un / une collègue", "en": "a coworker"},
+    {"fr": "un dossier", "en": "a file, a project"},
+    {"fr": "une pièce jointe", "en": "an attachment"},
+    {"fr": "un délai", "en": "a deadline, a timeframe"},
+    {"fr": "un compte rendu", "en": "meeting minutes, a report"},
+    {"fr": "le client", "en": "the client"},
+    {"fr": "un mail", "en": "an email"},
+    {"fr": "transférer", "en": "to forward"},
+    {"fr": "planifier", "en": "to schedule"},
+    {"fr": "décaler", "en": "to postpone, to move (a meeting)"},
+    {"fr": "un ordre du jour", "en": "an agenda"},
+    {"fr": "en télétravail", "en": "working from home"}
+  ],
+  "phrases": [
+    {"fr": "On fait un point à quatorze heures ?", "en": "Shall we have a catch-up at 2 p.m.?"},
+    {"fr": "Je reviens vers vous rapidement.", "en": "I'll get back to you shortly."},
+    {"fr": "C'est noté.", "en": "Noted."},
+    {"fr": "Bien reçu, merci.", "en": "Got it, thanks."},
+    {"fr": "Je vous mets en copie.", "en": "I'll cc you."},
+    {"fr": "On peut se tutoyer, non ?", "en": "We can drop the formal 'vous', right?"},
+    {"fr": "Désolé, je dois filer, j'ai une réunion.", "en": "Sorry, I have to run — I've got a meeting."}
+  ],
+  "dialogue": {
+    "title": "First day on the project",
+    "lines": [
+      {"who": "Claire", "fr": "Bonjour, vous devez être le nouveau consultant ? Bienvenue dans l'équipe !", "en": "Hello, you must be the new consultant? Welcome to the team!"},
+      {"who": "Mehdi", "fr": "Merci beaucoup. Mehdi, enchanté. Je voudrais pas déranger, mais... où est la machine à café ?", "en": "Thanks a lot. Mehdi, nice to meet you. I don't want to be a bother, but... where's the coffee machine?"},
+      {"who": "Claire", "fr": "Ha ! Bonne priorité. Au fond du couloir. Au fait, on peut se tutoyer, non ?", "en": "Ha! Good priorities. End of the hallway. By the way, we can use 'tu', right?"},
+      {"who": "Mehdi", "fr": "Avec plaisir, c'est plus simple. T'as vu l'ordre du jour pour la réunion de dix heures ?", "en": "Gladly, it's easier. Have you seen the agenda for the ten o'clock meeting?"},
+      {"who": "Claire", "fr": "Oui, mais en fait, elle est décalée à quatorze heures. Le client a annulé ce matin.", "en": "Yes, but actually it's been pushed to 2 p.m. The client canceled this morning."},
+      {"who": "Mehdi", "fr": "Ah, bien reçu. Du coup, tu pourrais m'envoyer le dossier ? Que je me mette à jour avant.", "en": "Ah, got it. In that case, could you send me the file? So I can get up to speed beforehand."},
+      {"who": "Claire", "fr": "Je te le transfère tout de suite, avec le compte rendu en pièce jointe.", "en": "I'll forward it right away, with the minutes attached."},
+      {"who": "Mehdi", "fr": "Parfait. Bon, bah... je vais chercher ce café, et après, au travail !", "en": "Perfect. Right, well... I'll go find that coffee, and then, down to work!"}
+    ]
+  },
+  "culture": "In French offices, the switch from « vous » to « tu » is a small ceremony — wait for a colleague to offer it. And never skip the morning « bonjour » round: greeting everyone individually matters more than arriving early.",
+  "scenario_hint": "Roleplay your first team meeting in a French office: introduce yourself, politely ask to reschedule something, and request a document."
+}

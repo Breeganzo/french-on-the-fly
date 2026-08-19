@@ -1,0 +1,58 @@
+{
+  "week": 5,
+  "month": 2,
+  "cefr": "A1",
+  "theme": "Daily routine & time",
+  "title": "My day, hour by hour",
+  "grammar": {
+    "title": "Regular -er verbs + reflexive verbs + telling time",
+    "explain": "90% of French verbs end in -er and conjugate like 'parler': je parle, tu parles, on parle, vous parlez — most forms SOUND identical, which makes speaking easier than writing. Daily-routine verbs are often reflexive: 'je me lève' (I get up), 'je me douche' (I shower) — the 'me' just means you do it to yourself. Time: 'il est huit heures' (8:00), 'et demie' (half past), 'moins le quart' (quarter to); France also uses the 24h clock constantly.",
+    "examples": [
+      {"fr": "Je me lève à sept heures.", "en": "I get up at 7."},
+      {"fr": "Je commence le travail à neuf heures et demie.", "en": "I start work at 9:30."},
+      {"fr": "On mange à midi.", "en": "We eat at noon."},
+      {"fr": "Tu te couches à quelle heure ?", "en": "What time do you go to bed?"},
+      {"fr": "Je rentre à dix-huit heures.", "en": "I get home at 6 pm."}
+    ]
+  },
+  "vocab": [
+    {"fr": "se lever", "en": "to get up"},
+    {"fr": "se doucher", "en": "to shower"},
+    {"fr": "le petit-déjeuner", "en": "breakfast"},
+    {"fr": "commencer", "en": "to start"},
+    {"fr": "finir", "en": "to finish"},
+    {"fr": "déjeuner", "en": "to have lunch"},
+    {"fr": "dîner", "en": "to have dinner"},
+    {"fr": "rentrer", "en": "to go/come home"},
+    {"fr": "se coucher", "en": "to go to bed"},
+    {"fr": "tôt / tard", "en": "early / late"},
+    {"fr": "le matin / le soir", "en": "morning / evening"},
+    {"fr": "l'après-midi", "en": "afternoon"},
+    {"fr": "tous les jours", "en": "every day"},
+    {"fr": "d'habitude", "en": "usually"}
+  ],
+  "phrases": [
+    {"fr": "Je me lève tôt, vers six heures.", "en": "I get up early, around six."},
+    {"fr": "D'habitude, je commence à neuf heures.", "en": "Usually I start at nine."},
+    {"fr": "Il est quelle heure ?", "en": "What time is it?"},
+    {"fr": "On se retrouve à midi ?", "en": "Shall we meet at noon?"},
+    {"fr": "Je suis en retard, désolé !", "en": "I'm late, sorry!"},
+    {"fr": "J'ai une réunion à quatorze heures.", "en": "I have a meeting at 2 pm."},
+    {"fr": "Après le travail, je fais du sport.", "en": "After work, I exercise."}
+  ],
+  "dialogue": {
+    "title": "Comparing daily routines",
+    "lines": [
+      {"who": "Hugo", "fr": "Tu te lèves à quelle heure, toi, d'habitude ?", "en": "What time do you usually get up?"},
+      {"who": "Anthony", "fr": "Vers six heures. Je fais du sport avant le travail.", "en": "Around six. I exercise before work."},
+      {"who": "Hugo", "fr": "Sérieux ? Moi, je me lève à huit heures moins le quart.", "en": "Seriously? Me, I get up at quarter to eight."},
+      {"who": "Anthony", "fr": "Et tu commences à quelle heure ?", "en": "And what time do you start?"},
+      {"who": "Hugo", "fr": "À neuf heures et demie. Mais je finis tard, vers dix-neuf heures.", "en": "At nine thirty. But I finish late, around 7 pm."},
+      {"who": "Anthony", "fr": "Ah oui, c'est long ! Moi, je dîne à vingt heures.", "en": "Oh yes, that's long! I have dinner at 8 pm."},
+      {"who": "Hugo", "fr": "Vingt heures ? T'es déjà à moitié français !", "en": "8 pm? You're already half French!"},
+      {"who": "Anthony", "fr": "Ha ! Petit à petit !", "en": "Ha! Little by little!"}
+    ]
+  },
+  "culture": "French dinner is late by many standards — 7:30 to 9 pm — and eating in front of a screen alone is rare; the table is a social event, even on weeknights.",
+  "scenario_hint": "In Talk, describe your entire day from waking to sleeping, then ask your partner about theirs and react to the differences."
+}

@@ -1,0 +1,58 @@
+{
+  "week": 35,
+  "month": 9,
+  "cefr": "B2",
+  "theme": "Thinking in French",
+  "title": "Never get stuck: talk your way around anything",
+  "grammar": {
+    "title": "Circumlocution — describing what you can't name",
+    "explain": "Fluency isn't knowing every word; it's never letting a missing word stop you. The workhorse structure is 'un truc qui/que...': 'un truc qui sert à ouvrir les bouteilles' gets you a corkscrew without knowing 'tire-bouchon'. 'Ce que je veux dire, c'est que...' lets you restart a tangled sentence, and 'enfin' plus the correction fixes mistakes on the fly ('lundi... enfin, mardi'). Fillers like 'comment dire', 'attends' and 'tu vois' aren't cheating — they're how natives keep the floor while their brain catches up. Master these and silence, your real enemy, disappears.",
+    "examples": [
+      {"fr": "C'est un truc qui sert à ouvrir les bouteilles.", "en": "It's a thingy you use to open bottles."},
+      {"fr": "Ce que je veux dire, c'est qu'on manque de temps.", "en": "What I mean is, we're short on time."},
+      {"fr": "Comment dire... c'est le contraire de généreux.", "en": "How to put it... it's the opposite of generous."},
+      {"fr": "Il est parti lundi... enfin non, mardi.", "en": "He left on Monday... no wait, Tuesday."},
+      {"fr": "C'est le machin qu'on met sur les documents, là... un tampon !", "en": "It's the whatsit you put on documents... a stamp!"}
+    ]
+  },
+  "vocab": [
+    {"fr": "un truc", "en": "a thing, a thingy"},
+    {"fr": "un machin", "en": "a whatsit, a doodad"},
+    {"fr": "comment dire", "en": "how to put it, how do I say this"},
+    {"fr": "enfin", "en": "I mean, well (self-correction marker)"},
+    {"fr": "bref", "en": "anyway, in short"},
+    {"fr": "du coup", "en": "so, as a result (the great conversation glue)"},
+    {"fr": "en fait", "en": "actually"},
+    {"fr": "genre", "en": "like, kind of"},
+    {"fr": "c'est-à-dire", "en": "that is to say, meaning"},
+    {"fr": "autrement dit", "en": "in other words"},
+    {"fr": "tu vois", "en": "you see, you know"},
+    {"fr": "quoi (en fin de phrase)", "en": "y'know (tacked on at the end of a sentence)"},
+    {"fr": "un genre de", "en": "a kind of, a sort of"},
+    {"fr": "bafouiller", "en": "to stumble over one's words"}
+  ],
+  "phrases": [
+    {"fr": "Comment on dit, déjà ?", "en": "What's the word again?"},
+    {"fr": "C'est un genre de gâteau, mais salé.", "en": "It's a kind of cake, but savory."},
+    {"fr": "Attends, je reprends.", "en": "Hang on, let me start over."},
+    {"fr": "Ce que je veux dire, c'est que c'est pas si simple.", "en": "What I mean is, it's not that simple."},
+    {"fr": "J'ai le mot sur le bout de la langue.", "en": "The word is on the tip of my tongue."},
+    {"fr": "Enfin bref, tu vois l'idée.", "en": "Anyway, you get the idea."},
+    {"fr": "Laisse-moi finir, deux secondes.", "en": "Let me finish, two seconds."}
+  ],
+  "dialogue": {
+    "title": "The word on the tip of the tongue",
+    "lines": [
+      {"who": "Emma", "fr": "Attends, j'ai le mot sur le bout de la langue... le truc pour ouvrir le vin, là.", "en": "Hang on, it's on the tip of my tongue... the thingy for opening wine, you know."},
+      {"who": "Thomas", "fr": "Un tire-bouchon ?", "en": "A corkscrew?"},
+      {"who": "Emma", "fr": "Voilà, un tire-bouchon ! Bah j'en trouve plus. Du coup, apéro compromis.", "en": "That's it, a corkscrew! Well, I can't find one anymore. So, the apéro is in jeopardy."},
+      {"who": "Thomas", "fr": "T'as qu'à pousser le bouchon dans la bouteille, genre technique d'étudiant.", "en": "Just push the cork into the bottle — you know, student technique."},
+      {"who": "Emma", "fr": "N'importe quoi ! Enfin... c'est pas bête, en fait.", "en": "That's ridiculous! Well... actually, that's not dumb."},
+      {"who": "Thomas", "fr": "Tu vois ! Bon, et sinon, il vient d'où, ce vin ?", "en": "See! So anyway, where's this wine from?"},
+      {"who": "Emma", "fr": "C'est un... comment dire... un vin du Sud-Ouest, là, qui commence par un C... Cahors !", "en": "It's a... how do I put it... one of those wines from the Southwest, starts with a C... Cahors!"},
+      {"who": "Thomas", "fr": "Bah tu vois, quand tu cherches, tu trouves. Bref, à l'apéro, quoi !", "en": "See, when you dig for it, you find it. Anyway — here's to the apéro!"}
+    ]
+  },
+  "culture": "Native French speakers lean on 'truc', 'machin' and a thick layer of fillers far more than textbooks admit — a French conversation without 'du coup' or 'enfin bref' barely exists. In France, hesitating out loud is fine; going silent is what actually breaks a conversation.",
+  "scenario_hint": "Roleplay describing three objects you don't know the word for, keeping the floor with fillers and 'un truc qui...' until your partner guesses each one."
+}

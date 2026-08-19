@@ -1,0 +1,58 @@
+{
+  "week": 19,
+  "month": 5,
+  "cefr": "A2-B1",
+  "theme": "Phone calls & appointments — booking, spelling names, numbers fast",
+  "title": "On the Line: Calls, Bookings, and Numbers at Speed",
+  "grammar": {
+    "title": "Question forms on the phone",
+    "explain": "French has three ways to ask a question, and the phone uses all of them. Rising intonation is the casual one: tu es dispo demain ? Est-ce que is the neutral all-rounder: est-ce que je pourrais parler à... ? Inversion is the formal register you'll hear from receptionists: pourriez-vous répéter ? auriez-vous un créneau ? On a call you can't rely on gestures, so these polished question forms — plus the conditional pourrais/auriez — do the politeness work your smile usually does. Practice switching register: casual with friends, est-ce que or inversion with offices and doctors.",
+    "examples": [
+      {"fr": "Tu es dispo demain ?", "en": "Are you free tomorrow?"},
+      {"fr": "Est-ce que je pourrais parler à Madame Roux, s'il vous plaît ?", "en": "Could I speak to Ms. Roux, please?"},
+      {"fr": "Pourriez-vous répéter plus lentement ?", "en": "Could you repeat that more slowly?"},
+      {"fr": "Quand est-ce que ça vous arrange ?", "en": "When suits you best?"},
+      {"fr": "Auriez-vous un créneau jeudi matin ?", "en": "Would you have a slot on Thursday morning?"}
+    ]
+  },
+  "vocab": [
+    {"fr": "un appel", "en": "a call"},
+    {"fr": "rappeler", "en": "to call back"},
+    {"fr": "décrocher", "en": "to pick up"},
+    {"fr": "raccrocher", "en": "to hang up"},
+    {"fr": "prendre rendez-vous", "en": "to make an appointment"},
+    {"fr": "annuler", "en": "to cancel"},
+    {"fr": "confirmer", "en": "to confirm"},
+    {"fr": "disponible", "en": "available"},
+    {"fr": "épeler", "en": "to spell"},
+    {"fr": "patienter", "en": "to hold, to wait"},
+    {"fr": "un numéro", "en": "a number"},
+    {"fr": "la messagerie", "en": "voicemail"},
+    {"fr": "occupé(e)", "en": "busy, engaged"},
+    {"fr": "laisser un message", "en": "to leave a message"}
+  ],
+  "phrases": [
+    {"fr": "Ne quittez pas, je vous le passe.", "en": "Hold on, I'll put him through."},
+    {"fr": "C'est de la part de qui ?", "en": "May I ask who's calling?"},
+    {"fr": "Ça a coupé, désolé.", "en": "The call dropped, sorry."},
+    {"fr": "Je vous entends très mal.", "en": "I can barely hear you."},
+    {"fr": "Je vous rappelle dans cinq minutes.", "en": "I'll call you back in five minutes."},
+    {"fr": "Ça s'écrit comment ?", "en": "How do you spell that?"},
+    {"fr": "C'est bon pour jeudi, alors.", "en": "Thursday it is, then."}
+  ],
+  "dialogue": {
+    "title": "Booking the dentist... or trying to",
+    "lines": [
+      {"who": "Martine", "fr": "Cabinet dentaire du Docteur Blanc, bonjour !", "en": "Doctor Blanc's dental office, hello!"},
+      {"who": "Guillaume", "fr": "Bonjour, je voudrais prendre rendez-vous, s'il vous plaît. C'est assez urgent.", "en": "Hello, I'd like to make an appointment, please. It's fairly urgent."},
+      {"who": "Martine", "fr": "Bien sûr. Alors... j'ai un créneau demain à neuf heures quinze, ou jeudi à dix-sept heures quarante-cinq.", "en": "Of course. Let's see... I have a slot tomorrow at 9:15, or Thursday at 5:45 p.m."},
+      {"who": "Guillaume", "fr": "Euh, vous pourriez répéter ? Les horaires, c'est allé un peu vite pour moi.", "en": "Uh, could you say that again? The times went by a bit fast for me."},
+      {"who": "Martine", "fr": "Pas de souci : demain neuf heures quinze, ou jeudi dix-sept heures quarante-cinq. Votre nom, s'il vous plaît ?", "en": "No problem: tomorrow 9:15, or Thursday 5:45 p.m. Your name, please?"},
+      {"who": "Guillaume", "fr": "Demain, parfait. Guillaume Meyer. Meyer : M-E-Y-E-R, comme ça se prononce... enfin, presque.", "en": "Tomorrow, perfect. Guillaume Meyer. Meyer: M-E-Y-E-R, like it sounds... well, almost."},
+      {"who": "Martine", "fr": "Très bien, Monsieur Meyer. Et un numéro où vous rappeler, en cas de besoin ?", "en": "Very good, Mr. Meyer. And a number where we can call you back, if needed?"},
+      {"who": "Guillaume", "fr": "Le zéro six, douze, trente-quatre, cinquante-six, soixante-dix-huit. Et soixante-dix-huit, c'est bien 78, hein ? Je vérifie toujours !", "en": "It's zero six, twelve, thirty-four, fifty-six, seventy-eight. And soixante-dix-huit is 78, right? I always double-check!"}
+    ]
+  },
+  "culture": "French phone numbers are read out in pairs (06 12 34 56 78), which means surviving soixante-dix and quatre-vingt-dix at full speed — even some natives quietly jot them down digit by digit.",
+  "scenario_hint": "Call to book an appointment, then call back to reschedule it — spell your name and give your phone number without slowing down."
+}

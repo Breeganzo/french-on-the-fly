@@ -1,0 +1,1917 @@
+{
+ "month": 5,
+ "cefr": "A2-B1",
+ "lessons": [
+  {
+   "week": 17,
+   "month": 5,
+   "cefr": "A2-B1",
+   "theme": "Future simple — projects, dreams, predictions",
+   "day": 97,
+   "id": "w17d1",
+   "title": "Crystal Ball French: The Future Simple — New ground I",
+   "kind": "new",
+   "grammar": {
+    "title": "Le futur simple",
+    "explain": "For dreams, promises and predictions, French uses the futur simple: take the infinitive and add -ai, -as, -a, -ons, -ez, -ont — je parlerai, tu finiras (for -re verbs, drop the final e: je vendrai). The catch is a handful of irregular stems you already hear constantly: ser- (je serai), aur- (j'aurai), ir- (j'irai), fer- (je ferai), pourr- (je pourrai), viendr- (je viendrai), verr- (je verrai). Compared with aller + infinitive, the futur simple feels a bit more distant or less certain — perfect for « one day » talk. Bonus rule English gets wrong: after quand, French uses the future too — quand tu arriveras, appelle-moi.",
+    "examples": [
+     {
+      "fr": "Un jour, j'habiterai au bord de la mer.",
+      "en": "One day, I'll live by the sea."
+     },
+     {
+      "fr": "On verra bien !",
+      "en": "We'll see!"
+     },
+     {
+      "fr": "Quand tu arriveras, appelle-moi.",
+      "en": "Call me when you arrive."
+     },
+     {
+      "fr": "Il fera beau demain, normalement.",
+      "en": "It should be nice out tomorrow."
+     },
+     {
+      "fr": "Dans dix ans, tout le monde parlera à son frigo.",
+      "en": "In ten years, everyone will be talking to their fridge."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "l'avenir",
+     "en": "the future"
+    },
+    {
+     "fr": "un rêve",
+     "en": "a dream"
+    },
+    {
+     "fr": "un objectif",
+     "en": "a goal"
+    },
+    {
+     "fr": "espérer",
+     "en": "to hope"
+    },
+    {
+     "fr": "réussir",
+     "en": "to succeed"
+    },
+    {
+     "fr": "changer",
+     "en": "to change"
+    },
+    {
+     "fr": "devenir",
+     "en": "to become"
+    }
+   ],
+   "mission": "Read the grammar point aloud, listen to every example, then add today's vocab to your flashcards. Say each word out loud 3 times."
+  },
+  {
+   "week": 17,
+   "month": 5,
+   "cefr": "A2-B1",
+   "theme": "Future simple — projects, dreams, predictions",
+   "day": 98,
+   "id": "w17d2",
+   "title": "Crystal Ball French: The Future Simple — New ground II",
+   "kind": "new",
+   "vocab": [
+    {
+     "fr": "peut-être",
+     "en": "maybe"
+    },
+    {
+     "fr": "sûrement",
+     "en": "most likely, surely"
+    },
+    {
+     "fr": "dans dix ans",
+     "en": "in ten years"
+    },
+    {
+     "fr": "un jour",
+     "en": "one day"
+    },
+    {
+     "fr": "la retraite",
+     "en": "retirement"
+    },
+    {
+     "fr": "gagner",
+     "en": "to earn, to win"
+    },
+    {
+     "fr": "déménager",
+     "en": "to move (house)"
+    }
+   ],
+   "phrases": [
+    {
+     "fr": "On verra bien.",
+     "en": "We'll see."
+    },
+    {
+     "fr": "Ça ira, t'inquiète.",
+     "en": "It'll be fine, don't worry."
+    },
+    {
+     "fr": "Je te dirai.",
+     "en": "I'll let you know."
+    },
+    {
+     "fr": "Un jour, peut-être.",
+     "en": "One day, maybe."
+    },
+    {
+     "fr": "Tu verras, ça vaut le coup.",
+     "en": "You'll see, it's worth it."
+    },
+    {
+     "fr": "Je croise les doigts.",
+     "en": "Fingers crossed."
+    },
+    {
+     "fr": "Qui vivra verra.",
+     "en": "Time will tell."
+    }
+   ],
+   "mission": "Learn today's vocab, then the phrases — these are chunks to memorize whole. Listen and repeat each phrase until it flows."
+  },
+  {
+   "week": 17,
+   "month": 5,
+   "cefr": "A2-B1",
+   "theme": "Future simple — projects, dreams, predictions",
+   "day": 99,
+   "id": "w17d3",
+   "title": "Crystal Ball French: The Future Simple — Dialogue day",
+   "kind": "dialogue",
+   "dialogue": {
+    "title": "Dreams over drinks",
+    "lines": [
+     {
+      "who": "Louise",
+      "fr": "Alors, tu feras quoi dans dix ans, à ton avis ?",
+      "en": "So, what do you think you'll be doing in ten years?"
+     },
+     {
+      "who": "Bastien",
+      "fr": "Facile. J'aurai une maison en Bretagne, un potager, et je travaillerai plus jamais le lundi.",
+      "en": "Easy. I'll have a house in Brittany, a vegetable garden, and I'll never work another Monday."
+     },
+     {
+      "who": "Louise",
+      "fr": "Rien que ça ! Et tu gagneras ta vie comment, monsieur le rêveur ?",
+      "en": "Is that all! And how will you earn a living, Mr. Dreamer?"
+     },
+     {
+      "who": "Bastien",
+      "fr": "Bah, je vendrai mes légumes au marché. Les gens en achèteront plein, tu verras.",
+      "en": "Well, I'll sell my vegetables at the market. People will buy loads, you'll see."
+     },
+     {
+      "who": "Louise",
+      "fr": "T'as déjà fait pousser une tomate dans ta vie, au moins ?",
+      "en": "Have you ever even grown a single tomato in your life?"
+     },
+     {
+      "who": "Bastien",
+      "fr": "Non, mais j'apprendrai. Et toi, du coup ? Tu seras où ?",
+      "en": "No, but I'll learn. What about you, then? Where will you be?"
+     },
+     {
+      "who": "Louise",
+      "fr": "Moi ? Je serai ta première cliente. Et je te dirai si tes tomates sont nulles.",
+      "en": "Me? I'll be your first customer. And I'll tell you if your tomatoes are terrible."
+     },
+     {
+      "who": "Bastien",
+      "fr": "Marché conclu. Pour toi, elles seront gratuites... enfin, la première.",
+      "en": "Deal. For you, they'll be free... well, the first one."
+     }
+    ]
+   },
+   "mission": "Listen to the full dialogue twice. Then SHADOW it: play each line and speak along, copying the rhythm. Finish by recording the longest line in the Pronunciation Studio."
+  },
+  {
+   "week": 17,
+   "month": 5,
+   "cefr": "A2-B1",
+   "theme": "Future simple — projects, dreams, predictions",
+   "day": 100,
+   "id": "w17d4",
+   "title": "Crystal Ball French: The Future Simple — Drill day",
+   "kind": "drill",
+   "grammar": {
+    "title": "Le futur simple",
+    "explain": "For dreams, promises and predictions, French uses the futur simple: take the infinitive and add -ai, -as, -a, -ons, -ez, -ont — je parlerai, tu finiras (for -re verbs, drop the final e: je vendrai). The catch is a handful of irregular stems you already hear constantly: ser- (je serai), aur- (j'aurai), ir- (j'irai), fer- (je ferai), pourr- (je pourrai), viendr- (je viendrai), verr- (je verrai). Compared with aller + infinitive, the futur simple feels a bit more distant or less certain — perfect for « one day » talk. Bonus rule English gets wrong: after quand, French uses the future too — quand tu arriveras, appelle-moi.",
+    "examples": [
+     {
+      "fr": "Un jour, j'habiterai au bord de la mer.",
+      "en": "One day, I'll live by the sea."
+     },
+     {
+      "fr": "On verra bien !",
+      "en": "We'll see!"
+     },
+     {
+      "fr": "Quand tu arriveras, appelle-moi.",
+      "en": "Call me when you arrive."
+     },
+     {
+      "fr": "Il fera beau demain, normalement.",
+      "en": "It should be nice out tomorrow."
+     },
+     {
+      "fr": "Dans dix ans, tout le monde parlera à son frigo.",
+      "en": "In ten years, everyone will be talking to their fridge."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "l'avenir",
+     "en": "the future"
+    },
+    {
+     "fr": "un rêve",
+     "en": "a dream"
+    },
+    {
+     "fr": "un objectif",
+     "en": "a goal"
+    },
+    {
+     "fr": "espérer",
+     "en": "to hope"
+    },
+    {
+     "fr": "réussir",
+     "en": "to succeed"
+    },
+    {
+     "fr": "changer",
+     "en": "to change"
+    },
+    {
+     "fr": "devenir",
+     "en": "to become"
+    },
+    {
+     "fr": "peut-être",
+     "en": "maybe"
+    },
+    {
+     "fr": "sûrement",
+     "en": "most likely, surely"
+    },
+    {
+     "fr": "dans dix ans",
+     "en": "in ten years"
+    },
+    {
+     "fr": "un jour",
+     "en": "one day"
+    },
+    {
+     "fr": "la retraite",
+     "en": "retirement"
+    },
+    {
+     "fr": "gagner",
+     "en": "to earn, to win"
+    },
+    {
+     "fr": "déménager",
+     "en": "to move (house)"
+    }
+   ],
+   "mission": "Heavy drill day: clear your flashcard queue, run a conjugation sprint, and do a listening drill. Short lesson, long practice."
+  },
+  {
+   "week": 17,
+   "month": 5,
+   "cefr": "A2-B1",
+   "theme": "Future simple — projects, dreams, predictions",
+   "day": 101,
+   "id": "w17d5",
+   "title": "Crystal Ball French: The Future Simple — Scenario day",
+   "kind": "scenario",
+   "phrases": [
+    {
+     "fr": "On verra bien.",
+     "en": "We'll see."
+    },
+    {
+     "fr": "Ça ira, t'inquiète.",
+     "en": "It'll be fine, don't worry."
+    },
+    {
+     "fr": "Je te dirai.",
+     "en": "I'll let you know."
+    },
+    {
+     "fr": "Un jour, peut-être.",
+     "en": "One day, maybe."
+    },
+    {
+     "fr": "Tu verras, ça vaut le coup.",
+     "en": "You'll see, it's worth it."
+    },
+    {
+     "fr": "Je croise les doigts.",
+     "en": "Fingers crossed."
+    },
+    {
+     "fr": "Qui vivra verra.",
+     "en": "Time will tell."
+    }
+   ],
+   "scenario_hint": "Talk about your five-year plan: where you'll live, what you'll do, and make one bold prediction about the world.",
+   "mission": "Talk about your five-year plan: where you'll live, what you'll do, and make one bold prediction about the world."
+  },
+  {
+   "week": 17,
+   "month": 5,
+   "cefr": "A2-B1",
+   "theme": "Future simple — projects, dreams, predictions",
+   "day": 102,
+   "id": "w17d6",
+   "title": "Crystal Ball French: The Future Simple — Weekly review",
+   "kind": "review",
+   "vocab": [
+    {
+     "fr": "l'avenir",
+     "en": "the future"
+    },
+    {
+     "fr": "un rêve",
+     "en": "a dream"
+    },
+    {
+     "fr": "un objectif",
+     "en": "a goal"
+    },
+    {
+     "fr": "espérer",
+     "en": "to hope"
+    },
+    {
+     "fr": "réussir",
+     "en": "to succeed"
+    },
+    {
+     "fr": "changer",
+     "en": "to change"
+    },
+    {
+     "fr": "devenir",
+     "en": "to become"
+    },
+    {
+     "fr": "peut-être",
+     "en": "maybe"
+    },
+    {
+     "fr": "sûrement",
+     "en": "most likely, surely"
+    },
+    {
+     "fr": "dans dix ans",
+     "en": "in ten years"
+    },
+    {
+     "fr": "un jour",
+     "en": "one day"
+    },
+    {
+     "fr": "la retraite",
+     "en": "retirement"
+    },
+    {
+     "fr": "gagner",
+     "en": "to earn, to win"
+    },
+    {
+     "fr": "déménager",
+     "en": "to move (house)"
+    }
+   ],
+   "phrases": [
+    {
+     "fr": "On verra bien.",
+     "en": "We'll see."
+    },
+    {
+     "fr": "Ça ira, t'inquiète.",
+     "en": "It'll be fine, don't worry."
+    },
+    {
+     "fr": "Je te dirai.",
+     "en": "I'll let you know."
+    },
+    {
+     "fr": "Un jour, peut-être.",
+     "en": "One day, maybe."
+    },
+    {
+     "fr": "Tu verras, ça vaut le coup.",
+     "en": "You'll see, it's worth it."
+    },
+    {
+     "fr": "Je croise les doigts.",
+     "en": "Fingers crossed."
+    },
+    {
+     "fr": "Qui vivra verra.",
+     "en": "Time will tell."
+    }
+   ],
+   "dialogue": {
+    "title": "Dreams over drinks",
+    "lines": [
+     {
+      "who": "Louise",
+      "fr": "Alors, tu feras quoi dans dix ans, à ton avis ?",
+      "en": "So, what do you think you'll be doing in ten years?"
+     },
+     {
+      "who": "Bastien",
+      "fr": "Facile. J'aurai une maison en Bretagne, un potager, et je travaillerai plus jamais le lundi.",
+      "en": "Easy. I'll have a house in Brittany, a vegetable garden, and I'll never work another Monday."
+     },
+     {
+      "who": "Louise",
+      "fr": "Rien que ça ! Et tu gagneras ta vie comment, monsieur le rêveur ?",
+      "en": "Is that all! And how will you earn a living, Mr. Dreamer?"
+     },
+     {
+      "who": "Bastien",
+      "fr": "Bah, je vendrai mes légumes au marché. Les gens en achèteront plein, tu verras.",
+      "en": "Well, I'll sell my vegetables at the market. People will buy loads, you'll see."
+     },
+     {
+      "who": "Louise",
+      "fr": "T'as déjà fait pousser une tomate dans ta vie, au moins ?",
+      "en": "Have you ever even grown a single tomato in your life?"
+     },
+     {
+      "who": "Bastien",
+      "fr": "Non, mais j'apprendrai. Et toi, du coup ? Tu seras où ?",
+      "en": "No, but I'll learn. What about you, then? Where will you be?"
+     },
+     {
+      "who": "Louise",
+      "fr": "Moi ? Je serai ta première cliente. Et je te dirai si tes tomates sont nulles.",
+      "en": "Me? I'll be your first customer. And I'll tell you if your tomatoes are terrible."
+     },
+     {
+      "who": "Bastien",
+      "fr": "Marché conclu. Pour toi, elles seront gratuites... enfin, la première.",
+      "en": "Deal. For you, they'll be free... well, the first one."
+     }
+    ]
+   },
+   "culture": "Ask French people about the future and you'll often hear « on verra » — a shrug-friendly national motto; grand plans are shared enthusiastically over drinks, then carefully hedged with « normalement ».",
+   "mission": "Review week: re-listen to the dialogue, clear your flashcards, then do a free Talk session using this week's theme. Read the culture note — it's your mingle fuel."
+  },
+  {
+   "week": 18,
+   "month": 5,
+   "cefr": "A2-B1",
+   "theme": "Workplace French — meetings, teams, polite formulas",
+   "day": 103,
+   "id": "w18d1",
+   "title": "Office Ready: Meetings, Emails, and Getting Things Done — New ground I",
+   "kind": "new",
+   "grammar": {
+    "title": "Le conditionnel de politesse — polite requests",
+    "explain": "At work, French softens requests with the conditional: je voudrais (I'd like), j'aimerais (I'd love to), pourriez-vous... ? (could you...?), ce serait possible de... ? (would it be possible to...?). You don't need the full conditional system yet — just these ready-made forms, which turn a blunt order into a polite ask. Two more office essentials: on pourrait (we could) for suggesting, and j'aurais une question for raising a point without sounding demanding. Pair all of this with « vous » until a colleague explicitly offers « tu », and you'll fit right in.",
+    "examples": [
+     {
+      "fr": "Je voudrais revenir sur un point de la réunion.",
+      "en": "I'd like to go back to a point from the meeting."
+     },
+     {
+      "fr": "Pourriez-vous m'envoyer le document avant midi ?",
+      "en": "Could you send me the document before noon?"
+     },
+     {
+      "fr": "Est-ce que ce serait possible de décaler la réunion ?",
+      "en": "Would it be possible to push back the meeting?"
+     },
+     {
+      "fr": "On pourrait faire un point demain matin.",
+      "en": "We could have a quick catch-up tomorrow morning."
+     },
+     {
+      "fr": "J'aurais une petite question.",
+      "en": "I have a quick question."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "une réunion",
+     "en": "a meeting"
+    },
+    {
+     "fr": "une équipe",
+     "en": "a team"
+    },
+    {
+     "fr": "un / une collègue",
+     "en": "a coworker"
+    },
+    {
+     "fr": "un dossier",
+     "en": "a file, a project"
+    },
+    {
+     "fr": "une pièce jointe",
+     "en": "an attachment"
+    },
+    {
+     "fr": "un délai",
+     "en": "a deadline, a timeframe"
+    },
+    {
+     "fr": "un compte rendu",
+     "en": "meeting minutes, a report"
+    }
+   ],
+   "mission": "Read the grammar point aloud, listen to every example, then add today's vocab to your flashcards. Say each word out loud 3 times."
+  },
+  {
+   "week": 18,
+   "month": 5,
+   "cefr": "A2-B1",
+   "theme": "Workplace French — meetings, teams, polite formulas",
+   "day": 104,
+   "id": "w18d2",
+   "title": "Office Ready: Meetings, Emails, and Getting Things Done — New ground II",
+   "kind": "new",
+   "vocab": [
+    {
+     "fr": "le client",
+     "en": "the client"
+    },
+    {
+     "fr": "un mail",
+     "en": "an email"
+    },
+    {
+     "fr": "transférer",
+     "en": "to forward"
+    },
+    {
+     "fr": "planifier",
+     "en": "to schedule"
+    },
+    {
+     "fr": "décaler",
+     "en": "to postpone, to move (a meeting)"
+    },
+    {
+     "fr": "un ordre du jour",
+     "en": "an agenda"
+    },
+    {
+     "fr": "en télétravail",
+     "en": "working from home"
+    }
+   ],
+   "phrases": [
+    {
+     "fr": "On fait un point à quatorze heures ?",
+     "en": "Shall we have a catch-up at 2 p.m.?"
+    },
+    {
+     "fr": "Je reviens vers vous rapidement.",
+     "en": "I'll get back to you shortly."
+    },
+    {
+     "fr": "C'est noté.",
+     "en": "Noted."
+    },
+    {
+     "fr": "Bien reçu, merci.",
+     "en": "Got it, thanks."
+    },
+    {
+     "fr": "Je vous mets en copie.",
+     "en": "I'll cc you."
+    },
+    {
+     "fr": "On peut se tutoyer, non ?",
+     "en": "We can drop the formal 'vous', right?"
+    },
+    {
+     "fr": "Désolé, je dois filer, j'ai une réunion.",
+     "en": "Sorry, I have to run — I've got a meeting."
+    }
+   ],
+   "mission": "Learn today's vocab, then the phrases — these are chunks to memorize whole. Listen and repeat each phrase until it flows."
+  },
+  {
+   "week": 18,
+   "month": 5,
+   "cefr": "A2-B1",
+   "theme": "Workplace French — meetings, teams, polite formulas",
+   "day": 105,
+   "id": "w18d3",
+   "title": "Office Ready: Meetings, Emails, and Getting Things Done — Dialogue day",
+   "kind": "dialogue",
+   "dialogue": {
+    "title": "First day on the project",
+    "lines": [
+     {
+      "who": "Claire",
+      "fr": "Bonjour, vous devez être le nouveau consultant ? Bienvenue dans l'équipe !",
+      "en": "Hello, you must be the new consultant? Welcome to the team!"
+     },
+     {
+      "who": "Mehdi",
+      "fr": "Merci beaucoup. Mehdi, enchanté. Je voudrais pas déranger, mais... où est la machine à café ?",
+      "en": "Thanks a lot. Mehdi, nice to meet you. I don't want to be a bother, but... where's the coffee machine?"
+     },
+     {
+      "who": "Claire",
+      "fr": "Ha ! Bonne priorité. Au fond du couloir. Au fait, on peut se tutoyer, non ?",
+      "en": "Ha! Good priorities. End of the hallway. By the way, we can use 'tu', right?"
+     },
+     {
+      "who": "Mehdi",
+      "fr": "Avec plaisir, c'est plus simple. T'as vu l'ordre du jour pour la réunion de dix heures ?",
+      "en": "Gladly, it's easier. Have you seen the agenda for the ten o'clock meeting?"
+     },
+     {
+      "who": "Claire",
+      "fr": "Oui, mais en fait, elle est décalée à quatorze heures. Le client a annulé ce matin.",
+      "en": "Yes, but actually it's been pushed to 2 p.m. The client canceled this morning."
+     },
+     {
+      "who": "Mehdi",
+      "fr": "Ah, bien reçu. Du coup, tu pourrais m'envoyer le dossier ? Que je me mette à jour avant.",
+      "en": "Ah, got it. In that case, could you send me the file? So I can get up to speed beforehand."
+     },
+     {
+      "who": "Claire",
+      "fr": "Je te le transfère tout de suite, avec le compte rendu en pièce jointe.",
+      "en": "I'll forward it right away, with the minutes attached."
+     },
+     {
+      "who": "Mehdi",
+      "fr": "Parfait. Bon, bah... je vais chercher ce café, et après, au travail !",
+      "en": "Perfect. Right, well... I'll go find that coffee, and then, down to work!"
+     }
+    ]
+   },
+   "mission": "Listen to the full dialogue twice. Then SHADOW it: play each line and speak along, copying the rhythm. Finish by recording the longest line in the Pronunciation Studio."
+  },
+  {
+   "week": 18,
+   "month": 5,
+   "cefr": "A2-B1",
+   "theme": "Workplace French — meetings, teams, polite formulas",
+   "day": 106,
+   "id": "w18d4",
+   "title": "Office Ready: Meetings, Emails, and Getting Things Done — Drill day",
+   "kind": "drill",
+   "grammar": {
+    "title": "Le conditionnel de politesse — polite requests",
+    "explain": "At work, French softens requests with the conditional: je voudrais (I'd like), j'aimerais (I'd love to), pourriez-vous... ? (could you...?), ce serait possible de... ? (would it be possible to...?). You don't need the full conditional system yet — just these ready-made forms, which turn a blunt order into a polite ask. Two more office essentials: on pourrait (we could) for suggesting, and j'aurais une question for raising a point without sounding demanding. Pair all of this with « vous » until a colleague explicitly offers « tu », and you'll fit right in.",
+    "examples": [
+     {
+      "fr": "Je voudrais revenir sur un point de la réunion.",
+      "en": "I'd like to go back to a point from the meeting."
+     },
+     {
+      "fr": "Pourriez-vous m'envoyer le document avant midi ?",
+      "en": "Could you send me the document before noon?"
+     },
+     {
+      "fr": "Est-ce que ce serait possible de décaler la réunion ?",
+      "en": "Would it be possible to push back the meeting?"
+     },
+     {
+      "fr": "On pourrait faire un point demain matin.",
+      "en": "We could have a quick catch-up tomorrow morning."
+     },
+     {
+      "fr": "J'aurais une petite question.",
+      "en": "I have a quick question."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "une réunion",
+     "en": "a meeting"
+    },
+    {
+     "fr": "une équipe",
+     "en": "a team"
+    },
+    {
+     "fr": "un / une collègue",
+     "en": "a coworker"
+    },
+    {
+     "fr": "un dossier",
+     "en": "a file, a project"
+    },
+    {
+     "fr": "une pièce jointe",
+     "en": "an attachment"
+    },
+    {
+     "fr": "un délai",
+     "en": "a deadline, a timeframe"
+    },
+    {
+     "fr": "un compte rendu",
+     "en": "meeting minutes, a report"
+    },
+    {
+     "fr": "le client",
+     "en": "the client"
+    },
+    {
+     "fr": "un mail",
+     "en": "an email"
+    },
+    {
+     "fr": "transférer",
+     "en": "to forward"
+    },
+    {
+     "fr": "planifier",
+     "en": "to schedule"
+    },
+    {
+     "fr": "décaler",
+     "en": "to postpone, to move (a meeting)"
+    },
+    {
+     "fr": "un ordre du jour",
+     "en": "an agenda"
+    },
+    {
+     "fr": "en télétravail",
+     "en": "working from home"
+    }
+   ],
+   "mission": "Heavy drill day: clear your flashcard queue, run a conjugation sprint, and do a listening drill. Short lesson, long practice."
+  },
+  {
+   "week": 18,
+   "month": 5,
+   "cefr": "A2-B1",
+   "theme": "Workplace French — meetings, teams, polite formulas",
+   "day": 107,
+   "id": "w18d5",
+   "title": "Office Ready: Meetings, Emails, and Getting Things Done — Scenario day",
+   "kind": "scenario",
+   "phrases": [
+    {
+     "fr": "On fait un point à quatorze heures ?",
+     "en": "Shall we have a catch-up at 2 p.m.?"
+    },
+    {
+     "fr": "Je reviens vers vous rapidement.",
+     "en": "I'll get back to you shortly."
+    },
+    {
+     "fr": "C'est noté.",
+     "en": "Noted."
+    },
+    {
+     "fr": "Bien reçu, merci.",
+     "en": "Got it, thanks."
+    },
+    {
+     "fr": "Je vous mets en copie.",
+     "en": "I'll cc you."
+    },
+    {
+     "fr": "On peut se tutoyer, non ?",
+     "en": "We can drop the formal 'vous', right?"
+    },
+    {
+     "fr": "Désolé, je dois filer, j'ai une réunion.",
+     "en": "Sorry, I have to run — I've got a meeting."
+    }
+   ],
+   "scenario_hint": "Roleplay your first team meeting in a French office: introduce yourself, politely ask to reschedule something, and request a document.",
+   "mission": "Roleplay your first team meeting in a French office: introduce yourself, politely ask to reschedule something, and request a document."
+  },
+  {
+   "week": 18,
+   "month": 5,
+   "cefr": "A2-B1",
+   "theme": "Workplace French — meetings, teams, polite formulas",
+   "day": 108,
+   "id": "w18d6",
+   "title": "Office Ready: Meetings, Emails, and Getting Things Done — Weekly review",
+   "kind": "review",
+   "vocab": [
+    {
+     "fr": "une réunion",
+     "en": "a meeting"
+    },
+    {
+     "fr": "une équipe",
+     "en": "a team"
+    },
+    {
+     "fr": "un / une collègue",
+     "en": "a coworker"
+    },
+    {
+     "fr": "un dossier",
+     "en": "a file, a project"
+    },
+    {
+     "fr": "une pièce jointe",
+     "en": "an attachment"
+    },
+    {
+     "fr": "un délai",
+     "en": "a deadline, a timeframe"
+    },
+    {
+     "fr": "un compte rendu",
+     "en": "meeting minutes, a report"
+    },
+    {
+     "fr": "le client",
+     "en": "the client"
+    },
+    {
+     "fr": "un mail",
+     "en": "an email"
+    },
+    {
+     "fr": "transférer",
+     "en": "to forward"
+    },
+    {
+     "fr": "planifier",
+     "en": "to schedule"
+    },
+    {
+     "fr": "décaler",
+     "en": "to postpone, to move (a meeting)"
+    },
+    {
+     "fr": "un ordre du jour",
+     "en": "an agenda"
+    },
+    {
+     "fr": "en télétravail",
+     "en": "working from home"
+    }
+   ],
+   "phrases": [
+    {
+     "fr": "On fait un point à quatorze heures ?",
+     "en": "Shall we have a catch-up at 2 p.m.?"
+    },
+    {
+     "fr": "Je reviens vers vous rapidement.",
+     "en": "I'll get back to you shortly."
+    },
+    {
+     "fr": "C'est noté.",
+     "en": "Noted."
+    },
+    {
+     "fr": "Bien reçu, merci.",
+     "en": "Got it, thanks."
+    },
+    {
+     "fr": "Je vous mets en copie.",
+     "en": "I'll cc you."
+    },
+    {
+     "fr": "On peut se tutoyer, non ?",
+     "en": "We can drop the formal 'vous', right?"
+    },
+    {
+     "fr": "Désolé, je dois filer, j'ai une réunion.",
+     "en": "Sorry, I have to run — I've got a meeting."
+    }
+   ],
+   "dialogue": {
+    "title": "First day on the project",
+    "lines": [
+     {
+      "who": "Claire",
+      "fr": "Bonjour, vous devez être le nouveau consultant ? Bienvenue dans l'équipe !",
+      "en": "Hello, you must be the new consultant? Welcome to the team!"
+     },
+     {
+      "who": "Mehdi",
+      "fr": "Merci beaucoup. Mehdi, enchanté. Je voudrais pas déranger, mais... où est la machine à café ?",
+      "en": "Thanks a lot. Mehdi, nice to meet you. I don't want to be a bother, but... where's the coffee machine?"
+     },
+     {
+      "who": "Claire",
+      "fr": "Ha ! Bonne priorité. Au fond du couloir. Au fait, on peut se tutoyer, non ?",
+      "en": "Ha! Good priorities. End of the hallway. By the way, we can use 'tu', right?"
+     },
+     {
+      "who": "Mehdi",
+      "fr": "Avec plaisir, c'est plus simple. T'as vu l'ordre du jour pour la réunion de dix heures ?",
+      "en": "Gladly, it's easier. Have you seen the agenda for the ten o'clock meeting?"
+     },
+     {
+      "who": "Claire",
+      "fr": "Oui, mais en fait, elle est décalée à quatorze heures. Le client a annulé ce matin.",
+      "en": "Yes, but actually it's been pushed to 2 p.m. The client canceled this morning."
+     },
+     {
+      "who": "Mehdi",
+      "fr": "Ah, bien reçu. Du coup, tu pourrais m'envoyer le dossier ? Que je me mette à jour avant.",
+      "en": "Ah, got it. In that case, could you send me the file? So I can get up to speed beforehand."
+     },
+     {
+      "who": "Claire",
+      "fr": "Je te le transfère tout de suite, avec le compte rendu en pièce jointe.",
+      "en": "I'll forward it right away, with the minutes attached."
+     },
+     {
+      "who": "Mehdi",
+      "fr": "Parfait. Bon, bah... je vais chercher ce café, et après, au travail !",
+      "en": "Perfect. Right, well... I'll go find that coffee, and then, down to work!"
+     }
+    ]
+   },
+   "culture": "In French offices, the switch from « vous » to « tu » is a small ceremony — wait for a colleague to offer it. And never skip the morning « bonjour » round: greeting everyone individually matters more than arriving early.",
+   "mission": "Review week: re-listen to the dialogue, clear your flashcards, then do a free Talk session using this week's theme. Read the culture note — it's your mingle fuel."
+  },
+  {
+   "week": 19,
+   "month": 5,
+   "cefr": "A2-B1",
+   "theme": "Phone calls & appointments — booking, spelling names, numbers fast",
+   "day": 109,
+   "id": "w19d1",
+   "title": "On the Line: Calls, Bookings, and Numbers at Speed — New ground I",
+   "kind": "new",
+   "grammar": {
+    "title": "Question forms on the phone",
+    "explain": "French has three ways to ask a question, and the phone uses all of them. Rising intonation is the casual one: tu es dispo demain ? Est-ce que is the neutral all-rounder: est-ce que je pourrais parler à... ? Inversion is the formal register you'll hear from receptionists: pourriez-vous répéter ? auriez-vous un créneau ? On a call you can't rely on gestures, so these polished question forms — plus the conditional pourrais/auriez — do the politeness work your smile usually does. Practice switching register: casual with friends, est-ce que or inversion with offices and doctors.",
+    "examples": [
+     {
+      "fr": "Tu es dispo demain ?",
+      "en": "Are you free tomorrow?"
+     },
+     {
+      "fr": "Est-ce que je pourrais parler à Madame Roux, s'il vous plaît ?",
+      "en": "Could I speak to Ms. Roux, please?"
+     },
+     {
+      "fr": "Pourriez-vous répéter plus lentement ?",
+      "en": "Could you repeat that more slowly?"
+     },
+     {
+      "fr": "Quand est-ce que ça vous arrange ?",
+      "en": "When suits you best?"
+     },
+     {
+      "fr": "Auriez-vous un créneau jeudi matin ?",
+      "en": "Would you have a slot on Thursday morning?"
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "un appel",
+     "en": "a call"
+    },
+    {
+     "fr": "rappeler",
+     "en": "to call back"
+    },
+    {
+     "fr": "décrocher",
+     "en": "to pick up"
+    },
+    {
+     "fr": "raccrocher",
+     "en": "to hang up"
+    },
+    {
+     "fr": "prendre rendez-vous",
+     "en": "to make an appointment"
+    },
+    {
+     "fr": "annuler",
+     "en": "to cancel"
+    },
+    {
+     "fr": "confirmer",
+     "en": "to confirm"
+    }
+   ],
+   "mission": "Read the grammar point aloud, listen to every example, then add today's vocab to your flashcards. Say each word out loud 3 times."
+  },
+  {
+   "week": 19,
+   "month": 5,
+   "cefr": "A2-B1",
+   "theme": "Phone calls & appointments — booking, spelling names, numbers fast",
+   "day": 110,
+   "id": "w19d2",
+   "title": "On the Line: Calls, Bookings, and Numbers at Speed — New ground II",
+   "kind": "new",
+   "vocab": [
+    {
+     "fr": "disponible",
+     "en": "available"
+    },
+    {
+     "fr": "épeler",
+     "en": "to spell"
+    },
+    {
+     "fr": "patienter",
+     "en": "to hold, to wait"
+    },
+    {
+     "fr": "un numéro",
+     "en": "a number"
+    },
+    {
+     "fr": "la messagerie",
+     "en": "voicemail"
+    },
+    {
+     "fr": "occupé(e)",
+     "en": "busy, engaged"
+    },
+    {
+     "fr": "laisser un message",
+     "en": "to leave a message"
+    }
+   ],
+   "phrases": [
+    {
+     "fr": "Ne quittez pas, je vous le passe.",
+     "en": "Hold on, I'll put him through."
+    },
+    {
+     "fr": "C'est de la part de qui ?",
+     "en": "May I ask who's calling?"
+    },
+    {
+     "fr": "Ça a coupé, désolé.",
+     "en": "The call dropped, sorry."
+    },
+    {
+     "fr": "Je vous entends très mal.",
+     "en": "I can barely hear you."
+    },
+    {
+     "fr": "Je vous rappelle dans cinq minutes.",
+     "en": "I'll call you back in five minutes."
+    },
+    {
+     "fr": "Ça s'écrit comment ?",
+     "en": "How do you spell that?"
+    },
+    {
+     "fr": "C'est bon pour jeudi, alors.",
+     "en": "Thursday it is, then."
+    }
+   ],
+   "mission": "Learn today's vocab, then the phrases — these are chunks to memorize whole. Listen and repeat each phrase until it flows."
+  },
+  {
+   "week": 19,
+   "month": 5,
+   "cefr": "A2-B1",
+   "theme": "Phone calls & appointments — booking, spelling names, numbers fast",
+   "day": 111,
+   "id": "w19d3",
+   "title": "On the Line: Calls, Bookings, and Numbers at Speed — Dialogue day",
+   "kind": "dialogue",
+   "dialogue": {
+    "title": "Booking the dentist... or trying to",
+    "lines": [
+     {
+      "who": "Martine",
+      "fr": "Cabinet dentaire du Docteur Blanc, bonjour !",
+      "en": "Doctor Blanc's dental office, hello!"
+     },
+     {
+      "who": "Guillaume",
+      "fr": "Bonjour, je voudrais prendre rendez-vous, s'il vous plaît. C'est assez urgent.",
+      "en": "Hello, I'd like to make an appointment, please. It's fairly urgent."
+     },
+     {
+      "who": "Martine",
+      "fr": "Bien sûr. Alors... j'ai un créneau demain à neuf heures quinze, ou jeudi à dix-sept heures quarante-cinq.",
+      "en": "Of course. Let's see... I have a slot tomorrow at 9:15, or Thursday at 5:45 p.m."
+     },
+     {
+      "who": "Guillaume",
+      "fr": "Euh, vous pourriez répéter ? Les horaires, c'est allé un peu vite pour moi.",
+      "en": "Uh, could you say that again? The times went by a bit fast for me."
+     },
+     {
+      "who": "Martine",
+      "fr": "Pas de souci : demain neuf heures quinze, ou jeudi dix-sept heures quarante-cinq. Votre nom, s'il vous plaît ?",
+      "en": "No problem: tomorrow 9:15, or Thursday 5:45 p.m. Your name, please?"
+     },
+     {
+      "who": "Guillaume",
+      "fr": "Demain, parfait. Guillaume Meyer. Meyer : M-E-Y-E-R, comme ça se prononce... enfin, presque.",
+      "en": "Tomorrow, perfect. Guillaume Meyer. Meyer: M-E-Y-E-R, like it sounds... well, almost."
+     },
+     {
+      "who": "Martine",
+      "fr": "Très bien, Monsieur Meyer. Et un numéro où vous rappeler, en cas de besoin ?",
+      "en": "Very good, Mr. Meyer. And a number where we can call you back, if needed?"
+     },
+     {
+      "who": "Guillaume",
+      "fr": "Le zéro six, douze, trente-quatre, cinquante-six, soixante-dix-huit. Et soixante-dix-huit, c'est bien 78, hein ? Je vérifie toujours !",
+      "en": "It's zero six, twelve, thirty-four, fifty-six, seventy-eight. And soixante-dix-huit is 78, right? I always double-check!"
+     }
+    ]
+   },
+   "mission": "Listen to the full dialogue twice. Then SHADOW it: play each line and speak along, copying the rhythm. Finish by recording the longest line in the Pronunciation Studio."
+  },
+  {
+   "week": 19,
+   "month": 5,
+   "cefr": "A2-B1",
+   "theme": "Phone calls & appointments — booking, spelling names, numbers fast",
+   "day": 112,
+   "id": "w19d4",
+   "title": "On the Line: Calls, Bookings, and Numbers at Speed — Drill day",
+   "kind": "drill",
+   "grammar": {
+    "title": "Question forms on the phone",
+    "explain": "French has three ways to ask a question, and the phone uses all of them. Rising intonation is the casual one: tu es dispo demain ? Est-ce que is the neutral all-rounder: est-ce que je pourrais parler à... ? Inversion is the formal register you'll hear from receptionists: pourriez-vous répéter ? auriez-vous un créneau ? On a call you can't rely on gestures, so these polished question forms — plus the conditional pourrais/auriez — do the politeness work your smile usually does. Practice switching register: casual with friends, est-ce que or inversion with offices and doctors.",
+    "examples": [
+     {
+      "fr": "Tu es dispo demain ?",
+      "en": "Are you free tomorrow?"
+     },
+     {
+      "fr": "Est-ce que je pourrais parler à Madame Roux, s'il vous plaît ?",
+      "en": "Could I speak to Ms. Roux, please?"
+     },
+     {
+      "fr": "Pourriez-vous répéter plus lentement ?",
+      "en": "Could you repeat that more slowly?"
+     },
+     {
+      "fr": "Quand est-ce que ça vous arrange ?",
+      "en": "When suits you best?"
+     },
+     {
+      "fr": "Auriez-vous un créneau jeudi matin ?",
+      "en": "Would you have a slot on Thursday morning?"
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "un appel",
+     "en": "a call"
+    },
+    {
+     "fr": "rappeler",
+     "en": "to call back"
+    },
+    {
+     "fr": "décrocher",
+     "en": "to pick up"
+    },
+    {
+     "fr": "raccrocher",
+     "en": "to hang up"
+    },
+    {
+     "fr": "prendre rendez-vous",
+     "en": "to make an appointment"
+    },
+    {
+     "fr": "annuler",
+     "en": "to cancel"
+    },
+    {
+     "fr": "confirmer",
+     "en": "to confirm"
+    },
+    {
+     "fr": "disponible",
+     "en": "available"
+    },
+    {
+     "fr": "épeler",
+     "en": "to spell"
+    },
+    {
+     "fr": "patienter",
+     "en": "to hold, to wait"
+    },
+    {
+     "fr": "un numéro",
+     "en": "a number"
+    },
+    {
+     "fr": "la messagerie",
+     "en": "voicemail"
+    },
+    {
+     "fr": "occupé(e)",
+     "en": "busy, engaged"
+    },
+    {
+     "fr": "laisser un message",
+     "en": "to leave a message"
+    }
+   ],
+   "mission": "Heavy drill day: clear your flashcard queue, run a conjugation sprint, and do a listening drill. Short lesson, long practice."
+  },
+  {
+   "week": 19,
+   "month": 5,
+   "cefr": "A2-B1",
+   "theme": "Phone calls & appointments — booking, spelling names, numbers fast",
+   "day": 113,
+   "id": "w19d5",
+   "title": "On the Line: Calls, Bookings, and Numbers at Speed — Scenario day",
+   "kind": "scenario",
+   "phrases": [
+    {
+     "fr": "Ne quittez pas, je vous le passe.",
+     "en": "Hold on, I'll put him through."
+    },
+    {
+     "fr": "C'est de la part de qui ?",
+     "en": "May I ask who's calling?"
+    },
+    {
+     "fr": "Ça a coupé, désolé.",
+     "en": "The call dropped, sorry."
+    },
+    {
+     "fr": "Je vous entends très mal.",
+     "en": "I can barely hear you."
+    },
+    {
+     "fr": "Je vous rappelle dans cinq minutes.",
+     "en": "I'll call you back in five minutes."
+    },
+    {
+     "fr": "Ça s'écrit comment ?",
+     "en": "How do you spell that?"
+    },
+    {
+     "fr": "C'est bon pour jeudi, alors.",
+     "en": "Thursday it is, then."
+    }
+   ],
+   "scenario_hint": "Call to book an appointment, then call back to reschedule it — spell your name and give your phone number without slowing down.",
+   "mission": "Call to book an appointment, then call back to reschedule it — spell your name and give your phone number without slowing down."
+  },
+  {
+   "week": 19,
+   "month": 5,
+   "cefr": "A2-B1",
+   "theme": "Phone calls & appointments — booking, spelling names, numbers fast",
+   "day": 114,
+   "id": "w19d6",
+   "title": "On the Line: Calls, Bookings, and Numbers at Speed — Weekly review",
+   "kind": "review",
+   "vocab": [
+    {
+     "fr": "un appel",
+     "en": "a call"
+    },
+    {
+     "fr": "rappeler",
+     "en": "to call back"
+    },
+    {
+     "fr": "décrocher",
+     "en": "to pick up"
+    },
+    {
+     "fr": "raccrocher",
+     "en": "to hang up"
+    },
+    {
+     "fr": "prendre rendez-vous",
+     "en": "to make an appointment"
+    },
+    {
+     "fr": "annuler",
+     "en": "to cancel"
+    },
+    {
+     "fr": "confirmer",
+     "en": "to confirm"
+    },
+    {
+     "fr": "disponible",
+     "en": "available"
+    },
+    {
+     "fr": "épeler",
+     "en": "to spell"
+    },
+    {
+     "fr": "patienter",
+     "en": "to hold, to wait"
+    },
+    {
+     "fr": "un numéro",
+     "en": "a number"
+    },
+    {
+     "fr": "la messagerie",
+     "en": "voicemail"
+    },
+    {
+     "fr": "occupé(e)",
+     "en": "busy, engaged"
+    },
+    {
+     "fr": "laisser un message",
+     "en": "to leave a message"
+    }
+   ],
+   "phrases": [
+    {
+     "fr": "Ne quittez pas, je vous le passe.",
+     "en": "Hold on, I'll put him through."
+    },
+    {
+     "fr": "C'est de la part de qui ?",
+     "en": "May I ask who's calling?"
+    },
+    {
+     "fr": "Ça a coupé, désolé.",
+     "en": "The call dropped, sorry."
+    },
+    {
+     "fr": "Je vous entends très mal.",
+     "en": "I can barely hear you."
+    },
+    {
+     "fr": "Je vous rappelle dans cinq minutes.",
+     "en": "I'll call you back in five minutes."
+    },
+    {
+     "fr": "Ça s'écrit comment ?",
+     "en": "How do you spell that?"
+    },
+    {
+     "fr": "C'est bon pour jeudi, alors.",
+     "en": "Thursday it is, then."
+    }
+   ],
+   "dialogue": {
+    "title": "Booking the dentist... or trying to",
+    "lines": [
+     {
+      "who": "Martine",
+      "fr": "Cabinet dentaire du Docteur Blanc, bonjour !",
+      "en": "Doctor Blanc's dental office, hello!"
+     },
+     {
+      "who": "Guillaume",
+      "fr": "Bonjour, je voudrais prendre rendez-vous, s'il vous plaît. C'est assez urgent.",
+      "en": "Hello, I'd like to make an appointment, please. It's fairly urgent."
+     },
+     {
+      "who": "Martine",
+      "fr": "Bien sûr. Alors... j'ai un créneau demain à neuf heures quinze, ou jeudi à dix-sept heures quarante-cinq.",
+      "en": "Of course. Let's see... I have a slot tomorrow at 9:15, or Thursday at 5:45 p.m."
+     },
+     {
+      "who": "Guillaume",
+      "fr": "Euh, vous pourriez répéter ? Les horaires, c'est allé un peu vite pour moi.",
+      "en": "Uh, could you say that again? The times went by a bit fast for me."
+     },
+     {
+      "who": "Martine",
+      "fr": "Pas de souci : demain neuf heures quinze, ou jeudi dix-sept heures quarante-cinq. Votre nom, s'il vous plaît ?",
+      "en": "No problem: tomorrow 9:15, or Thursday 5:45 p.m. Your name, please?"
+     },
+     {
+      "who": "Guillaume",
+      "fr": "Demain, parfait. Guillaume Meyer. Meyer : M-E-Y-E-R, comme ça se prononce... enfin, presque.",
+      "en": "Tomorrow, perfect. Guillaume Meyer. Meyer: M-E-Y-E-R, like it sounds... well, almost."
+     },
+     {
+      "who": "Martine",
+      "fr": "Très bien, Monsieur Meyer. Et un numéro où vous rappeler, en cas de besoin ?",
+      "en": "Very good, Mr. Meyer. And a number where we can call you back, if needed?"
+     },
+     {
+      "who": "Guillaume",
+      "fr": "Le zéro six, douze, trente-quatre, cinquante-six, soixante-dix-huit. Et soixante-dix-huit, c'est bien 78, hein ? Je vérifie toujours !",
+      "en": "It's zero six, twelve, thirty-four, fifty-six, seventy-eight. And soixante-dix-huit is 78, right? I always double-check!"
+     }
+    ]
+   },
+   "culture": "French phone numbers are read out in pairs (06 12 34 56 78), which means surviving soixante-dix and quatre-vingt-dix at full speed — even some natives quietly jot them down digit by digit.",
+   "mission": "Review week: re-listen to the dialogue, clear your flashcards, then do a free Talk session using this week's theme. Read the culture note — it's your mingle fuel."
+  },
+  {
+   "week": 20,
+   "month": 5,
+   "cefr": "A2-B1",
+   "theme": "Comparatives & superlatives — feedback & recommendations",
+   "day": 115,
+   "id": "w20d1",
+   "title": "The Best Choice: Comparing and Recommending — New ground I",
+   "kind": "new",
+   "grammar": {
+    "title": "Comparatives and superlatives",
+    "explain": "To compare, wrap an adjective in plus... que (more than), moins... que (less than) or aussi... que (as... as): cette option est plus rapide que l'autre. For the superlative, add le/la/les: c'est la solution la plus simple, or with a group, le meilleur restaurant du quartier. Two irregulars trip everyone up: bon becomes meilleur (better, adjective) while bien becomes mieux (better, adverb) — so un meilleur outil, but ça marche mieux. Nail meilleur vs mieux and you can give feedback, rank options and make recommendations like a pro.",
+    "examples": [
+     {
+      "fr": "Cette solution est plus simple que l'autre.",
+      "en": "This solution is simpler than the other one."
+     },
+     {
+      "fr": "C'est le meilleur restaurant du quartier.",
+      "en": "It's the best restaurant in the neighborhood."
+     },
+     {
+      "fr": "Ton idée est aussi intéressante que la mienne.",
+      "en": "Your idea is as interesting as mine."
+     },
+     {
+      "fr": "Ça marche mieux qu'avant.",
+      "en": "It works better than before."
+     },
+     {
+      "fr": "C'est l'option la moins chère, mais pas la plus rapide.",
+      "en": "It's the cheapest option, but not the fastest."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "meilleur(e)",
+     "en": "better, best (adjective)"
+    },
+    {
+     "fr": "mieux",
+     "en": "better (adverb)"
+    },
+    {
+     "fr": "pire",
+     "en": "worse"
+    },
+    {
+     "fr": "plus... que",
+     "en": "more... than"
+    },
+    {
+     "fr": "moins... que",
+     "en": "less... than"
+    },
+    {
+     "fr": "aussi... que",
+     "en": "as... as"
+    },
+    {
+     "fr": "efficace",
+     "en": "efficient, effective"
+    }
+   ],
+   "mission": "Read the grammar point aloud, listen to every example, then add today's vocab to your flashcards. Say each word out loud 3 times."
+  },
+  {
+   "week": 20,
+   "month": 5,
+   "cefr": "A2-B1",
+   "theme": "Comparatives & superlatives — feedback & recommendations",
+   "day": 116,
+   "id": "w20d2",
+   "title": "The Best Choice: Comparing and Recommending — New ground II",
+   "kind": "new",
+   "vocab": [
+    {
+     "fr": "cher / chère",
+     "en": "expensive"
+    },
+    {
+     "fr": "rapide",
+     "en": "fast"
+    },
+    {
+     "fr": "fiable",
+     "en": "reliable"
+    },
+    {
+     "fr": "une option",
+     "en": "an option"
+    },
+    {
+     "fr": "un choix",
+     "en": "a choice"
+    },
+    {
+     "fr": "recommander",
+     "en": "to recommend"
+    },
+    {
+     "fr": "comparer",
+     "en": "to compare"
+    }
+   ],
+   "phrases": [
+    {
+     "fr": "C'est mieux comme ça.",
+     "en": "It's better this way."
+    },
+    {
+     "fr": "Y'a pas mieux.",
+     "en": "You can't beat it."
+    },
+    {
+     "fr": "Franchement, c'est le top.",
+     "en": "Honestly, it's the best."
+    },
+    {
+     "fr": "C'est de mieux en mieux.",
+     "en": "It keeps getting better."
+    },
+    {
+     "fr": "Ça pourrait être pire.",
+     "en": "It could be worse."
+    },
+    {
+     "fr": "Je te le recommande à fond.",
+     "en": "I totally recommend it."
+    },
+    {
+     "fr": "Entre les deux, mon cœur balance.",
+     "en": "I'm torn between the two."
+    }
+   ],
+   "mission": "Learn today's vocab, then the phrases — these are chunks to memorize whole. Listen and repeat each phrase until it flows."
+  },
+  {
+   "week": 20,
+   "month": 5,
+   "cefr": "A2-B1",
+   "theme": "Comparatives & superlatives — feedback & recommendations",
+   "day": 117,
+   "id": "w20d3",
+   "title": "The Best Choice: Comparing and Recommending — Dialogue day",
+   "kind": "dialogue",
+   "dialogue": {
+    "title": "Choosing the new tool",
+    "lines": [
+     {
+      "who": "Sophie",
+      "fr": "Bon, Laurent, il faut trancher : on prend quel outil pour le projet ?",
+      "en": "OK Laurent, we need to make a call: which tool are we going with for the project?"
+     },
+     {
+      "who": "Laurent",
+      "fr": "Pour moi, le premier est plus simple à installer, mais le deuxième est beaucoup plus fiable.",
+      "en": "For me, the first one is easier to install, but the second is way more reliable."
+     },
+     {
+      "who": "Sophie",
+      "fr": "Oui, mais le deuxième est aussi deux fois plus cher. Le client va adorer...",
+      "en": "Yes, but the second one is also twice as expensive. The client's going to love that..."
+     },
+     {
+      "who": "Laurent",
+      "fr": "Bah, en fait, il est moins cher qu'avant. Ils ont baissé leurs prix le mois dernier.",
+      "en": "Well, actually, it's cheaper than it used to be. They lowered their prices last month."
+     },
+     {
+      "who": "Sophie",
+      "fr": "Ah, ça change tout. Et niveau support, c'est lequel le mieux ?",
+      "en": "Ah, that changes everything. And support-wise, which one's better?"
+     },
+     {
+      "who": "Laurent",
+      "fr": "Le deuxième, sans hésiter. Leur équipe répond plus vite, et franchement, la doc est bien meilleure.",
+      "en": "The second, hands down. Their team responds faster, and honestly, the documentation is much better."
+     },
+     {
+      "who": "Sophie",
+      "fr": "Du coup, c'est décidé : on recommande le deuxième au client. T'es d'accord ?",
+      "en": "So it's settled: we recommend the second one to the client. Agreed?"
+     },
+     {
+      "who": "Laurent",
+      "fr": "À cent pour cent. C'est le meilleur choix. Et la meilleure nouvelle, c'est qu'on finit la réunion en avance !",
+      "en": "A hundred percent. It's the best choice. And the best news is we're finishing the meeting early!"
+     }
+    ]
+   },
+   "mission": "Listen to the full dialogue twice. Then SHADOW it: play each line and speak along, copying the rhythm. Finish by recording the longest line in the Pronunciation Studio."
+  },
+  {
+   "week": 20,
+   "month": 5,
+   "cefr": "A2-B1",
+   "theme": "Comparatives & superlatives — feedback & recommendations",
+   "day": 118,
+   "id": "w20d4",
+   "title": "The Best Choice: Comparing and Recommending — Drill day",
+   "kind": "drill",
+   "grammar": {
+    "title": "Comparatives and superlatives",
+    "explain": "To compare, wrap an adjective in plus... que (more than), moins... que (less than) or aussi... que (as... as): cette option est plus rapide que l'autre. For the superlative, add le/la/les: c'est la solution la plus simple, or with a group, le meilleur restaurant du quartier. Two irregulars trip everyone up: bon becomes meilleur (better, adjective) while bien becomes mieux (better, adverb) — so un meilleur outil, but ça marche mieux. Nail meilleur vs mieux and you can give feedback, rank options and make recommendations like a pro.",
+    "examples": [
+     {
+      "fr": "Cette solution est plus simple que l'autre.",
+      "en": "This solution is simpler than the other one."
+     },
+     {
+      "fr": "C'est le meilleur restaurant du quartier.",
+      "en": "It's the best restaurant in the neighborhood."
+     },
+     {
+      "fr": "Ton idée est aussi intéressante que la mienne.",
+      "en": "Your idea is as interesting as mine."
+     },
+     {
+      "fr": "Ça marche mieux qu'avant.",
+      "en": "It works better than before."
+     },
+     {
+      "fr": "C'est l'option la moins chère, mais pas la plus rapide.",
+      "en": "It's the cheapest option, but not the fastest."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "meilleur(e)",
+     "en": "better, best (adjective)"
+    },
+    {
+     "fr": "mieux",
+     "en": "better (adverb)"
+    },
+    {
+     "fr": "pire",
+     "en": "worse"
+    },
+    {
+     "fr": "plus... que",
+     "en": "more... than"
+    },
+    {
+     "fr": "moins... que",
+     "en": "less... than"
+    },
+    {
+     "fr": "aussi... que",
+     "en": "as... as"
+    },
+    {
+     "fr": "efficace",
+     "en": "efficient, effective"
+    },
+    {
+     "fr": "cher / chère",
+     "en": "expensive"
+    },
+    {
+     "fr": "rapide",
+     "en": "fast"
+    },
+    {
+     "fr": "fiable",
+     "en": "reliable"
+    },
+    {
+     "fr": "une option",
+     "en": "an option"
+    },
+    {
+     "fr": "un choix",
+     "en": "a choice"
+    },
+    {
+     "fr": "recommander",
+     "en": "to recommend"
+    },
+    {
+     "fr": "comparer",
+     "en": "to compare"
+    }
+   ],
+   "mission": "Heavy drill day: clear your flashcard queue, run a conjugation sprint, and do a listening drill. Short lesson, long practice."
+  },
+  {
+   "week": 20,
+   "month": 5,
+   "cefr": "A2-B1",
+   "theme": "Comparatives & superlatives — feedback & recommendations",
+   "day": 119,
+   "id": "w20d5",
+   "title": "The Best Choice: Comparing and Recommending — Scenario day",
+   "kind": "scenario",
+   "phrases": [
+    {
+     "fr": "C'est mieux comme ça.",
+     "en": "It's better this way."
+    },
+    {
+     "fr": "Y'a pas mieux.",
+     "en": "You can't beat it."
+    },
+    {
+     "fr": "Franchement, c'est le top.",
+     "en": "Honestly, it's the best."
+    },
+    {
+     "fr": "C'est de mieux en mieux.",
+     "en": "It keeps getting better."
+    },
+    {
+     "fr": "Ça pourrait être pire.",
+     "en": "It could be worse."
+    },
+    {
+     "fr": "Je te le recommande à fond.",
+     "en": "I totally recommend it."
+    },
+    {
+     "fr": "Entre les deux, mon cœur balance.",
+     "en": "I'm torn between the two."
+    }
+   ],
+   "scenario_hint": "Compare two options for a work decision — price, speed, reliability — and convince your colleague which one is the best choice.",
+   "mission": "Compare two options for a work decision — price, speed, reliability — and convince your colleague which one is the best choice."
+  },
+  {
+   "week": 20,
+   "month": 5,
+   "cefr": "A2-B1",
+   "theme": "Comparatives & superlatives — feedback & recommendations",
+   "day": 120,
+   "id": "w20d6",
+   "title": "The Best Choice: Comparing and Recommending — Weekly review",
+   "kind": "review",
+   "vocab": [
+    {
+     "fr": "meilleur(e)",
+     "en": "better, best (adjective)"
+    },
+    {
+     "fr": "mieux",
+     "en": "better (adverb)"
+    },
+    {
+     "fr": "pire",
+     "en": "worse"
+    },
+    {
+     "fr": "plus... que",
+     "en": "more... than"
+    },
+    {
+     "fr": "moins... que",
+     "en": "less... than"
+    },
+    {
+     "fr": "aussi... que",
+     "en": "as... as"
+    },
+    {
+     "fr": "efficace",
+     "en": "efficient, effective"
+    },
+    {
+     "fr": "cher / chère",
+     "en": "expensive"
+    },
+    {
+     "fr": "rapide",
+     "en": "fast"
+    },
+    {
+     "fr": "fiable",
+     "en": "reliable"
+    },
+    {
+     "fr": "une option",
+     "en": "an option"
+    },
+    {
+     "fr": "un choix",
+     "en": "a choice"
+    },
+    {
+     "fr": "recommander",
+     "en": "to recommend"
+    },
+    {
+     "fr": "comparer",
+     "en": "to compare"
+    }
+   ],
+   "phrases": [
+    {
+     "fr": "C'est mieux comme ça.",
+     "en": "It's better this way."
+    },
+    {
+     "fr": "Y'a pas mieux.",
+     "en": "You can't beat it."
+    },
+    {
+     "fr": "Franchement, c'est le top.",
+     "en": "Honestly, it's the best."
+    },
+    {
+     "fr": "C'est de mieux en mieux.",
+     "en": "It keeps getting better."
+    },
+    {
+     "fr": "Ça pourrait être pire.",
+     "en": "It could be worse."
+    },
+    {
+     "fr": "Je te le recommande à fond.",
+     "en": "I totally recommend it."
+    },
+    {
+     "fr": "Entre les deux, mon cœur balance.",
+     "en": "I'm torn between the two."
+    }
+   ],
+   "dialogue": {
+    "title": "Choosing the new tool",
+    "lines": [
+     {
+      "who": "Sophie",
+      "fr": "Bon, Laurent, il faut trancher : on prend quel outil pour le projet ?",
+      "en": "OK Laurent, we need to make a call: which tool are we going with for the project?"
+     },
+     {
+      "who": "Laurent",
+      "fr": "Pour moi, le premier est plus simple à installer, mais le deuxième est beaucoup plus fiable.",
+      "en": "For me, the first one is easier to install, but the second is way more reliable."
+     },
+     {
+      "who": "Sophie",
+      "fr": "Oui, mais le deuxième est aussi deux fois plus cher. Le client va adorer...",
+      "en": "Yes, but the second one is also twice as expensive. The client's going to love that..."
+     },
+     {
+      "who": "Laurent",
+      "fr": "Bah, en fait, il est moins cher qu'avant. Ils ont baissé leurs prix le mois dernier.",
+      "en": "Well, actually, it's cheaper than it used to be. They lowered their prices last month."
+     },
+     {
+      "who": "Sophie",
+      "fr": "Ah, ça change tout. Et niveau support, c'est lequel le mieux ?",
+      "en": "Ah, that changes everything. And support-wise, which one's better?"
+     },
+     {
+      "who": "Laurent",
+      "fr": "Le deuxième, sans hésiter. Leur équipe répond plus vite, et franchement, la doc est bien meilleure.",
+      "en": "The second, hands down. Their team responds faster, and honestly, the documentation is much better."
+     },
+     {
+      "who": "Sophie",
+      "fr": "Du coup, c'est décidé : on recommande le deuxième au client. T'es d'accord ?",
+      "en": "So it's settled: we recommend the second one to the client. Agreed?"
+     },
+     {
+      "who": "Laurent",
+      "fr": "À cent pour cent. C'est le meilleur choix. Et la meilleure nouvelle, c'est qu'on finit la réunion en avance !",
+      "en": "A hundred percent. It's the best choice. And the best news is we're finishing the meeting early!"
+     }
+    ]
+   },
+   "culture": "French professional praise runs on understatement: « c'est pas mal » often means « really good », and a recommendation is expected to come with ranked reasons — your comparison will be challenged, so defend it with a smile.",
+   "mission": "Review week: re-listen to the dialogue, clear your flashcards, then do a free Talk session using this week's theme. Read the culture note — it's your mingle fuel.",
+   "checkpoint": "Describe your job and compare two options a colleague proposed, entirely in French."
+  }
+ ],
+ "themes": [
+  "Future simple — projects, dreams, predictions",
+  "Workplace French — meetings, teams, polite formulas",
+  "Phone calls & appointments — booking, spelling names, numbers fast",
+  "Comparatives & superlatives — feedback & recommendations"
+ ]
+}

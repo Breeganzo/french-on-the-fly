@@ -1,0 +1,59 @@
+{
+  "week": 8,
+  "month": 2,
+  "cefr": "A1",
+  "theme": "Weather, hobbies & the weekend",
+  "title": "What do you do for fun?",
+  "grammar": {
+    "title": "Jouer à/de, faire de + weather expressions",
+    "explain": "Hobbies use three patterns: 'jouer à' for games and team sports ('jouer au foot'), 'jouer de' for instruments ('jouer de la guitare'), and 'faire de' for activities ('faire du vélo, faire de la natation'). Weather runs on 'il fait': 'il fait beau/chaud/froid', plus 'il pleut' (it's raining). These are high-frequency small-talk fuel — the French DO talk about the weather.",
+    "examples": [
+      {"fr": "Je fais du vélo le week-end.", "en": "I cycle on weekends."},
+      {"fr": "Tu joues au foot ?", "en": "Do you play football?"},
+      {"fr": "Il fait super beau aujourd'hui !", "en": "The weather's gorgeous today!"},
+      {"fr": "Il pleut encore...", "en": "It's raining again..."},
+      {"fr": "Qu'est-ce que tu fais ce week-end ?", "en": "What are you doing this weekend?"}
+    ]
+  },
+  "vocab": [
+    {"fr": "le week-end", "en": "the weekend"},
+    {"fr": "le sport", "en": "sport"},
+    {"fr": "le foot", "en": "football (soccer)"},
+    {"fr": "la natation", "en": "swimming"},
+    {"fr": "le vélo", "en": "bike / cycling"},
+    {"fr": "la randonnée", "en": "hiking"},
+    {"fr": "lire / la lecture", "en": "to read / reading"},
+    {"fr": "cuisiner", "en": "to cook"},
+    {"fr": "voyager", "en": "to travel"},
+    {"fr": "un film / une série", "en": "a film / a series"},
+    {"fr": "il fait beau / mauvais", "en": "the weather is nice / bad"},
+    {"fr": "il fait chaud / froid", "en": "it's hot / cold"},
+    {"fr": "il pleut", "en": "it's raining"},
+    {"fr": "sortir", "en": "to go out"}
+  ],
+  "phrases": [
+    {"fr": "Qu'est-ce que tu fais de beau ce week-end ?", "en": "What nice things are you up to this weekend?"},
+    {"fr": "J'adore cuisiner, surtout les plats épicés.", "en": "I love cooking, especially spicy dishes."},
+    {"fr": "On va boire un verre ?", "en": "Shall we go for a drink?"},
+    {"fr": "Ça te dit de sortir samedi ?", "en": "Fancy going out on Saturday?"},
+    {"fr": "Il fait trop chaud pour courir.", "en": "It's too hot to run."},
+    {"fr": "J'ai regardé une super série.", "en": "I watched a great series."},
+    {"fr": "C'était génial !", "en": "It was great!"}
+  ],
+  "dialogue": {
+    "title": "Friday plans",
+    "lines": [
+      {"who": "Nadia", "fr": "Alors, qu'est-ce que tu fais de beau ce week-end ?", "en": "So, what are you up to this weekend?"},
+      {"who": "Anthony", "fr": "S'il fait beau, je fais une randonnée. Et toi ?", "en": "If the weather's nice, I'm going hiking. And you?"},
+      {"who": "Nadia", "fr": "Moi, foot avec les collègues samedi matin. Tu joues ?", "en": "Me, football with colleagues Saturday morning. Do you play?"},
+      {"who": "Anthony", "fr": "Un peu ! En Inde, je jouais au cricket, surtout.", "en": "A little! In India I mostly played cricket."},
+      {"who": "Nadia", "fr": "Au cricket ? Faut m'expliquer les règles un jour !", "en": "Cricket? You'll have to explain the rules to me someday!"},
+      {"who": "Anthony", "fr": "Ha ! Il faut du temps... et du thé.", "en": "Ha! It takes time... and tea."},
+      {"who": "Nadia", "fr": "Bon, viens samedi, on t'apprend le foot, nous.", "en": "Well, come Saturday, we'll teach you football."},
+      {"who": "Anthony", "fr": "Ça marche ! À samedi alors !", "en": "Deal! See you Saturday then!"}
+    ]
+  },
+  "culture": "The 'apéro' — pre-dinner drinks with snacks — is a French institution and the easiest 'yes' you can give a colleague. Accepting an apéro invitation does more for integration than perfect grammar ever will.",
+  "scenario_hint": "In Talk, chat about hobbies and make a concrete weekend plan with your partner: what, when, where, weather backup.",
+  "checkpoint": "Month 2 checkpoint: hold your first 10-minute FREE conversation (no scenario) — your routine, your family, your hobbies, your weekend plans."
+}

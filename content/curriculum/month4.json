@@ -1,0 +1,1916 @@
+{
+ "month": 4,
+ "cefr": "A2",
+ "lessons": [
+  {
+   "week": 13,
+   "month": 4,
+   "cefr": "A2",
+   "theme": "Imparfait introduction — childhood memories & how things used to be",
+   "day": 73,
+   "id": "w13d1",
+   "title": "When I Was Little: Memories in the Imparfait — New ground I",
+   "kind": "new",
+   "grammar": {
+    "title": "L'imparfait",
+    "explain": "The imparfait is the tense of « used to » and « was/were »: it paints how things were, not what happened. To form it, take the nous form of the present, drop -ons, and add -ais, -ais, -ait, -ions, -iez, -aient: nous jouons → je jouais, tu jouais, on jouait. The only irregular stem is être: j'étais, c'était. Use it for past habits (on jouait dehors tous les soirs), descriptions (il faisait beau, j'avais sept ans) and background states. This week, keep it simple: whenever English says « used to » or « was ...-ing », French says imparfait.",
+    "examples": [
+     {
+      "fr": "Quand j'étais petit, j'habitais à la campagne.",
+      "en": "When I was little, I lived in the countryside."
+     },
+     {
+      "fr": "On jouait dehors tous les soirs.",
+      "en": "We used to play outside every evening."
+     },
+     {
+      "fr": "Ma grand-mère faisait des crêpes le dimanche.",
+      "en": "My grandmother would make crêpes on Sundays."
+     },
+     {
+      "fr": "Il y avait moins de voitures à l'époque.",
+      "en": "There were fewer cars back then."
+     },
+     {
+      "fr": "Tu regardais quoi comme dessins animés ?",
+      "en": "What cartoons did you use to watch?"
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "l'enfance",
+     "en": "childhood"
+    },
+    {
+     "fr": "un souvenir",
+     "en": "a memory"
+    },
+    {
+     "fr": "à l'époque",
+     "en": "back then"
+    },
+    {
+     "fr": "avant",
+     "en": "before, in the old days"
+    },
+    {
+     "fr": "une école",
+     "en": "a school"
+    },
+    {
+     "fr": "la récré",
+     "en": "recess, break time"
+    },
+    {
+     "fr": "un jouet",
+     "en": "a toy"
+    }
+   ],
+   "mission": "Read the grammar point aloud, listen to every example, then add today's vocab to your flashcards. Say each word out loud 3 times."
+  },
+  {
+   "week": 13,
+   "month": 4,
+   "cefr": "A2",
+   "theme": "Imparfait introduction — childhood memories & how things used to be",
+   "day": 74,
+   "id": "w13d2",
+   "title": "When I Was Little: Memories in the Imparfait — New ground II",
+   "kind": "new",
+   "vocab": [
+    {
+     "fr": "un dessin animé",
+     "en": "a cartoon"
+    },
+    {
+     "fr": "les grands-parents",
+     "en": "grandparents"
+    },
+    {
+     "fr": "la campagne",
+     "en": "the countryside"
+    },
+    {
+     "fr": "un quartier",
+     "en": "a neighborhood"
+    },
+    {
+     "fr": "jouer",
+     "en": "to play"
+    },
+    {
+     "fr": "habiter",
+     "en": "to live (somewhere)"
+    },
+    {
+     "fr": "se souvenir de",
+     "en": "to remember"
+    }
+   ],
+   "phrases": [
+    {
+     "fr": "Quand j'étais petit...",
+     "en": "When I was little..."
+    },
+    {
+     "fr": "C'était le bon temps.",
+     "en": "Those were the days."
+    },
+    {
+     "fr": "Tu te rappelles ?",
+     "en": "Do you remember?"
+    },
+    {
+     "fr": "On faisait ça tout le temps.",
+     "en": "We used to do that all the time."
+    },
+    {
+     "fr": "Ça me rappelle mon enfance.",
+     "en": "That reminds me of my childhood."
+    },
+    {
+     "fr": "Avant, c'était pas comme ça.",
+     "en": "It wasn't like that before."
+    },
+    {
+     "fr": "Qu'est-ce qu'on rigolait !",
+     "en": "We used to laugh so much!"
+    }
+   ],
+   "mission": "Learn today's vocab, then the phrases — these are chunks to memorize whole. Listen and repeat each phrase until it flows."
+  },
+  {
+   "week": 13,
+   "month": 4,
+   "cefr": "A2",
+   "theme": "Imparfait introduction — childhood memories & how things used to be",
+   "day": 75,
+   "id": "w13d3",
+   "title": "When I Was Little: Memories in the Imparfait — Dialogue day",
+   "kind": "dialogue",
+   "dialogue": {
+    "title": "Old photos",
+    "lines": [
+     {
+      "who": "Paul",
+      "fr": "Regarde cette photo ! C'est toi, là, avec les couettes ?",
+      "en": "Look at this photo! Is that you there, with the pigtails?"
+     },
+     {
+      "who": "Nadia",
+      "fr": "Oui ! J'avais sept ans. On habitait encore à Marseille.",
+      "en": "Yes! I was seven. We still lived in Marseille."
+     },
+     {
+      "who": "Paul",
+      "fr": "T'étais trop mignonne. Et c'est qui, le monsieur derrière ?",
+      "en": "You were so cute. And who's the man in the back?"
+     },
+     {
+      "who": "Nadia",
+      "fr": "Mon grand-père. Tous les étés, il nous emmenait à la plage.",
+      "en": "My grandfather. Every summer, he'd take us to the beach."
+     },
+     {
+      "who": "Paul",
+      "fr": "La chance ! Moi, en fait, je passais mes vacances chez ma tante, à la campagne.",
+      "en": "Lucky you! Me, I actually spent my vacations at my aunt's, in the countryside."
+     },
+     {
+      "who": "Nadia",
+      "fr": "C'était bien ?",
+      "en": "Was it nice?"
+     },
+     {
+      "who": "Paul",
+      "fr": "Bah, y'avait pas la télé, du coup on jouait dehors toute la journée.",
+      "en": "Well, there was no TV, so we played outside all day long."
+     },
+     {
+      "who": "Nadia",
+      "fr": "Franchement, c'était le bon temps, non ?",
+      "en": "Honestly, those were the days, weren't they?"
+     }
+    ]
+   },
+   "mission": "Listen to the full dialogue twice. Then SHADOW it: play each line and speak along, copying the rhythm. Finish by recording the longest line in the Pronunciation Studio."
+  },
+  {
+   "week": 13,
+   "month": 4,
+   "cefr": "A2",
+   "theme": "Imparfait introduction — childhood memories & how things used to be",
+   "day": 76,
+   "id": "w13d4",
+   "title": "When I Was Little: Memories in the Imparfait — Drill day",
+   "kind": "drill",
+   "grammar": {
+    "title": "L'imparfait",
+    "explain": "The imparfait is the tense of « used to » and « was/were »: it paints how things were, not what happened. To form it, take the nous form of the present, drop -ons, and add -ais, -ais, -ait, -ions, -iez, -aient: nous jouons → je jouais, tu jouais, on jouait. The only irregular stem is être: j'étais, c'était. Use it for past habits (on jouait dehors tous les soirs), descriptions (il faisait beau, j'avais sept ans) and background states. This week, keep it simple: whenever English says « used to » or « was ...-ing », French says imparfait.",
+    "examples": [
+     {
+      "fr": "Quand j'étais petit, j'habitais à la campagne.",
+      "en": "When I was little, I lived in the countryside."
+     },
+     {
+      "fr": "On jouait dehors tous les soirs.",
+      "en": "We used to play outside every evening."
+     },
+     {
+      "fr": "Ma grand-mère faisait des crêpes le dimanche.",
+      "en": "My grandmother would make crêpes on Sundays."
+     },
+     {
+      "fr": "Il y avait moins de voitures à l'époque.",
+      "en": "There were fewer cars back then."
+     },
+     {
+      "fr": "Tu regardais quoi comme dessins animés ?",
+      "en": "What cartoons did you use to watch?"
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "l'enfance",
+     "en": "childhood"
+    },
+    {
+     "fr": "un souvenir",
+     "en": "a memory"
+    },
+    {
+     "fr": "à l'époque",
+     "en": "back then"
+    },
+    {
+     "fr": "avant",
+     "en": "before, in the old days"
+    },
+    {
+     "fr": "une école",
+     "en": "a school"
+    },
+    {
+     "fr": "la récré",
+     "en": "recess, break time"
+    },
+    {
+     "fr": "un jouet",
+     "en": "a toy"
+    },
+    {
+     "fr": "un dessin animé",
+     "en": "a cartoon"
+    },
+    {
+     "fr": "les grands-parents",
+     "en": "grandparents"
+    },
+    {
+     "fr": "la campagne",
+     "en": "the countryside"
+    },
+    {
+     "fr": "un quartier",
+     "en": "a neighborhood"
+    },
+    {
+     "fr": "jouer",
+     "en": "to play"
+    },
+    {
+     "fr": "habiter",
+     "en": "to live (somewhere)"
+    },
+    {
+     "fr": "se souvenir de",
+     "en": "to remember"
+    }
+   ],
+   "mission": "Heavy drill day: clear your flashcard queue, run a conjugation sprint, and do a listening drill. Short lesson, long practice."
+  },
+  {
+   "week": 13,
+   "month": 4,
+   "cefr": "A2",
+   "theme": "Imparfait introduction — childhood memories & how things used to be",
+   "day": 77,
+   "id": "w13d5",
+   "title": "When I Was Little: Memories in the Imparfait — Scenario day",
+   "kind": "scenario",
+   "phrases": [
+    {
+     "fr": "Quand j'étais petit...",
+     "en": "When I was little..."
+    },
+    {
+     "fr": "C'était le bon temps.",
+     "en": "Those were the days."
+    },
+    {
+     "fr": "Tu te rappelles ?",
+     "en": "Do you remember?"
+    },
+    {
+     "fr": "On faisait ça tout le temps.",
+     "en": "We used to do that all the time."
+    },
+    {
+     "fr": "Ça me rappelle mon enfance.",
+     "en": "That reminds me of my childhood."
+    },
+    {
+     "fr": "Avant, c'était pas comme ça.",
+     "en": "It wasn't like that before."
+    },
+    {
+     "fr": "Qu'est-ce qu'on rigolait !",
+     "en": "We used to laugh so much!"
+    }
+   ],
+   "scenario_hint": "Share three childhood memories: where you lived, what you used to play, and a family habit you loved.",
+   "mission": "Share three childhood memories: where you lived, what you used to play, and a family habit you loved."
+  },
+  {
+   "week": 13,
+   "month": 4,
+   "cefr": "A2",
+   "theme": "Imparfait introduction — childhood memories & how things used to be",
+   "day": 78,
+   "id": "w13d6",
+   "title": "When I Was Little: Memories in the Imparfait — Weekly review",
+   "kind": "review",
+   "vocab": [
+    {
+     "fr": "l'enfance",
+     "en": "childhood"
+    },
+    {
+     "fr": "un souvenir",
+     "en": "a memory"
+    },
+    {
+     "fr": "à l'époque",
+     "en": "back then"
+    },
+    {
+     "fr": "avant",
+     "en": "before, in the old days"
+    },
+    {
+     "fr": "une école",
+     "en": "a school"
+    },
+    {
+     "fr": "la récré",
+     "en": "recess, break time"
+    },
+    {
+     "fr": "un jouet",
+     "en": "a toy"
+    },
+    {
+     "fr": "un dessin animé",
+     "en": "a cartoon"
+    },
+    {
+     "fr": "les grands-parents",
+     "en": "grandparents"
+    },
+    {
+     "fr": "la campagne",
+     "en": "the countryside"
+    },
+    {
+     "fr": "un quartier",
+     "en": "a neighborhood"
+    },
+    {
+     "fr": "jouer",
+     "en": "to play"
+    },
+    {
+     "fr": "habiter",
+     "en": "to live (somewhere)"
+    },
+    {
+     "fr": "se souvenir de",
+     "en": "to remember"
+    }
+   ],
+   "phrases": [
+    {
+     "fr": "Quand j'étais petit...",
+     "en": "When I was little..."
+    },
+    {
+     "fr": "C'était le bon temps.",
+     "en": "Those were the days."
+    },
+    {
+     "fr": "Tu te rappelles ?",
+     "en": "Do you remember?"
+    },
+    {
+     "fr": "On faisait ça tout le temps.",
+     "en": "We used to do that all the time."
+    },
+    {
+     "fr": "Ça me rappelle mon enfance.",
+     "en": "That reminds me of my childhood."
+    },
+    {
+     "fr": "Avant, c'était pas comme ça.",
+     "en": "It wasn't like that before."
+    },
+    {
+     "fr": "Qu'est-ce qu'on rigolait !",
+     "en": "We used to laugh so much!"
+    }
+   ],
+   "dialogue": {
+    "title": "Old photos",
+    "lines": [
+     {
+      "who": "Paul",
+      "fr": "Regarde cette photo ! C'est toi, là, avec les couettes ?",
+      "en": "Look at this photo! Is that you there, with the pigtails?"
+     },
+     {
+      "who": "Nadia",
+      "fr": "Oui ! J'avais sept ans. On habitait encore à Marseille.",
+      "en": "Yes! I was seven. We still lived in Marseille."
+     },
+     {
+      "who": "Paul",
+      "fr": "T'étais trop mignonne. Et c'est qui, le monsieur derrière ?",
+      "en": "You were so cute. And who's the man in the back?"
+     },
+     {
+      "who": "Nadia",
+      "fr": "Mon grand-père. Tous les étés, il nous emmenait à la plage.",
+      "en": "My grandfather. Every summer, he'd take us to the beach."
+     },
+     {
+      "who": "Paul",
+      "fr": "La chance ! Moi, en fait, je passais mes vacances chez ma tante, à la campagne.",
+      "en": "Lucky you! Me, I actually spent my vacations at my aunt's, in the countryside."
+     },
+     {
+      "who": "Nadia",
+      "fr": "C'était bien ?",
+      "en": "Was it nice?"
+     },
+     {
+      "who": "Paul",
+      "fr": "Bah, y'avait pas la télé, du coup on jouait dehors toute la journée.",
+      "en": "Well, there was no TV, so we played outside all day long."
+     },
+     {
+      "who": "Nadia",
+      "fr": "Franchement, c'était le bon temps, non ?",
+      "en": "Honestly, those were the days, weren't they?"
+     }
+    ]
+   },
+   "culture": "Nostalgia for « les grandes vacances » — the two-month summer break — runs deep in France; many adults still measure their childhood in summers spent at their grandparents' place.",
+   "mission": "Review week: re-listen to the dialogue, clear your flashcards, then do a free Talk session using this week's theme. Read the culture note — it's your mingle fuel."
+  },
+  {
+   "week": 14,
+   "month": 4,
+   "cefr": "A2",
+   "theme": "Imparfait vs passé composé — telling stories",
+   "day": 79,
+   "id": "w14d1",
+   "title": "Setting the Scene: The Art of the Anecdote — New ground I",
+   "kind": "new",
+   "grammar": {
+    "title": "Imparfait vs passé composé",
+    "explain": "Think of a story as a movie: the imparfait is the camera panning over the scene — what things looked like, what was already going on (il pleuvait, je regardais la télé). The passé composé is the snapshots — the events that move the story forward (le téléphone a sonné, je suis sorti). They love working together in one sentence: je regardais la télé quand on a frappé à la porte. A good test: if you could say « was ...-ing » or « used to » in English, go imparfait; if it happened once and moved things along, go passé composé. Don't aim for perfection this week — aim for telling one good story.",
+    "examples": [
+     {
+      "fr": "Il pleuvait quand je suis sorti.",
+      "en": "It was raining when I went out."
+     },
+     {
+      "fr": "Je regardais la télé et soudain, le téléphone a sonné.",
+      "en": "I was watching TV and suddenly the phone rang."
+     },
+     {
+      "fr": "Elle était fatiguée, alors elle est rentrée tôt.",
+      "en": "She was tired, so she went home early."
+     },
+     {
+      "fr": "On marchait tranquillement quand on a vu l'accident.",
+      "en": "We were strolling along when we saw the accident."
+     },
+     {
+      "fr": "Comme il faisait beau, on a mangé dehors.",
+      "en": "Since the weather was nice, we ate outside."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "une histoire",
+     "en": "a story"
+    },
+    {
+     "fr": "raconter",
+     "en": "to tell (a story)"
+    },
+    {
+     "fr": "soudain",
+     "en": "suddenly"
+    },
+    {
+     "fr": "tout à coup",
+     "en": "all of a sudden"
+    },
+    {
+     "fr": "pendant que",
+     "en": "while"
+    },
+    {
+     "fr": "au début",
+     "en": "at the beginning"
+    },
+    {
+     "fr": "à la fin",
+     "en": "in the end"
+    }
+   ],
+   "mission": "Read the grammar point aloud, listen to every example, then add today's vocab to your flashcards. Say each word out loud 3 times."
+  },
+  {
+   "week": 14,
+   "month": 4,
+   "cefr": "A2",
+   "theme": "Imparfait vs passé composé — telling stories",
+   "day": 80,
+   "id": "w14d2",
+   "title": "Setting the Scene: The Art of the Anecdote — New ground II",
+   "kind": "new",
+   "vocab": [
+    {
+     "fr": "se passer",
+     "en": "to happen"
+    },
+    {
+     "fr": "un accident",
+     "en": "an accident"
+    },
+    {
+     "fr": "avoir peur",
+     "en": "to be scared"
+    },
+    {
+     "fr": "bizarre",
+     "en": "weird"
+    },
+    {
+     "fr": "heureusement",
+     "en": "luckily"
+    },
+    {
+     "fr": "un bruit",
+     "en": "a noise"
+    },
+    {
+     "fr": "une fois",
+     "en": "once, one time"
+    }
+   ],
+   "phrases": [
+    {
+     "fr": "Devine ce qui m'est arrivé !",
+     "en": "Guess what happened to me!"
+    },
+    {
+     "fr": "Attends, je te raconte.",
+     "en": "Wait, let me tell you."
+    },
+    {
+     "fr": "C'était trop bizarre.",
+     "en": "It was so weird."
+    },
+    {
+     "fr": "J'ai eu trop peur.",
+     "en": "I was so scared."
+    },
+    {
+     "fr": "Et là, d'un coup...",
+     "en": "And then, all of a sudden..."
+    },
+    {
+     "fr": "Non mais sérieux ?",
+     "en": "No, seriously?"
+    },
+    {
+     "fr": "Heureusement, tout s'est bien fini.",
+     "en": "Luckily, it all ended well."
+    }
+   ],
+   "mission": "Learn today's vocab, then the phrases — these are chunks to memorize whole. Listen and repeat each phrase until it flows."
+  },
+  {
+   "week": 14,
+   "month": 4,
+   "cefr": "A2",
+   "theme": "Imparfait vs passé composé — telling stories",
+   "day": 81,
+   "id": "w14d3",
+   "title": "Setting the Scene: The Art of the Anecdote — Dialogue day",
+   "kind": "dialogue",
+   "dialogue": {
+    "title": "The night the lights went out",
+    "lines": [
+     {
+      "who": "Camille",
+      "fr": "Julien, devine ce qui m'est arrivé hier soir !",
+      "en": "Julien, guess what happened to me last night!"
+     },
+     {
+      "who": "Julien",
+      "fr": "Vas-y, raconte.",
+      "en": "Go on, tell me."
+     },
+     {
+      "who": "Camille",
+      "fr": "J'étais tranquille chez moi, je regardais un film, et tout à coup... plus de lumière.",
+      "en": "I was chilling at home watching a movie, and all of a sudden... no more lights."
+     },
+     {
+      "who": "Julien",
+      "fr": "Une coupure de courant ? T'as fait quoi ?",
+      "en": "A power cut? What did you do?"
+     },
+     {
+      "who": "Camille",
+      "fr": "Bah, j'ai cherché mes bougies. Et pendant que je cherchais, j'ai entendu un bruit bizarre à la porte.",
+      "en": "Well, I went looking for my candles. And while I was looking, I heard a weird noise at the door."
+     },
+     {
+      "who": "Julien",
+      "fr": "Non, sérieux ? C'était quoi ?",
+      "en": "No, seriously? What was it?"
+     },
+     {
+      "who": "Camille",
+      "fr": "J'ai ouvert doucement... et c'était le chat du voisin. Il avait peur du noir, lui aussi !",
+      "en": "I opened the door slowly... and it was the neighbor's cat. He was scared of the dark too!"
+     },
+     {
+      "who": "Julien",
+      "fr": "Ha ! Du coup, t'as passé la soirée à la bougie avec un chat. La classe.",
+      "en": "Ha! So you spent the evening by candlelight with a cat. Classy."
+     }
+    ]
+   },
+   "mission": "Listen to the full dialogue twice. Then SHADOW it: play each line and speak along, copying the rhythm. Finish by recording the longest line in the Pronunciation Studio."
+  },
+  {
+   "week": 14,
+   "month": 4,
+   "cefr": "A2",
+   "theme": "Imparfait vs passé composé — telling stories",
+   "day": 82,
+   "id": "w14d4",
+   "title": "Setting the Scene: The Art of the Anecdote — Drill day",
+   "kind": "drill",
+   "grammar": {
+    "title": "Imparfait vs passé composé",
+    "explain": "Think of a story as a movie: the imparfait is the camera panning over the scene — what things looked like, what was already going on (il pleuvait, je regardais la télé). The passé composé is the snapshots — the events that move the story forward (le téléphone a sonné, je suis sorti). They love working together in one sentence: je regardais la télé quand on a frappé à la porte. A good test: if you could say « was ...-ing » or « used to » in English, go imparfait; if it happened once and moved things along, go passé composé. Don't aim for perfection this week — aim for telling one good story.",
+    "examples": [
+     {
+      "fr": "Il pleuvait quand je suis sorti.",
+      "en": "It was raining when I went out."
+     },
+     {
+      "fr": "Je regardais la télé et soudain, le téléphone a sonné.",
+      "en": "I was watching TV and suddenly the phone rang."
+     },
+     {
+      "fr": "Elle était fatiguée, alors elle est rentrée tôt.",
+      "en": "She was tired, so she went home early."
+     },
+     {
+      "fr": "On marchait tranquillement quand on a vu l'accident.",
+      "en": "We were strolling along when we saw the accident."
+     },
+     {
+      "fr": "Comme il faisait beau, on a mangé dehors.",
+      "en": "Since the weather was nice, we ate outside."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "une histoire",
+     "en": "a story"
+    },
+    {
+     "fr": "raconter",
+     "en": "to tell (a story)"
+    },
+    {
+     "fr": "soudain",
+     "en": "suddenly"
+    },
+    {
+     "fr": "tout à coup",
+     "en": "all of a sudden"
+    },
+    {
+     "fr": "pendant que",
+     "en": "while"
+    },
+    {
+     "fr": "au début",
+     "en": "at the beginning"
+    },
+    {
+     "fr": "à la fin",
+     "en": "in the end"
+    },
+    {
+     "fr": "se passer",
+     "en": "to happen"
+    },
+    {
+     "fr": "un accident",
+     "en": "an accident"
+    },
+    {
+     "fr": "avoir peur",
+     "en": "to be scared"
+    },
+    {
+     "fr": "bizarre",
+     "en": "weird"
+    },
+    {
+     "fr": "heureusement",
+     "en": "luckily"
+    },
+    {
+     "fr": "un bruit",
+     "en": "a noise"
+    },
+    {
+     "fr": "une fois",
+     "en": "once, one time"
+    }
+   ],
+   "mission": "Heavy drill day: clear your flashcard queue, run a conjugation sprint, and do a listening drill. Short lesson, long practice."
+  },
+  {
+   "week": 14,
+   "month": 4,
+   "cefr": "A2",
+   "theme": "Imparfait vs passé composé — telling stories",
+   "day": 83,
+   "id": "w14d5",
+   "title": "Setting the Scene: The Art of the Anecdote — Scenario day",
+   "kind": "scenario",
+   "phrases": [
+    {
+     "fr": "Devine ce qui m'est arrivé !",
+     "en": "Guess what happened to me!"
+    },
+    {
+     "fr": "Attends, je te raconte.",
+     "en": "Wait, let me tell you."
+    },
+    {
+     "fr": "C'était trop bizarre.",
+     "en": "It was so weird."
+    },
+    {
+     "fr": "J'ai eu trop peur.",
+     "en": "I was so scared."
+    },
+    {
+     "fr": "Et là, d'un coup...",
+     "en": "And then, all of a sudden..."
+    },
+    {
+     "fr": "Non mais sérieux ?",
+     "en": "No, seriously?"
+    },
+    {
+     "fr": "Heureusement, tout s'est bien fini.",
+     "en": "Luckily, it all ended well."
+    }
+   ],
+   "scenario_hint": "Tell a short anecdote about something surprising that happened to you — set the scene in the imparfait before the action kicks in.",
+   "mission": "Tell a short anecdote about something surprising that happened to you — set the scene in the imparfait before the action kicks in."
+  },
+  {
+   "week": 14,
+   "month": 4,
+   "cefr": "A2",
+   "theme": "Imparfait vs passé composé — telling stories",
+   "day": 84,
+   "id": "w14d6",
+   "title": "Setting the Scene: The Art of the Anecdote — Weekly review",
+   "kind": "review",
+   "vocab": [
+    {
+     "fr": "une histoire",
+     "en": "a story"
+    },
+    {
+     "fr": "raconter",
+     "en": "to tell (a story)"
+    },
+    {
+     "fr": "soudain",
+     "en": "suddenly"
+    },
+    {
+     "fr": "tout à coup",
+     "en": "all of a sudden"
+    },
+    {
+     "fr": "pendant que",
+     "en": "while"
+    },
+    {
+     "fr": "au début",
+     "en": "at the beginning"
+    },
+    {
+     "fr": "à la fin",
+     "en": "in the end"
+    },
+    {
+     "fr": "se passer",
+     "en": "to happen"
+    },
+    {
+     "fr": "un accident",
+     "en": "an accident"
+    },
+    {
+     "fr": "avoir peur",
+     "en": "to be scared"
+    },
+    {
+     "fr": "bizarre",
+     "en": "weird"
+    },
+    {
+     "fr": "heureusement",
+     "en": "luckily"
+    },
+    {
+     "fr": "un bruit",
+     "en": "a noise"
+    },
+    {
+     "fr": "une fois",
+     "en": "once, one time"
+    }
+   ],
+   "phrases": [
+    {
+     "fr": "Devine ce qui m'est arrivé !",
+     "en": "Guess what happened to me!"
+    },
+    {
+     "fr": "Attends, je te raconte.",
+     "en": "Wait, let me tell you."
+    },
+    {
+     "fr": "C'était trop bizarre.",
+     "en": "It was so weird."
+    },
+    {
+     "fr": "J'ai eu trop peur.",
+     "en": "I was so scared."
+    },
+    {
+     "fr": "Et là, d'un coup...",
+     "en": "And then, all of a sudden..."
+    },
+    {
+     "fr": "Non mais sérieux ?",
+     "en": "No, seriously?"
+    },
+    {
+     "fr": "Heureusement, tout s'est bien fini.",
+     "en": "Luckily, it all ended well."
+    }
+   ],
+   "dialogue": {
+    "title": "The night the lights went out",
+    "lines": [
+     {
+      "who": "Camille",
+      "fr": "Julien, devine ce qui m'est arrivé hier soir !",
+      "en": "Julien, guess what happened to me last night!"
+     },
+     {
+      "who": "Julien",
+      "fr": "Vas-y, raconte.",
+      "en": "Go on, tell me."
+     },
+     {
+      "who": "Camille",
+      "fr": "J'étais tranquille chez moi, je regardais un film, et tout à coup... plus de lumière.",
+      "en": "I was chilling at home watching a movie, and all of a sudden... no more lights."
+     },
+     {
+      "who": "Julien",
+      "fr": "Une coupure de courant ? T'as fait quoi ?",
+      "en": "A power cut? What did you do?"
+     },
+     {
+      "who": "Camille",
+      "fr": "Bah, j'ai cherché mes bougies. Et pendant que je cherchais, j'ai entendu un bruit bizarre à la porte.",
+      "en": "Well, I went looking for my candles. And while I was looking, I heard a weird noise at the door."
+     },
+     {
+      "who": "Julien",
+      "fr": "Non, sérieux ? C'était quoi ?",
+      "en": "No, seriously? What was it?"
+     },
+     {
+      "who": "Camille",
+      "fr": "J'ai ouvert doucement... et c'était le chat du voisin. Il avait peur du noir, lui aussi !",
+      "en": "I opened the door slowly... and it was the neighbor's cat. He was scared of the dark too!"
+     },
+     {
+      "who": "Julien",
+      "fr": "Ha ! Du coup, t'as passé la soirée à la bougie avec un chat. La classe.",
+      "en": "Ha! So you spent the evening by candlelight with a cat. Classy."
+     }
+    ]
+   },
+   "culture": "A good anecdote is prized currency at a French dinner table — expect interruptions, questions and dramatic re-enactments; they mean people are enjoying your story, not cutting it short.",
+   "mission": "Review week: re-listen to the dialogue, clear your flashcards, then do a free Talk session using this week's theme. Read the culture note — it's your mingle fuel."
+  },
+  {
+   "week": 15,
+   "month": 4,
+   "cefr": "A2",
+   "theme": "Direct & indirect object pronouns — le, la, les, lui, leur",
+   "day": 85,
+   "id": "w15d1",
+   "title": "Small Words, Big Shortcuts: Le, La, Les, Lui, Leur — New ground I",
+   "kind": "new",
+   "grammar": {
+    "title": "Object pronouns: le, la, les, lui, leur",
+    "explain": "Instead of repeating nouns, French drops in tiny pronouns BEFORE the verb. Le, la and les replace direct objects — things or people the verb acts on: tu vois le film ? je le vois. Lui and leur replace à + a person, typical with verbs like parler à, téléphoner à, dire à, donner à: je téléphone à ma mère → je lui téléphone. In the passé composé, the pronoun goes before avoir or être: je l'ai vu, je lui ai dit. Getting these right instantly makes your French sound less like translation and more like conversation.",
+    "examples": [
+     {
+      "fr": "Tu as vu mes clés ? — Oui, je les ai vues sur la table.",
+      "en": "Have you seen my keys? — Yes, I saw them on the table."
+     },
+     {
+      "fr": "J'adore ce film, je le regarde tous les ans.",
+      "en": "I love that movie, I watch it every year."
+     },
+     {
+      "fr": "Tu as appelé ta mère ? — Oui, je lui ai téléphoné hier.",
+      "en": "Did you call your mom? — Yes, I phoned her yesterday."
+     },
+     {
+      "fr": "Mes voisins sont sympas, je leur dis bonjour tous les matins.",
+      "en": "My neighbors are nice, I say hi to them every morning."
+     },
+     {
+      "fr": "Cette chanson, je la connais par cœur.",
+      "en": "That song — I know it by heart."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "appeler",
+     "en": "to call"
+    },
+    {
+     "fr": "téléphoner à",
+     "en": "to phone (someone)"
+    },
+    {
+     "fr": "envoyer",
+     "en": "to send"
+    },
+    {
+     "fr": "un message",
+     "en": "a message, a text"
+    },
+    {
+     "fr": "un cadeau",
+     "en": "a gift"
+    },
+    {
+     "fr": "offrir",
+     "en": "to give (as a gift)"
+    },
+    {
+     "fr": "prêter",
+     "en": "to lend"
+    }
+   ],
+   "mission": "Read the grammar point aloud, listen to every example, then add today's vocab to your flashcards. Say each word out loud 3 times."
+  },
+  {
+   "week": 15,
+   "month": 4,
+   "cefr": "A2",
+   "theme": "Direct & indirect object pronouns — le, la, les, lui, leur",
+   "day": 86,
+   "id": "w15d2",
+   "title": "Small Words, Big Shortcuts: Le, La, Les, Lui, Leur — New ground II",
+   "kind": "new",
+   "vocab": [
+    {
+     "fr": "rendre",
+     "en": "to give back"
+    },
+    {
+     "fr": "demander à",
+     "en": "to ask (someone)"
+    },
+    {
+     "fr": "répondre à",
+     "en": "to answer (someone)"
+    },
+    {
+     "fr": "aider",
+     "en": "to help"
+    },
+    {
+     "fr": "montrer",
+     "en": "to show"
+    },
+    {
+     "fr": "les clés",
+     "en": "the keys"
+    },
+    {
+     "fr": "connaître",
+     "en": "to know (someone, a place)"
+    }
+   ],
+   "phrases": [
+    {
+     "fr": "Tu peux me le prêter ?",
+     "en": "Can you lend it to me?"
+    },
+    {
+     "fr": "Je te le rends demain, promis.",
+     "en": "I'll give it back to you tomorrow, promise."
+    },
+    {
+     "fr": "Dis-lui bonjour de ma part.",
+     "en": "Say hi to her for me."
+    },
+    {
+     "fr": "Je les ai pas vus.",
+     "en": "I haven't seen them."
+    },
+    {
+     "fr": "Tu lui as dit quoi ?",
+     "en": "What did you tell him?"
+    },
+    {
+     "fr": "Appelle-moi ce soir.",
+     "en": "Call me tonight."
+    },
+    {
+     "fr": "Je le savais !",
+     "en": "I knew it!"
+    }
+   ],
+   "mission": "Learn today's vocab, then the phrases — these are chunks to memorize whole. Listen and repeat each phrase until it flows."
+  },
+  {
+   "week": 15,
+   "month": 4,
+   "cefr": "A2",
+   "theme": "Direct & indirect object pronouns — le, la, les, lui, leur",
+   "day": 87,
+   "id": "w15d3",
+   "title": "Small Words, Big Shortcuts: Le, La, Les, Lui, Leur — Dialogue day",
+   "kind": "dialogue",
+   "dialogue": {
+    "title": "The borrowed charger",
+    "lines": [
+     {
+      "who": "Élise",
+      "fr": "Sofiane, t'as vu mon chargeur ? Je le trouve plus.",
+      "en": "Sofiane, have you seen my charger? I can't find it anywhere."
+     },
+     {
+      "who": "Sofiane",
+      "fr": "Euh... ton chargeur blanc ? Je te l'ai emprunté la semaine dernière.",
+      "en": "Uh... your white charger? I borrowed it from you last week."
+     },
+     {
+      "who": "Élise",
+      "fr": "Quoi ? Et tu me l'as pas rendu ?",
+      "en": "What? And you never gave it back?"
+     },
+     {
+      "who": "Sofiane",
+      "fr": "Bah, en fait, je l'ai prêté à Thomas...",
+      "en": "Well, actually, I lent it to Thomas..."
+     },
+     {
+      "who": "Élise",
+      "fr": "T'as prêté MON chargeur à Thomas ? Tu lui as demandé de le rendre, au moins ?",
+      "en": "You lent MY charger to Thomas? Did you at least ask him to give it back?"
+     },
+     {
+      "who": "Sofiane",
+      "fr": "Je lui envoie un message tout de suite. Promis, tu l'auras ce soir.",
+      "en": "I'm texting him right now. Promise, you'll have it back tonight."
+     },
+     {
+      "who": "Élise",
+      "fr": "T'as de la chance que je t'aime bien. Tu me payes un café pour la peine.",
+      "en": "You're lucky I like you. You're buying me a coffee for the trouble."
+     },
+     {
+      "who": "Sofiane",
+      "fr": "D'accord, d'accord. Je te le paye... si tu me prêtes deux euros.",
+      "en": "Fine, fine. I'll buy it for you... if you lend me two euros."
+     }
+    ]
+   },
+   "mission": "Listen to the full dialogue twice. Then SHADOW it: play each line and speak along, copying the rhythm. Finish by recording the longest line in the Pronunciation Studio."
+  },
+  {
+   "week": 15,
+   "month": 4,
+   "cefr": "A2",
+   "theme": "Direct & indirect object pronouns — le, la, les, lui, leur",
+   "day": 88,
+   "id": "w15d4",
+   "title": "Small Words, Big Shortcuts: Le, La, Les, Lui, Leur — Drill day",
+   "kind": "drill",
+   "grammar": {
+    "title": "Object pronouns: le, la, les, lui, leur",
+    "explain": "Instead of repeating nouns, French drops in tiny pronouns BEFORE the verb. Le, la and les replace direct objects — things or people the verb acts on: tu vois le film ? je le vois. Lui and leur replace à + a person, typical with verbs like parler à, téléphoner à, dire à, donner à: je téléphone à ma mère → je lui téléphone. In the passé composé, the pronoun goes before avoir or être: je l'ai vu, je lui ai dit. Getting these right instantly makes your French sound less like translation and more like conversation.",
+    "examples": [
+     {
+      "fr": "Tu as vu mes clés ? — Oui, je les ai vues sur la table.",
+      "en": "Have you seen my keys? — Yes, I saw them on the table."
+     },
+     {
+      "fr": "J'adore ce film, je le regarde tous les ans.",
+      "en": "I love that movie, I watch it every year."
+     },
+     {
+      "fr": "Tu as appelé ta mère ? — Oui, je lui ai téléphoné hier.",
+      "en": "Did you call your mom? — Yes, I phoned her yesterday."
+     },
+     {
+      "fr": "Mes voisins sont sympas, je leur dis bonjour tous les matins.",
+      "en": "My neighbors are nice, I say hi to them every morning."
+     },
+     {
+      "fr": "Cette chanson, je la connais par cœur.",
+      "en": "That song — I know it by heart."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "appeler",
+     "en": "to call"
+    },
+    {
+     "fr": "téléphoner à",
+     "en": "to phone (someone)"
+    },
+    {
+     "fr": "envoyer",
+     "en": "to send"
+    },
+    {
+     "fr": "un message",
+     "en": "a message, a text"
+    },
+    {
+     "fr": "un cadeau",
+     "en": "a gift"
+    },
+    {
+     "fr": "offrir",
+     "en": "to give (as a gift)"
+    },
+    {
+     "fr": "prêter",
+     "en": "to lend"
+    },
+    {
+     "fr": "rendre",
+     "en": "to give back"
+    },
+    {
+     "fr": "demander à",
+     "en": "to ask (someone)"
+    },
+    {
+     "fr": "répondre à",
+     "en": "to answer (someone)"
+    },
+    {
+     "fr": "aider",
+     "en": "to help"
+    },
+    {
+     "fr": "montrer",
+     "en": "to show"
+    },
+    {
+     "fr": "les clés",
+     "en": "the keys"
+    },
+    {
+     "fr": "connaître",
+     "en": "to know (someone, a place)"
+    }
+   ],
+   "mission": "Heavy drill day: clear your flashcard queue, run a conjugation sprint, and do a listening drill. Short lesson, long practice."
+  },
+  {
+   "week": 15,
+   "month": 4,
+   "cefr": "A2",
+   "theme": "Direct & indirect object pronouns — le, la, les, lui, leur",
+   "day": 89,
+   "id": "w15d5",
+   "title": "Small Words, Big Shortcuts: Le, La, Les, Lui, Leur — Scenario day",
+   "kind": "scenario",
+   "phrases": [
+    {
+     "fr": "Tu peux me le prêter ?",
+     "en": "Can you lend it to me?"
+    },
+    {
+     "fr": "Je te le rends demain, promis.",
+     "en": "I'll give it back to you tomorrow, promise."
+    },
+    {
+     "fr": "Dis-lui bonjour de ma part.",
+     "en": "Say hi to her for me."
+    },
+    {
+     "fr": "Je les ai pas vus.",
+     "en": "I haven't seen them."
+    },
+    {
+     "fr": "Tu lui as dit quoi ?",
+     "en": "What did you tell him?"
+    },
+    {
+     "fr": "Appelle-moi ce soir.",
+     "en": "Call me tonight."
+    },
+    {
+     "fr": "Je le savais !",
+     "en": "I knew it!"
+    }
+   ],
+   "scenario_hint": "Ask a friend to lend you something and negotiate when you'll return it, using le, la and lui as much as you can.",
+   "mission": "Ask a friend to lend you something and negotiate when you'll return it, using le, la and lui as much as you can."
+  },
+  {
+   "week": 15,
+   "month": 4,
+   "cefr": "A2",
+   "theme": "Direct & indirect object pronouns — le, la, les, lui, leur",
+   "day": 90,
+   "id": "w15d6",
+   "title": "Small Words, Big Shortcuts: Le, La, Les, Lui, Leur — Weekly review",
+   "kind": "review",
+   "vocab": [
+    {
+     "fr": "appeler",
+     "en": "to call"
+    },
+    {
+     "fr": "téléphoner à",
+     "en": "to phone (someone)"
+    },
+    {
+     "fr": "envoyer",
+     "en": "to send"
+    },
+    {
+     "fr": "un message",
+     "en": "a message, a text"
+    },
+    {
+     "fr": "un cadeau",
+     "en": "a gift"
+    },
+    {
+     "fr": "offrir",
+     "en": "to give (as a gift)"
+    },
+    {
+     "fr": "prêter",
+     "en": "to lend"
+    },
+    {
+     "fr": "rendre",
+     "en": "to give back"
+    },
+    {
+     "fr": "demander à",
+     "en": "to ask (someone)"
+    },
+    {
+     "fr": "répondre à",
+     "en": "to answer (someone)"
+    },
+    {
+     "fr": "aider",
+     "en": "to help"
+    },
+    {
+     "fr": "montrer",
+     "en": "to show"
+    },
+    {
+     "fr": "les clés",
+     "en": "the keys"
+    },
+    {
+     "fr": "connaître",
+     "en": "to know (someone, a place)"
+    }
+   ],
+   "phrases": [
+    {
+     "fr": "Tu peux me le prêter ?",
+     "en": "Can you lend it to me?"
+    },
+    {
+     "fr": "Je te le rends demain, promis.",
+     "en": "I'll give it back to you tomorrow, promise."
+    },
+    {
+     "fr": "Dis-lui bonjour de ma part.",
+     "en": "Say hi to her for me."
+    },
+    {
+     "fr": "Je les ai pas vus.",
+     "en": "I haven't seen them."
+    },
+    {
+     "fr": "Tu lui as dit quoi ?",
+     "en": "What did you tell him?"
+    },
+    {
+     "fr": "Appelle-moi ce soir.",
+     "en": "Call me tonight."
+    },
+    {
+     "fr": "Je le savais !",
+     "en": "I knew it!"
+    }
+   ],
+   "dialogue": {
+    "title": "The borrowed charger",
+    "lines": [
+     {
+      "who": "Élise",
+      "fr": "Sofiane, t'as vu mon chargeur ? Je le trouve plus.",
+      "en": "Sofiane, have you seen my charger? I can't find it anywhere."
+     },
+     {
+      "who": "Sofiane",
+      "fr": "Euh... ton chargeur blanc ? Je te l'ai emprunté la semaine dernière.",
+      "en": "Uh... your white charger? I borrowed it from you last week."
+     },
+     {
+      "who": "Élise",
+      "fr": "Quoi ? Et tu me l'as pas rendu ?",
+      "en": "What? And you never gave it back?"
+     },
+     {
+      "who": "Sofiane",
+      "fr": "Bah, en fait, je l'ai prêté à Thomas...",
+      "en": "Well, actually, I lent it to Thomas..."
+     },
+     {
+      "who": "Élise",
+      "fr": "T'as prêté MON chargeur à Thomas ? Tu lui as demandé de le rendre, au moins ?",
+      "en": "You lent MY charger to Thomas? Did you at least ask him to give it back?"
+     },
+     {
+      "who": "Sofiane",
+      "fr": "Je lui envoie un message tout de suite. Promis, tu l'auras ce soir.",
+      "en": "I'm texting him right now. Promise, you'll have it back tonight."
+     },
+     {
+      "who": "Élise",
+      "fr": "T'as de la chance que je t'aime bien. Tu me payes un café pour la peine.",
+      "en": "You're lucky I like you. You're buying me a coffee for the trouble."
+     },
+     {
+      "who": "Sofiane",
+      "fr": "D'accord, d'accord. Je te le paye... si tu me prêtes deux euros.",
+      "en": "Fine, fine. I'll buy it for you... if you lend me two euros."
+     }
+    ]
+   },
+   "culture": "Between French friends, small favors — lending a charger, buying the next round of coffee — run on an unspoken tab; forgetting to return something is forgivable, but pretending it never happened is not.",
+   "mission": "Review week: re-listen to the dialogue, clear your flashcards, then do a free Talk session using this week's theme. Read the culture note — it's your mingle fuel."
+  },
+  {
+   "week": 16,
+   "month": 4,
+   "cefr": "A2",
+   "theme": "Pronouns y & en + quantities — beaucoup de, assez de",
+   "day": 91,
+   "id": "w16d1",
+   "title": "Y and En: Tiny Words, Huge Mileage — New ground I",
+   "kind": "new",
+   "grammar": {
+    "title": "Les pronoms y et en + quantities",
+    "explain": "Y replaces à + a place (or thing): tu vas au marché ? j'y vais — it's the « there » French refuses to leave out. En replaces de + something, especially quantities: tu veux du café ? j'en veux bien; des tomates ? j'en prends un kilo. Both sit right before the verb, like le and la. Quantity words are refreshingly simple: beaucoup de, assez de, trop de, un peu de — always plain de, never du or des. These two pronouns are everywhere in spoken French (on y va ! j'en peux plus !), so let your ear collect the set phrases first.",
+    "examples": [
+     {
+      "fr": "Tu vas au marché ? — Oui, j'y vais maintenant.",
+      "en": "Are you going to the market? — Yes, I'm heading there now."
+     },
+     {
+      "fr": "Tu veux du café ? — Oui, j'en veux bien.",
+      "en": "Do you want coffee? — Yes, I'd love some."
+     },
+     {
+      "fr": "Des tomates ? J'en ai acheté un kilo.",
+      "en": "Tomatoes? I bought a kilo."
+     },
+     {
+      "fr": "Il y a beaucoup de monde ici.",
+      "en": "There are a lot of people here."
+     },
+     {
+      "fr": "Tu as assez d'argent ? — Non, je n'en ai pas assez.",
+      "en": "Do you have enough money? — No, I don't have enough."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "beaucoup de",
+     "en": "a lot of"
+    },
+    {
+     "fr": "assez de",
+     "en": "enough"
+    },
+    {
+     "fr": "trop de",
+     "en": "too much, too many"
+    },
+    {
+     "fr": "un peu de",
+     "en": "a little"
+    },
+    {
+     "fr": "un kilo de",
+     "en": "a kilo of"
+    },
+    {
+     "fr": "une bouteille de",
+     "en": "a bottle of"
+    },
+    {
+     "fr": "un morceau de",
+     "en": "a piece of"
+    }
+   ],
+   "mission": "Read the grammar point aloud, listen to every example, then add today's vocab to your flashcards. Say each word out loud 3 times."
+  },
+  {
+   "week": 16,
+   "month": 4,
+   "cefr": "A2",
+   "theme": "Pronouns y & en + quantities — beaucoup de, assez de",
+   "day": 92,
+   "id": "w16d2",
+   "title": "Y and En: Tiny Words, Huge Mileage — New ground II",
+   "kind": "new",
+   "vocab": [
+    {
+     "fr": "le marché",
+     "en": "the market"
+    },
+    {
+     "fr": "les fruits",
+     "en": "fruit"
+    },
+    {
+     "fr": "les légumes",
+     "en": "vegetables"
+    },
+    {
+     "fr": "le fromage",
+     "en": "cheese"
+    },
+    {
+     "fr": "le pain",
+     "en": "bread"
+    },
+    {
+     "fr": "acheter",
+     "en": "to buy"
+    },
+    {
+     "fr": "goûter",
+     "en": "to taste, to try"
+    }
+   ],
+   "phrases": [
+    {
+     "fr": "J'y vais !",
+     "en": "I'm off!"
+    },
+    {
+     "fr": "On y va ?",
+     "en": "Shall we go?"
+    },
+    {
+     "fr": "T'en veux ?",
+     "en": "Want some?"
+    },
+    {
+     "fr": "Y'en a plus.",
+     "en": "There's none left."
+    },
+    {
+     "fr": "J'en peux plus.",
+     "en": "I can't take it anymore."
+    },
+    {
+     "fr": "T'inquiète, je m'en occupe.",
+     "en": "Don't worry, I'll take care of it."
+    },
+    {
+     "fr": "Y'a trop de monde.",
+     "en": "It's way too crowded."
+    }
+   ],
+   "mission": "Learn today's vocab, then the phrases — these are chunks to memorize whole. Listen and repeat each phrase until it flows."
+  },
+  {
+   "week": 16,
+   "month": 4,
+   "cefr": "A2",
+   "theme": "Pronouns y & en + quantities — beaucoup de, assez de",
+   "day": 93,
+   "id": "w16d3",
+   "title": "Y and En: Tiny Words, Huge Mileage — Dialogue day",
+   "kind": "dialogue",
+   "dialogue": {
+    "title": "At the Sunday market",
+    "lines": [
+     {
+      "who": "Rémi",
+      "fr": "Bon, il nous faut quoi pour ce soir ?",
+      "en": "OK, what do we need for tonight?"
+     },
+     {
+      "who": "Awa",
+      "fr": "Des tomates. Prends-en un kilo, on fait une grosse salade.",
+      "en": "Tomatoes. Get a kilo — we're making a big salad."
+     },
+     {
+      "who": "Rémi",
+      "fr": "Et du fromage ? Je vais en prendre trois, non ? Le chèvre a l'air incroyable.",
+      "en": "And cheese? I'll grab three, right? The goat cheese looks amazing."
+     },
+     {
+      "who": "Awa",
+      "fr": "Trois fromages pour deux personnes ? T'en as pas déjà plein le frigo ?",
+      "en": "Three cheeses for two people? Isn't your fridge already full of it?"
+     },
+     {
+      "who": "Rémi",
+      "fr": "Bah... y'en a plus, en fait. J'ai tout mangé hier soir.",
+      "en": "Well... there's none left, actually. I ate it all last night."
+     },
+     {
+      "who": "Awa",
+      "fr": "T'es pas possible. Bon, et le pain ? On en prend une ou deux baguettes ?",
+      "en": "You're unbelievable. OK, and bread? Are we getting one baguette or two?"
+     },
+     {
+      "who": "Rémi",
+      "fr": "Deux. Et après, on va au café d'à côté ? J'y ai vu une terrasse super.",
+      "en": "Two. And afterwards, how about the café next door? I spotted a great terrace there."
+     },
+     {
+      "who": "Awa",
+      "fr": "Vendu. Mais c'est toi qui portes les courses !",
+      "en": "Sold. But you're carrying the groceries!"
+     }
+    ]
+   },
+   "mission": "Listen to the full dialogue twice. Then SHADOW it: play each line and speak along, copying the rhythm. Finish by recording the longest line in the Pronunciation Studio."
+  },
+  {
+   "week": 16,
+   "month": 4,
+   "cefr": "A2",
+   "theme": "Pronouns y & en + quantities — beaucoup de, assez de",
+   "day": 94,
+   "id": "w16d4",
+   "title": "Y and En: Tiny Words, Huge Mileage — Drill day",
+   "kind": "drill",
+   "grammar": {
+    "title": "Les pronoms y et en + quantities",
+    "explain": "Y replaces à + a place (or thing): tu vas au marché ? j'y vais — it's the « there » French refuses to leave out. En replaces de + something, especially quantities: tu veux du café ? j'en veux bien; des tomates ? j'en prends un kilo. Both sit right before the verb, like le and la. Quantity words are refreshingly simple: beaucoup de, assez de, trop de, un peu de — always plain de, never du or des. These two pronouns are everywhere in spoken French (on y va ! j'en peux plus !), so let your ear collect the set phrases first.",
+    "examples": [
+     {
+      "fr": "Tu vas au marché ? — Oui, j'y vais maintenant.",
+      "en": "Are you going to the market? — Yes, I'm heading there now."
+     },
+     {
+      "fr": "Tu veux du café ? — Oui, j'en veux bien.",
+      "en": "Do you want coffee? — Yes, I'd love some."
+     },
+     {
+      "fr": "Des tomates ? J'en ai acheté un kilo.",
+      "en": "Tomatoes? I bought a kilo."
+     },
+     {
+      "fr": "Il y a beaucoup de monde ici.",
+      "en": "There are a lot of people here."
+     },
+     {
+      "fr": "Tu as assez d'argent ? — Non, je n'en ai pas assez.",
+      "en": "Do you have enough money? — No, I don't have enough."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "beaucoup de",
+     "en": "a lot of"
+    },
+    {
+     "fr": "assez de",
+     "en": "enough"
+    },
+    {
+     "fr": "trop de",
+     "en": "too much, too many"
+    },
+    {
+     "fr": "un peu de",
+     "en": "a little"
+    },
+    {
+     "fr": "un kilo de",
+     "en": "a kilo of"
+    },
+    {
+     "fr": "une bouteille de",
+     "en": "a bottle of"
+    },
+    {
+     "fr": "un morceau de",
+     "en": "a piece of"
+    },
+    {
+     "fr": "le marché",
+     "en": "the market"
+    },
+    {
+     "fr": "les fruits",
+     "en": "fruit"
+    },
+    {
+     "fr": "les légumes",
+     "en": "vegetables"
+    },
+    {
+     "fr": "le fromage",
+     "en": "cheese"
+    },
+    {
+     "fr": "le pain",
+     "en": "bread"
+    },
+    {
+     "fr": "acheter",
+     "en": "to buy"
+    },
+    {
+     "fr": "goûter",
+     "en": "to taste, to try"
+    }
+   ],
+   "mission": "Heavy drill day: clear your flashcard queue, run a conjugation sprint, and do a listening drill. Short lesson, long practice."
+  },
+  {
+   "week": 16,
+   "month": 4,
+   "cefr": "A2",
+   "theme": "Pronouns y & en + quantities — beaucoup de, assez de",
+   "day": 95,
+   "id": "w16d5",
+   "title": "Y and En: Tiny Words, Huge Mileage — Scenario day",
+   "kind": "scenario",
+   "phrases": [
+    {
+     "fr": "J'y vais !",
+     "en": "I'm off!"
+    },
+    {
+     "fr": "On y va ?",
+     "en": "Shall we go?"
+    },
+    {
+     "fr": "T'en veux ?",
+     "en": "Want some?"
+    },
+    {
+     "fr": "Y'en a plus.",
+     "en": "There's none left."
+    },
+    {
+     "fr": "J'en peux plus.",
+     "en": "I can't take it anymore."
+    },
+    {
+     "fr": "T'inquiète, je m'en occupe.",
+     "en": "Don't worry, I'll take care of it."
+    },
+    {
+     "fr": "Y'a trop de monde.",
+     "en": "It's way too crowded."
+    }
+   ],
+   "scenario_hint": "Do your market shopping: ask for quantities, turn down extras, and answer the vendor's questions using en and y.",
+   "mission": "Do your market shopping: ask for quantities, turn down extras, and answer the vendor's questions using en and y."
+  },
+  {
+   "week": 16,
+   "month": 4,
+   "cefr": "A2",
+   "theme": "Pronouns y & en + quantities — beaucoup de, assez de",
+   "day": 96,
+   "id": "w16d6",
+   "title": "Y and En: Tiny Words, Huge Mileage — Weekly review",
+   "kind": "review",
+   "vocab": [
+    {
+     "fr": "beaucoup de",
+     "en": "a lot of"
+    },
+    {
+     "fr": "assez de",
+     "en": "enough"
+    },
+    {
+     "fr": "trop de",
+     "en": "too much, too many"
+    },
+    {
+     "fr": "un peu de",
+     "en": "a little"
+    },
+    {
+     "fr": "un kilo de",
+     "en": "a kilo of"
+    },
+    {
+     "fr": "une bouteille de",
+     "en": "a bottle of"
+    },
+    {
+     "fr": "un morceau de",
+     "en": "a piece of"
+    },
+    {
+     "fr": "le marché",
+     "en": "the market"
+    },
+    {
+     "fr": "les fruits",
+     "en": "fruit"
+    },
+    {
+     "fr": "les légumes",
+     "en": "vegetables"
+    },
+    {
+     "fr": "le fromage",
+     "en": "cheese"
+    },
+    {
+     "fr": "le pain",
+     "en": "bread"
+    },
+    {
+     "fr": "acheter",
+     "en": "to buy"
+    },
+    {
+     "fr": "goûter",
+     "en": "to taste, to try"
+    }
+   ],
+   "phrases": [
+    {
+     "fr": "J'y vais !",
+     "en": "I'm off!"
+    },
+    {
+     "fr": "On y va ?",
+     "en": "Shall we go?"
+    },
+    {
+     "fr": "T'en veux ?",
+     "en": "Want some?"
+    },
+    {
+     "fr": "Y'en a plus.",
+     "en": "There's none left."
+    },
+    {
+     "fr": "J'en peux plus.",
+     "en": "I can't take it anymore."
+    },
+    {
+     "fr": "T'inquiète, je m'en occupe.",
+     "en": "Don't worry, I'll take care of it."
+    },
+    {
+     "fr": "Y'a trop de monde.",
+     "en": "It's way too crowded."
+    }
+   ],
+   "dialogue": {
+    "title": "At the Sunday market",
+    "lines": [
+     {
+      "who": "Rémi",
+      "fr": "Bon, il nous faut quoi pour ce soir ?",
+      "en": "OK, what do we need for tonight?"
+     },
+     {
+      "who": "Awa",
+      "fr": "Des tomates. Prends-en un kilo, on fait une grosse salade.",
+      "en": "Tomatoes. Get a kilo — we're making a big salad."
+     },
+     {
+      "who": "Rémi",
+      "fr": "Et du fromage ? Je vais en prendre trois, non ? Le chèvre a l'air incroyable.",
+      "en": "And cheese? I'll grab three, right? The goat cheese looks amazing."
+     },
+     {
+      "who": "Awa",
+      "fr": "Trois fromages pour deux personnes ? T'en as pas déjà plein le frigo ?",
+      "en": "Three cheeses for two people? Isn't your fridge already full of it?"
+     },
+     {
+      "who": "Rémi",
+      "fr": "Bah... y'en a plus, en fait. J'ai tout mangé hier soir.",
+      "en": "Well... there's none left, actually. I ate it all last night."
+     },
+     {
+      "who": "Awa",
+      "fr": "T'es pas possible. Bon, et le pain ? On en prend une ou deux baguettes ?",
+      "en": "You're unbelievable. OK, and bread? Are we getting one baguette or two?"
+     },
+     {
+      "who": "Rémi",
+      "fr": "Deux. Et après, on va au café d'à côté ? J'y ai vu une terrasse super.",
+      "en": "Two. And afterwards, how about the café next door? I spotted a great terrace there."
+     },
+     {
+      "who": "Awa",
+      "fr": "Vendu. Mais c'est toi qui portes les courses !",
+      "en": "Sold. But you're carrying the groceries!"
+     }
+    ]
+   },
+   "culture": "The Sunday-morning open-air market is a ritual in most French towns: vendors expect you to chat and taste before buying — but never handle the produce yourself without asking first.",
+   "mission": "Review week: re-listen to the dialogue, clear your flashcards, then do a free Talk session using this week's theme. Read the culture note — it's your mingle fuel."
+  }
+ ],
+ "themes": [
+  "Imparfait introduction — childhood memories & how things used to be",
+  "Imparfait vs passé composé — telling stories",
+  "Direct & indirect object pronouns — le, la, les, lui, leur",
+  "Pronouns y & en + quantities — beaucoup de, assez de"
+ ]
+}

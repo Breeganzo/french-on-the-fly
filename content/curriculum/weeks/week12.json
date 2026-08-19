@@ -1,0 +1,59 @@
+{
+  "week": 12,
+  "month": 3,
+  "cefr": "A1-A2",
+  "theme": "Opinions & preferences — je pense que, je trouve, préférer",
+  "title": "So, What Do You Think?",
+  "grammar": {
+    "title": "Giving opinions: je pense que, je trouve, préférer",
+    "explain": "Three tools cover most everyday opinions. Je pense que and je crois que introduce a full sentence: je pense que c'est cher. Je trouve works two ways — je trouve que c'est cher, or directly with an adjective: je trouve ça cher, je trouve ce film génial. For preferences, use préférer with a noun or a verb: je préfère le thé, je préfère rester ici — and to compare two things, je préfère X à Y. Sprinkle in à mon avis (in my opinion) and franchement (honestly) and you'll sound like you actually have opinions, not just vocabulary.",
+    "examples": [
+      {"fr": "Je pense que c'est une bonne idée.", "en": "I think it's a good idea."},
+      {"fr": "Je trouve ce film génial.", "en": "I think this movie is great."},
+      {"fr": "Je préfère le thé au café.", "en": "I prefer tea to coffee."},
+      {"fr": "À mon avis, il a raison.", "en": "In my opinion, he's right."},
+      {"fr": "Tu trouves que c'est trop cher ?", "en": "Do you think it's too expensive?"}
+    ]
+  },
+  "vocab": [
+    {"fr": "un avis", "en": "an opinion"},
+    {"fr": "penser", "en": "to think"},
+    {"fr": "trouver", "en": "to find, to think (something is...)"},
+    {"fr": "croire", "en": "to believe"},
+    {"fr": "préférer", "en": "to prefer"},
+    {"fr": "avoir raison", "en": "to be right"},
+    {"fr": "avoir tort", "en": "to be wrong"},
+    {"fr": "d'accord", "en": "agreed, OK"},
+    {"fr": "génial(e)", "en": "great, awesome"},
+    {"fr": "nul(le)", "en": "terrible, lame"},
+    {"fr": "intéressant(e)", "en": "interesting"},
+    {"fr": "ennuyeux / ennuyeuse", "en": "boring"},
+    {"fr": "pareil", "en": "the same"},
+    {"fr": "franchement", "en": "frankly, honestly"}
+  ],
+  "phrases": [
+    {"fr": "T'en penses quoi ?", "en": "What do you think?"},
+    {"fr": "Franchement, c'est pas terrible.", "en": "Honestly, it's not great."},
+    {"fr": "Je suis pas d'accord.", "en": "I don't agree."},
+    {"fr": "T'as raison, en fait.", "en": "You're right, actually."},
+    {"fr": "Moi, je préfère rester ici.", "en": "Personally, I'd rather stay here."},
+    {"fr": "C'est pas mal du tout !", "en": "That's not bad at all!"},
+    {"fr": "Chacun ses goûts.", "en": "To each their own."}
+  ],
+  "dialogue": {
+    "title": "Movie night debate",
+    "lines": [
+      {"who": "Inès", "fr": "Bon, on regarde quoi ce soir ? Moi, je vote pour le film d'horreur.", "en": "So, what are we watching tonight? I vote for the horror movie."},
+      {"who": "Marc", "fr": "Ah non ! Je trouve ça nul, les films d'horreur. Je dors pas après.", "en": "Oh no! I think horror movies are lame. I can't sleep afterwards."},
+      {"who": "Inès", "fr": "Sérieux ? Bah, une comédie alors ?", "en": "Seriously? Well, a comedy then?"},
+      {"who": "Marc", "fr": "Mouais... Je pense que les comédies, c'est toujours pareil.", "en": "Meh... I think comedies are always the same."},
+      {"who": "Inès", "fr": "T'es difficile, en fait ! T'aimes quoi, du coup ?", "en": "You're actually really picky! So what DO you like?"},
+      {"who": "Marc", "fr": "Les documentaires. Franchement, y'a un truc super sur les volcans.", "en": "Documentaries. Honestly, there's a great one about volcanoes."},
+      {"who": "Inès", "fr": "Un documentaire sur les volcans... Bon, d'accord, mais c'est moi qui choisis la pizza.", "en": "A documentary about volcanoes... Fine, OK, but I'm choosing the pizza."},
+      {"who": "Marc", "fr": "Marché conclu. Mais pas d'ananas, je trouve ça criminel.", "en": "Deal. But no pineapple — I find that criminal."}
+    ]
+  },
+  "culture": "Debating opinions is a national sport in France — disagreeing openly at the dinner table isn't rude, it's how the French show a conversation is worth having.",
+  "scenario_hint": "Debate with a friend which restaurant or movie to pick, defending your preference and reacting to theirs.",
+  "checkpoint": "Hold a 15-minute conversation about your week, past and plans — what you did, what you're going to do, and at least three opinions along the way."
+}

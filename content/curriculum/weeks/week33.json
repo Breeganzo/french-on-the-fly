@@ -1,0 +1,58 @@
+{
+  "week": 33,
+  "month": 9,
+  "cefr": "B2",
+  "theme": "Register switching",
+  "title": "One message, three Frenches",
+  "grammar": {
+    "title": "Register markers — questions, ne-dropping and word choice",
+    "explain": "The same French question exists in three gears: inversion for formal ('Pourriez-vous... ?'), 'est-ce que' for standard, and plain intonation for casual ('Tu peux... ?'). In relaxed speech the 'ne' of negation disappears ('je sais pas'), and whole word families shift register: travail/boulot/taf, voiture/bagnole, ami/pote. Getting the register right matters more than getting the grammar right — a perfectly conjugated 'bagnole' in a client meeting is still a mistake. Read the room: 'vous' plus inversion plus full negation for clients and strangers, then downshift as the relationship warms up.",
+    "examples": [
+      {"fr": "Pourriez-vous m'envoyer le dossier ?", "en": "Could you send me the file? (formal)"},
+      {"fr": "Est-ce que tu peux m'envoyer le dossier ?", "en": "Can you send me the file? (standard)"},
+      {"fr": "Tu m'envoies le dossier ?", "en": "Send me the file, yeah? (casual)"},
+      {"fr": "Je ne sais pas. → Je sais pas. → Chais pas.", "en": "I don't know — from formal to standard to very casual."},
+      {"fr": "Nous avons beaucoup de travail. → On a un boulot de dingue.", "en": "We have a great deal of work. → We're crazy busy."}
+    ]
+  },
+  "vocab": [
+    {"fr": "le boulot", "en": "work, job (casual; 'le taf' is even more casual)"},
+    {"fr": "une bagnole", "en": "a car (casual; standard: 'une voiture')"},
+    {"fr": "bouffer", "en": "to eat (slangy; standard: 'manger')"},
+    {"fr": "un pote", "en": "a buddy (casual; standard: 'un ami')"},
+    {"fr": "le fric", "en": "dough, cash (casual; standard: 'l'argent')"},
+    {"fr": "crevé", "en": "wiped out, knackered (casual; standard: 'fatigué')"},
+    {"fr": "les fringues", "en": "clothes, gear (casual; standard: 'les vêtements')"},
+    {"fr": "un gamin", "en": "a kid (casual; standard: 'un enfant')"},
+    {"fr": "relou", "en": "annoying, a pain (verlan of 'lourd'; standard: 'pénible')"},
+    {"fr": "un bouquin", "en": "a book (casual; standard: 'un livre')"},
+    {"fr": "un mec", "en": "a guy (casual; standard: 'un homme')"},
+    {"fr": "une nana", "en": "a girl, a woman (casual; standard: 'une femme')"},
+    {"fr": "bosser", "en": "to work (casual; standard: 'travailler')"},
+    {"fr": "une galère", "en": "a hassle, a nightmare situation (casual; standard: 'un problème')"}
+  ],
+  "phrases": [
+    {"fr": "Je vous prie de m'excuser pour ce retard.", "en": "Please accept my apologies for the delay. (formal)"},
+    {"fr": "Désolé pour le retard !", "en": "Sorry I'm late! (standard)"},
+    {"fr": "Oups, à la bourre, désolé !", "en": "Oops, running late, my bad! (casual)"},
+    {"fr": "Serait-il envisageable de décaler la réunion ?", "en": "Would it be conceivable to move the meeting? (formal)"},
+    {"fr": "On peut décaler la réunion ?", "en": "Can we move the meeting? (standard)"},
+    {"fr": "Ça te dérange si on décale ?", "en": "Mind if we push it back? (casual)"},
+    {"fr": "N'hésitez pas à revenir vers moi.", "en": "Don't hesitate to get back to me. (formal email French)"}
+  ],
+  "dialogue": {
+    "title": "From client call to cafeteria",
+    "lines": [
+      {"who": "Léa", "fr": "Bien sûr, monsieur Perrin. Nous vous enverrons le compte rendu dès ce soir. Je vous remercie de votre patience.", "en": "Of course, Mr. Perrin. We will send you the minutes this evening. Thank you for your patience."},
+      {"who": "Hugo", "fr": "Eh ben, quel numéro de charme ! C'était qui ?", "en": "Well well, quite the charm offensive! Who was that?"},
+      {"who": "Léa", "fr": "Perrin. Il est relou, mais bon, c'est le client, hein.", "en": "Perrin. He's a pain, but hey, he's the client."},
+      {"who": "Hugo", "fr": "T'as vu comme tu changes de voix ? « Je vous remercie de votre patiiience »...", "en": "Have you noticed how your voice changes? 'Thank you for your paaatience'..."},
+      {"who": "Léa", "fr": "Bah ouais, faut bien. Avec toi je vais pas faire des phrases, t'es qu'un pote.", "en": "Well yeah, gotta do it. I'm not going to talk fancy with you, you're just a buddy."},
+      {"who": "Hugo", "fr": "« Qu'un pote » ? Sympa ! Bon, on va bouffer ? Je suis crevé et j'ai la dalle.", "en": "'Just a buddy'? Charming! Anyway, shall we grab food? I'm wiped and I'm starving."},
+      {"who": "Léa", "fr": "Deux minutes, j'envoie ce mail. « Cordialement »... et voilà.", "en": "Two minutes, I'm sending this email. 'Kind regards'... and done."},
+      {"who": "Hugo", "fr": "T'es bilingue, en fait : français client et français cantine.", "en": "You're bilingual, really: client French and cafeteria French."}
+    ]
+  },
+  "culture": "French professionals flip between ceremonious 'vous' French and rapid-fire slang within the same minute, and reading which gear a situation calls for is a core skill. Emails stay stubbornly formal — 'Cordialement' closes messages even between colleagues who joke in verlan at lunch.",
+  "scenario_hint": "Roleplay making the same request three times — to a director you've never met, to a colleague, and to a close friend — shifting register each time."
+}

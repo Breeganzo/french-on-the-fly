@@ -1,0 +1,1917 @@
+{
+ "month": 3,
+ "cefr": "A1-A2",
+ "lessons": [
+  {
+   "week": 9,
+   "month": 3,
+   "cefr": "A1-A2",
+   "theme": "Passé composé with avoir — talking about yesterday",
+   "day": 49,
+   "id": "w09d1",
+   "title": "Yesterday's News: Talking About the Past — New ground I",
+   "kind": "new",
+   "grammar": {
+    "title": "Le passé composé avec avoir",
+    "explain": "To say what you did, use the present of avoir plus a past participle: j'ai mangé, tu as fini, il a vu. Regular participles are easy: -er verbs end in -é (mangé), -ir verbs in -i (fini), -re verbs in -u (vendu). A handful of very common verbs are irregular and worth memorizing right away: fait (faire), pris (prendre), vu (voir), eu (avoir), été (être). In spoken French this is THE past tense — you'll use it every single day, so drill those participles until they're automatic.",
+    "examples": [
+     {
+      "fr": "J'ai mangé une pizza hier soir.",
+      "en": "I ate a pizza last night."
+     },
+     {
+      "fr": "Tu as vu le match ?",
+      "en": "Did you see the game?"
+     },
+     {
+      "fr": "Elle a fini son travail à dix-huit heures.",
+      "en": "She finished work at 6 p.m."
+     },
+     {
+      "fr": "Nous avons pris le métro.",
+      "en": "We took the metro."
+     },
+     {
+      "fr": "Ils ont fait les courses ce matin.",
+      "en": "They did the shopping this morning."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "hier",
+     "en": "yesterday"
+    },
+    {
+     "fr": "hier soir",
+     "en": "last night"
+    },
+    {
+     "fr": "ce matin",
+     "en": "this morning"
+    },
+    {
+     "fr": "la semaine dernière",
+     "en": "last week"
+    },
+    {
+     "fr": "le week-end",
+     "en": "the weekend"
+    },
+    {
+     "fr": "faire les courses",
+     "en": "to do the grocery shopping"
+    },
+    {
+     "fr": "regarder",
+     "en": "to watch"
+    }
+   ],
+   "mission": "Read the grammar point aloud, listen to every example, then add today's vocab to your flashcards. Say each word out loud 3 times."
+  },
+  {
+   "week": 9,
+   "month": 3,
+   "cefr": "A1-A2",
+   "theme": "Passé composé with avoir — talking about yesterday",
+   "day": 50,
+   "id": "w09d2",
+   "title": "Yesterday's News: Talking About the Past — New ground II",
+   "kind": "new",
+   "vocab": [
+    {
+     "fr": "manger",
+     "en": "to eat"
+    },
+    {
+     "fr": "travailler",
+     "en": "to work"
+    },
+    {
+     "fr": "dormir",
+     "en": "to sleep"
+    },
+    {
+     "fr": "prendre",
+     "en": "to take"
+    },
+    {
+     "fr": "voir",
+     "en": "to see"
+    },
+    {
+     "fr": "finir",
+     "en": "to finish"
+    },
+    {
+     "fr": "déjà",
+     "en": "already"
+    }
+   ],
+   "phrases": [
+    {
+     "fr": "Qu'est-ce que t'as fait hier ?",
+     "en": "What did you do yesterday?"
+    },
+    {
+     "fr": "J'ai passé une super journée.",
+     "en": "I had a great day."
+    },
+    {
+     "fr": "J'ai rien fait de spécial.",
+     "en": "I didn't do anything special."
+    },
+    {
+     "fr": "On a mangé au resto.",
+     "en": "We ate out."
+    },
+    {
+     "fr": "J'ai trop dormi ce matin.",
+     "en": "I overslept this morning."
+    },
+    {
+     "fr": "T'as passé un bon week-end ?",
+     "en": "Did you have a good weekend?"
+    },
+    {
+     "fr": "J'ai complètement oublié !",
+     "en": "I completely forgot!"
+    }
+   ],
+   "mission": "Learn today's vocab, then the phrases — these are chunks to memorize whole. Listen and repeat each phrase until it flows."
+  },
+  {
+   "week": 9,
+   "month": 3,
+   "cefr": "A1-A2",
+   "theme": "Passé composé with avoir — talking about yesterday",
+   "day": 51,
+   "id": "w09d3",
+   "title": "Yesterday's News: Talking About the Past — Dialogue day",
+   "kind": "dialogue",
+   "dialogue": {
+    "title": "Coffee break catch-up",
+    "lines": [
+     {
+      "who": "Léa",
+      "fr": "Salut Hugo ! T'as passé un bon week-end ?",
+      "en": "Hi Hugo! Did you have a good weekend?"
+     },
+     {
+      "who": "Hugo",
+      "fr": "Oui, super. Samedi, j'ai fait les courses et j'ai rangé l'appart.",
+      "en": "Yeah, great. On Saturday I did the shopping and tidied up the apartment."
+     },
+     {
+      "who": "Léa",
+      "fr": "Sérieux ? C'est tout ?",
+      "en": "Seriously? That's it?"
+     },
+     {
+      "who": "Hugo",
+      "fr": "Non... j'ai aussi regardé une série. Toute la série, en fait.",
+      "en": "No... I also watched a series. The whole series, actually."
+     },
+     {
+      "who": "Léa",
+      "fr": "Toute la série ? En un week-end ?",
+      "en": "The whole series? In one weekend?"
+     },
+     {
+      "who": "Hugo",
+      "fr": "Oui, dix épisodes. J'ai même oublié de manger dimanche midi.",
+      "en": "Yep, ten episodes. I even forgot to eat lunch on Sunday."
+     },
+     {
+      "who": "Léa",
+      "fr": "Ha ! Et moi, j'ai vu personne, j'ai dormi douze heures.",
+      "en": "Ha! As for me, I didn't see a soul and slept twelve hours."
+     },
+     {
+      "who": "Hugo",
+      "fr": "Bon, on a bien mérité notre café, alors.",
+      "en": "Well then, we've definitely earned our coffee."
+     }
+    ]
+   },
+   "mission": "Listen to the full dialogue twice. Then SHADOW it: play each line and speak along, copying the rhythm. Finish by recording the longest line in the Pronunciation Studio."
+  },
+  {
+   "week": 9,
+   "month": 3,
+   "cefr": "A1-A2",
+   "theme": "Passé composé with avoir — talking about yesterday",
+   "day": 52,
+   "id": "w09d4",
+   "title": "Yesterday's News: Talking About the Past — Drill day",
+   "kind": "drill",
+   "grammar": {
+    "title": "Le passé composé avec avoir",
+    "explain": "To say what you did, use the present of avoir plus a past participle: j'ai mangé, tu as fini, il a vu. Regular participles are easy: -er verbs end in -é (mangé), -ir verbs in -i (fini), -re verbs in -u (vendu). A handful of very common verbs are irregular and worth memorizing right away: fait (faire), pris (prendre), vu (voir), eu (avoir), été (être). In spoken French this is THE past tense — you'll use it every single day, so drill those participles until they're automatic.",
+    "examples": [
+     {
+      "fr": "J'ai mangé une pizza hier soir.",
+      "en": "I ate a pizza last night."
+     },
+     {
+      "fr": "Tu as vu le match ?",
+      "en": "Did you see the game?"
+     },
+     {
+      "fr": "Elle a fini son travail à dix-huit heures.",
+      "en": "She finished work at 6 p.m."
+     },
+     {
+      "fr": "Nous avons pris le métro.",
+      "en": "We took the metro."
+     },
+     {
+      "fr": "Ils ont fait les courses ce matin.",
+      "en": "They did the shopping this morning."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "hier",
+     "en": "yesterday"
+    },
+    {
+     "fr": "hier soir",
+     "en": "last night"
+    },
+    {
+     "fr": "ce matin",
+     "en": "this morning"
+    },
+    {
+     "fr": "la semaine dernière",
+     "en": "last week"
+    },
+    {
+     "fr": "le week-end",
+     "en": "the weekend"
+    },
+    {
+     "fr": "faire les courses",
+     "en": "to do the grocery shopping"
+    },
+    {
+     "fr": "regarder",
+     "en": "to watch"
+    },
+    {
+     "fr": "manger",
+     "en": "to eat"
+    },
+    {
+     "fr": "travailler",
+     "en": "to work"
+    },
+    {
+     "fr": "dormir",
+     "en": "to sleep"
+    },
+    {
+     "fr": "prendre",
+     "en": "to take"
+    },
+    {
+     "fr": "voir",
+     "en": "to see"
+    },
+    {
+     "fr": "finir",
+     "en": "to finish"
+    },
+    {
+     "fr": "déjà",
+     "en": "already"
+    }
+   ],
+   "mission": "Heavy drill day: clear your flashcard queue, run a conjugation sprint, and do a listening drill. Short lesson, long practice."
+  },
+  {
+   "week": 9,
+   "month": 3,
+   "cefr": "A1-A2",
+   "theme": "Passé composé with avoir — talking about yesterday",
+   "day": 53,
+   "id": "w09d5",
+   "title": "Yesterday's News: Talking About the Past — Scenario day",
+   "kind": "scenario",
+   "phrases": [
+    {
+     "fr": "Qu'est-ce que t'as fait hier ?",
+     "en": "What did you do yesterday?"
+    },
+    {
+     "fr": "J'ai passé une super journée.",
+     "en": "I had a great day."
+    },
+    {
+     "fr": "J'ai rien fait de spécial.",
+     "en": "I didn't do anything special."
+    },
+    {
+     "fr": "On a mangé au resto.",
+     "en": "We ate out."
+    },
+    {
+     "fr": "J'ai trop dormi ce matin.",
+     "en": "I overslept this morning."
+    },
+    {
+     "fr": "T'as passé un bon week-end ?",
+     "en": "Did you have a good weekend?"
+    },
+    {
+     "fr": "J'ai complètement oublié !",
+     "en": "I completely forgot!"
+    }
+   ],
+   "scenario_hint": "Tell a friend everything you did yesterday, using at least five different verbs in the passé composé.",
+   "mission": "Tell a friend everything you did yesterday, using at least five different verbs in the passé composé."
+  },
+  {
+   "week": 9,
+   "month": 3,
+   "cefr": "A1-A2",
+   "theme": "Passé composé with avoir — talking about yesterday",
+   "day": 54,
+   "id": "w09d6",
+   "title": "Yesterday's News: Talking About the Past — Weekly review",
+   "kind": "review",
+   "vocab": [
+    {
+     "fr": "hier",
+     "en": "yesterday"
+    },
+    {
+     "fr": "hier soir",
+     "en": "last night"
+    },
+    {
+     "fr": "ce matin",
+     "en": "this morning"
+    },
+    {
+     "fr": "la semaine dernière",
+     "en": "last week"
+    },
+    {
+     "fr": "le week-end",
+     "en": "the weekend"
+    },
+    {
+     "fr": "faire les courses",
+     "en": "to do the grocery shopping"
+    },
+    {
+     "fr": "regarder",
+     "en": "to watch"
+    },
+    {
+     "fr": "manger",
+     "en": "to eat"
+    },
+    {
+     "fr": "travailler",
+     "en": "to work"
+    },
+    {
+     "fr": "dormir",
+     "en": "to sleep"
+    },
+    {
+     "fr": "prendre",
+     "en": "to take"
+    },
+    {
+     "fr": "voir",
+     "en": "to see"
+    },
+    {
+     "fr": "finir",
+     "en": "to finish"
+    },
+    {
+     "fr": "déjà",
+     "en": "already"
+    }
+   ],
+   "phrases": [
+    {
+     "fr": "Qu'est-ce que t'as fait hier ?",
+     "en": "What did you do yesterday?"
+    },
+    {
+     "fr": "J'ai passé une super journée.",
+     "en": "I had a great day."
+    },
+    {
+     "fr": "J'ai rien fait de spécial.",
+     "en": "I didn't do anything special."
+    },
+    {
+     "fr": "On a mangé au resto.",
+     "en": "We ate out."
+    },
+    {
+     "fr": "J'ai trop dormi ce matin.",
+     "en": "I overslept this morning."
+    },
+    {
+     "fr": "T'as passé un bon week-end ?",
+     "en": "Did you have a good weekend?"
+    },
+    {
+     "fr": "J'ai complètement oublié !",
+     "en": "I completely forgot!"
+    }
+   ],
+   "dialogue": {
+    "title": "Coffee break catch-up",
+    "lines": [
+     {
+      "who": "Léa",
+      "fr": "Salut Hugo ! T'as passé un bon week-end ?",
+      "en": "Hi Hugo! Did you have a good weekend?"
+     },
+     {
+      "who": "Hugo",
+      "fr": "Oui, super. Samedi, j'ai fait les courses et j'ai rangé l'appart.",
+      "en": "Yeah, great. On Saturday I did the shopping and tidied up the apartment."
+     },
+     {
+      "who": "Léa",
+      "fr": "Sérieux ? C'est tout ?",
+      "en": "Seriously? That's it?"
+     },
+     {
+      "who": "Hugo",
+      "fr": "Non... j'ai aussi regardé une série. Toute la série, en fait.",
+      "en": "No... I also watched a series. The whole series, actually."
+     },
+     {
+      "who": "Léa",
+      "fr": "Toute la série ? En un week-end ?",
+      "en": "The whole series? In one weekend?"
+     },
+     {
+      "who": "Hugo",
+      "fr": "Oui, dix épisodes. J'ai même oublié de manger dimanche midi.",
+      "en": "Yep, ten episodes. I even forgot to eat lunch on Sunday."
+     },
+     {
+      "who": "Léa",
+      "fr": "Ha ! Et moi, j'ai vu personne, j'ai dormi douze heures.",
+      "en": "Ha! As for me, I didn't see a soul and slept twelve hours."
+     },
+     {
+      "who": "Hugo",
+      "fr": "Bon, on a bien mérité notre café, alors.",
+      "en": "Well then, we've definitely earned our coffee."
+     }
+    ]
+   },
+   "culture": "Asking « T'as passé un bon week-end ? » is the standard Monday-morning ritual in France — colleagues expect a short but genuine answer, not just a polite « fine ».",
+   "mission": "Review week: re-listen to the dialogue, clear your flashcards, then do a free Talk session using this week's theme. Read the culture note — it's your mingle fuel."
+  },
+  {
+   "week": 10,
+   "month": 3,
+   "cefr": "A1-A2",
+   "theme": "Passé composé with être + movement verbs — where you went",
+   "day": 55,
+   "id": "w10d1",
+   "title": "Comings and Goings: Where You Went — New ground I",
+   "kind": "new",
+   "grammar": {
+    "title": "Le passé composé avec être",
+    "explain": "A small club of verbs — mostly about coming, going and staying — takes être instead of avoir in the past: aller, venir, arriver, partir, rentrer, sortir, rester, monter, descendre, tomber. So it's je suis allé, elle est partie, on est rentrés. The catch: with être, the participle agrees with the subject like an adjective — elle est allée, ils sont partis (in speech you usually can't hear the difference, but you'll see it in texts). A handy mental shortcut: if the verb answers « where did you go / come from / stay? », it probably takes être.",
+    "examples": [
+     {
+      "fr": "Je suis allé au marché ce matin.",
+      "en": "I went to the market this morning."
+     },
+     {
+      "fr": "Elle est partie à huit heures.",
+      "en": "She left at eight."
+     },
+     {
+      "fr": "Nous sommes rentrés tard hier soir.",
+      "en": "We got home late last night."
+     },
+     {
+      "fr": "Tu es arrivée quand ?",
+      "en": "When did you arrive? (asking a woman)"
+     },
+     {
+      "fr": "Ils sont restés deux jours à Lyon.",
+      "en": "They stayed in Lyon for two days."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "aller",
+     "en": "to go"
+    },
+    {
+     "fr": "venir",
+     "en": "to come"
+    },
+    {
+     "fr": "arriver",
+     "en": "to arrive"
+    },
+    {
+     "fr": "partir",
+     "en": "to leave"
+    },
+    {
+     "fr": "rentrer",
+     "en": "to go home, to get back"
+    },
+    {
+     "fr": "sortir",
+     "en": "to go out"
+    },
+    {
+     "fr": "rester",
+     "en": "to stay"
+    }
+   ],
+   "mission": "Read the grammar point aloud, listen to every example, then add today's vocab to your flashcards. Say each word out loud 3 times."
+  },
+  {
+   "week": 10,
+   "month": 3,
+   "cefr": "A1-A2",
+   "theme": "Passé composé with être + movement verbs — where you went",
+   "day": 56,
+   "id": "w10d2",
+   "title": "Comings and Goings: Where You Went — New ground II",
+   "kind": "new",
+   "vocab": [
+    {
+     "fr": "monter",
+     "en": "to go up, to get on"
+    },
+    {
+     "fr": "descendre",
+     "en": "to go down, to get off"
+    },
+    {
+     "fr": "tomber",
+     "en": "to fall"
+    },
+    {
+     "fr": "un voyage",
+     "en": "a trip"
+    },
+    {
+     "fr": "la gare",
+     "en": "the train station"
+    },
+    {
+     "fr": "un billet",
+     "en": "a ticket"
+    },
+    {
+     "fr": "en retard",
+     "en": "late, running late"
+    }
+   ],
+   "phrases": [
+    {
+     "fr": "Je suis rentré super tard.",
+     "en": "I got home really late."
+    },
+    {
+     "fr": "T'es parti à quelle heure ?",
+     "en": "What time did you leave?"
+    },
+    {
+     "fr": "On est arrivés juste à temps.",
+     "en": "We got there just in time."
+    },
+    {
+     "fr": "Elle est sortie avec des amis.",
+     "en": "She went out with friends."
+    },
+    {
+     "fr": "On est allés voir mes parents.",
+     "en": "We went to see my parents."
+    },
+    {
+     "fr": "Il est jamais venu.",
+     "en": "He never showed up."
+    },
+    {
+     "fr": "Je suis resté à la maison.",
+     "en": "I stayed home."
+    }
+   ],
+   "mission": "Learn today's vocab, then the phrases — these are chunks to memorize whole. Listen and repeat each phrase until it flows."
+  },
+  {
+   "week": 10,
+   "month": 3,
+   "cefr": "A1-A2",
+   "theme": "Passé composé with être + movement verbs — where you went",
+   "day": 57,
+   "id": "w10d3",
+   "title": "Comings and Goings: Where You Went — Dialogue day",
+   "kind": "dialogue",
+   "dialogue": {
+    "title": "Back from Lyon",
+    "lines": [
+     {
+      "who": "Chloé",
+      "fr": "Alors, ce week-end à Lyon, c'était comment ?",
+      "en": "So, how was the weekend in Lyon?"
+     },
+     {
+      "who": "Karim",
+      "fr": "Génial ! Mais samedi matin, je suis arrivé à la gare deux minutes trop tard.",
+      "en": "Great! But on Saturday morning I got to the station two minutes too late."
+     },
+     {
+      "who": "Chloé",
+      "fr": "Ah non, t'as raté ton train ?",
+      "en": "Oh no, you missed your train?"
+     },
+     {
+      "who": "Karim",
+      "fr": "Oui... Je suis parti une heure plus tard, avec le train suivant.",
+      "en": "Yeah... I ended up leaving an hour later on the next train."
+     },
+     {
+      "who": "Chloé",
+      "fr": "Bon, pas trop grave. Vous êtes sortis le soir ?",
+      "en": "Well, no big deal. Did you go out at night?"
+     },
+     {
+      "who": "Karim",
+      "fr": "Oui, on est montés à Fourvière, et après on est restés dans le Vieux Lyon jusqu'à minuit.",
+      "en": "Yeah, we went up to Fourvière, and then stayed in Old Lyon until midnight."
+     },
+     {
+      "who": "Chloé",
+      "fr": "Et t'es rentré quand ? T'as l'air fatigué...",
+      "en": "And when did you get back? You look tired..."
+     },
+     {
+      "who": "Karim",
+      "fr": "Ce matin, à six heures. Je suis venu direct au travail !",
+      "en": "This morning at six. I came straight to work!"
+     }
+    ]
+   },
+   "mission": "Listen to the full dialogue twice. Then SHADOW it: play each line and speak along, copying the rhythm. Finish by recording the longest line in the Pronunciation Studio."
+  },
+  {
+   "week": 10,
+   "month": 3,
+   "cefr": "A1-A2",
+   "theme": "Passé composé with être + movement verbs — where you went",
+   "day": 58,
+   "id": "w10d4",
+   "title": "Comings and Goings: Where You Went — Drill day",
+   "kind": "drill",
+   "grammar": {
+    "title": "Le passé composé avec être",
+    "explain": "A small club of verbs — mostly about coming, going and staying — takes être instead of avoir in the past: aller, venir, arriver, partir, rentrer, sortir, rester, monter, descendre, tomber. So it's je suis allé, elle est partie, on est rentrés. The catch: with être, the participle agrees with the subject like an adjective — elle est allée, ils sont partis (in speech you usually can't hear the difference, but you'll see it in texts). A handy mental shortcut: if the verb answers « where did you go / come from / stay? », it probably takes être.",
+    "examples": [
+     {
+      "fr": "Je suis allé au marché ce matin.",
+      "en": "I went to the market this morning."
+     },
+     {
+      "fr": "Elle est partie à huit heures.",
+      "en": "She left at eight."
+     },
+     {
+      "fr": "Nous sommes rentrés tard hier soir.",
+      "en": "We got home late last night."
+     },
+     {
+      "fr": "Tu es arrivée quand ?",
+      "en": "When did you arrive? (asking a woman)"
+     },
+     {
+      "fr": "Ils sont restés deux jours à Lyon.",
+      "en": "They stayed in Lyon for two days."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "aller",
+     "en": "to go"
+    },
+    {
+     "fr": "venir",
+     "en": "to come"
+    },
+    {
+     "fr": "arriver",
+     "en": "to arrive"
+    },
+    {
+     "fr": "partir",
+     "en": "to leave"
+    },
+    {
+     "fr": "rentrer",
+     "en": "to go home, to get back"
+    },
+    {
+     "fr": "sortir",
+     "en": "to go out"
+    },
+    {
+     "fr": "rester",
+     "en": "to stay"
+    },
+    {
+     "fr": "monter",
+     "en": "to go up, to get on"
+    },
+    {
+     "fr": "descendre",
+     "en": "to go down, to get off"
+    },
+    {
+     "fr": "tomber",
+     "en": "to fall"
+    },
+    {
+     "fr": "un voyage",
+     "en": "a trip"
+    },
+    {
+     "fr": "la gare",
+     "en": "the train station"
+    },
+    {
+     "fr": "un billet",
+     "en": "a ticket"
+    },
+    {
+     "fr": "en retard",
+     "en": "late, running late"
+    }
+   ],
+   "mission": "Heavy drill day: clear your flashcard queue, run a conjugation sprint, and do a listening drill. Short lesson, long practice."
+  },
+  {
+   "week": 10,
+   "month": 3,
+   "cefr": "A1-A2",
+   "theme": "Passé composé with être + movement verbs — where you went",
+   "day": 59,
+   "id": "w10d5",
+   "title": "Comings and Goings: Where You Went — Scenario day",
+   "kind": "scenario",
+   "phrases": [
+    {
+     "fr": "Je suis rentré super tard.",
+     "en": "I got home really late."
+    },
+    {
+     "fr": "T'es parti à quelle heure ?",
+     "en": "What time did you leave?"
+    },
+    {
+     "fr": "On est arrivés juste à temps.",
+     "en": "We got there just in time."
+    },
+    {
+     "fr": "Elle est sortie avec des amis.",
+     "en": "She went out with friends."
+    },
+    {
+     "fr": "On est allés voir mes parents.",
+     "en": "We went to see my parents."
+    },
+    {
+     "fr": "Il est jamais venu.",
+     "en": "He never showed up."
+    },
+    {
+     "fr": "Je suis resté à la maison.",
+     "en": "I stayed home."
+    }
+   ],
+   "scenario_hint": "Describe a recent trip: where you went, when you left, what you did there, and when you got back.",
+   "mission": "Describe a recent trip: where you went, when you left, what you did there, and when you got back."
+  },
+  {
+   "week": 10,
+   "month": 3,
+   "cefr": "A1-A2",
+   "theme": "Passé composé with être + movement verbs — where you went",
+   "day": 60,
+   "id": "w10d6",
+   "title": "Comings and Goings: Where You Went — Weekly review",
+   "kind": "review",
+   "vocab": [
+    {
+     "fr": "aller",
+     "en": "to go"
+    },
+    {
+     "fr": "venir",
+     "en": "to come"
+    },
+    {
+     "fr": "arriver",
+     "en": "to arrive"
+    },
+    {
+     "fr": "partir",
+     "en": "to leave"
+    },
+    {
+     "fr": "rentrer",
+     "en": "to go home, to get back"
+    },
+    {
+     "fr": "sortir",
+     "en": "to go out"
+    },
+    {
+     "fr": "rester",
+     "en": "to stay"
+    },
+    {
+     "fr": "monter",
+     "en": "to go up, to get on"
+    },
+    {
+     "fr": "descendre",
+     "en": "to go down, to get off"
+    },
+    {
+     "fr": "tomber",
+     "en": "to fall"
+    },
+    {
+     "fr": "un voyage",
+     "en": "a trip"
+    },
+    {
+     "fr": "la gare",
+     "en": "the train station"
+    },
+    {
+     "fr": "un billet",
+     "en": "a ticket"
+    },
+    {
+     "fr": "en retard",
+     "en": "late, running late"
+    }
+   ],
+   "phrases": [
+    {
+     "fr": "Je suis rentré super tard.",
+     "en": "I got home really late."
+    },
+    {
+     "fr": "T'es parti à quelle heure ?",
+     "en": "What time did you leave?"
+    },
+    {
+     "fr": "On est arrivés juste à temps.",
+     "en": "We got there just in time."
+    },
+    {
+     "fr": "Elle est sortie avec des amis.",
+     "en": "She went out with friends."
+    },
+    {
+     "fr": "On est allés voir mes parents.",
+     "en": "We went to see my parents."
+    },
+    {
+     "fr": "Il est jamais venu.",
+     "en": "He never showed up."
+    },
+    {
+     "fr": "Je suis resté à la maison.",
+     "en": "I stayed home."
+    }
+   ],
+   "dialogue": {
+    "title": "Back from Lyon",
+    "lines": [
+     {
+      "who": "Chloé",
+      "fr": "Alors, ce week-end à Lyon, c'était comment ?",
+      "en": "So, how was the weekend in Lyon?"
+     },
+     {
+      "who": "Karim",
+      "fr": "Génial ! Mais samedi matin, je suis arrivé à la gare deux minutes trop tard.",
+      "en": "Great! But on Saturday morning I got to the station two minutes too late."
+     },
+     {
+      "who": "Chloé",
+      "fr": "Ah non, t'as raté ton train ?",
+      "en": "Oh no, you missed your train?"
+     },
+     {
+      "who": "Karim",
+      "fr": "Oui... Je suis parti une heure plus tard, avec le train suivant.",
+      "en": "Yeah... I ended up leaving an hour later on the next train."
+     },
+     {
+      "who": "Chloé",
+      "fr": "Bon, pas trop grave. Vous êtes sortis le soir ?",
+      "en": "Well, no big deal. Did you go out at night?"
+     },
+     {
+      "who": "Karim",
+      "fr": "Oui, on est montés à Fourvière, et après on est restés dans le Vieux Lyon jusqu'à minuit.",
+      "en": "Yeah, we went up to Fourvière, and then stayed in Old Lyon until midnight."
+     },
+     {
+      "who": "Chloé",
+      "fr": "Et t'es rentré quand ? T'as l'air fatigué...",
+      "en": "And when did you get back? You look tired..."
+     },
+     {
+      "who": "Karim",
+      "fr": "Ce matin, à six heures. Je suis venu direct au travail !",
+      "en": "This morning at six. I came straight to work!"
+     }
+    ]
+   },
+   "culture": "Thanks to the TGV, cities like Lyon are only two hours from Paris, so weekend getaways « en province » are a national habit — just remember French trains leave exactly on time, to the minute.",
+   "mission": "Review week: re-listen to the dialogue, clear your flashcards, then do a free Talk session using this week's theme. Read the culture note — it's your mingle fuel."
+  },
+  {
+   "week": 11,
+   "month": 3,
+   "cefr": "A1-A2",
+   "theme": "Near future (aller + infinitive) — making plans",
+   "day": 61,
+   "id": "w11d1",
+   "title": "Big Plans: What You're Going to Do — New ground I",
+   "kind": "new",
+   "grammar": {
+    "title": "Le futur proche : aller + infinitif",
+    "explain": "To talk about plans, French speakers overwhelmingly use aller in the present plus an infinitive: je vais manger, tu vas voir, on va partir — just like English « going to ». It works for tonight, next week, or even next year, as long as the plan feels real or decided. For the negative, wrap ne...pas around aller: je ne vais pas venir (in casual speech, simply je vais pas venir). Master this one structure and you can already talk about the entire future without learning any new conjugations.",
+    "examples": [
+     {
+      "fr": "Je vais appeler ma mère ce soir.",
+      "en": "I'm going to call my mom tonight."
+     },
+     {
+      "fr": "Tu vas faire quoi ce week-end ?",
+      "en": "What are you going to do this weekend?"
+     },
+     {
+      "fr": "On va prendre un verre après le travail.",
+      "en": "We're going to grab a drink after work."
+     },
+     {
+      "fr": "Il va pleuvoir demain.",
+      "en": "It's going to rain tomorrow."
+     },
+     {
+      "fr": "Ils ne vont pas venir, finalement.",
+      "en": "They're not going to come after all."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "demain",
+     "en": "tomorrow"
+    },
+    {
+     "fr": "ce soir",
+     "en": "tonight"
+    },
+    {
+     "fr": "la semaine prochaine",
+     "en": "next week"
+    },
+    {
+     "fr": "le week-end prochain",
+     "en": "next weekend"
+    },
+    {
+     "fr": "bientôt",
+     "en": "soon"
+    },
+    {
+     "fr": "un projet",
+     "en": "a plan, a project"
+    },
+    {
+     "fr": "un rendez-vous",
+     "en": "an appointment, a date"
+    }
+   ],
+   "mission": "Read the grammar point aloud, listen to every example, then add today's vocab to your flashcards. Say each word out loud 3 times."
+  },
+  {
+   "week": 11,
+   "month": 3,
+   "cefr": "A1-A2",
+   "theme": "Near future (aller + infinitive) — making plans",
+   "day": 62,
+   "id": "w11d2",
+   "title": "Big Plans: What You're Going to Do — New ground II",
+   "kind": "new",
+   "vocab": [
+    {
+     "fr": "une fête",
+     "en": "a party"
+    },
+    {
+     "fr": "un anniversaire",
+     "en": "a birthday"
+    },
+    {
+     "fr": "les vacances",
+     "en": "vacation, the holidays"
+    },
+    {
+     "fr": "inviter",
+     "en": "to invite"
+    },
+    {
+     "fr": "organiser",
+     "en": "to organize"
+    },
+    {
+     "fr": "réserver",
+     "en": "to book"
+    },
+    {
+     "fr": "ensemble",
+     "en": "together"
+    }
+   ],
+   "phrases": [
+    {
+     "fr": "Tu vas faire quoi ce week-end ?",
+     "en": "What are you up to this weekend?"
+    },
+    {
+     "fr": "On va où ce soir ?",
+     "en": "Where are we going tonight?"
+    },
+    {
+     "fr": "Je vais y réfléchir.",
+     "en": "I'll think about it."
+    },
+    {
+     "fr": "Ça va être génial !",
+     "en": "It's going to be great!"
+    },
+    {
+     "fr": "On se voit demain ?",
+     "en": "See you tomorrow?"
+    },
+    {
+     "fr": "Je vais pas pouvoir venir.",
+     "en": "I'm not going to be able to make it."
+    },
+    {
+     "fr": "On va bien s'amuser.",
+     "en": "We're going to have a great time."
+    }
+   ],
+   "mission": "Learn today's vocab, then the phrases — these are chunks to memorize whole. Listen and repeat each phrase until it flows."
+  },
+  {
+   "week": 11,
+   "month": 3,
+   "cefr": "A1-A2",
+   "theme": "Near future (aller + infinitive) — making plans",
+   "day": 63,
+   "id": "w11d3",
+   "title": "Big Plans: What You're Going to Do — Dialogue day",
+   "kind": "dialogue",
+   "dialogue": {
+    "title": "Planning a surprise party",
+    "lines": [
+     {
+      "who": "Manon",
+      "fr": "Théo, c'est l'anniversaire de Sarah samedi. On va organiser quelque chose ?",
+      "en": "Théo, it's Sarah's birthday on Saturday. Should we organize something?"
+     },
+     {
+      "who": "Théo",
+      "fr": "Bonne idée ! On va faire une fête surprise chez moi.",
+      "en": "Good idea! We'll throw a surprise party at my place."
+     },
+     {
+      "who": "Manon",
+      "fr": "Parfait. Je vais m'occuper du gâteau, et toi, tu vas inviter les autres.",
+      "en": "Perfect. I'll take care of the cake, and you'll invite the others."
+     },
+     {
+      "who": "Théo",
+      "fr": "Euh... les autres ? C'est pas toi qui vas envoyer les invitations ?",
+      "en": "Uh... the others? Aren't you the one sending the invites?"
+     },
+     {
+      "who": "Manon",
+      "fr": "Non ! Toi, tu connais tout le monde. Moi, je vais acheter les décorations.",
+      "en": "No! You know everyone. I'm going to buy the decorations."
+     },
+     {
+      "who": "Théo",
+      "fr": "Bon, d'accord. Mais attention : on va rien dire à Sarah.",
+      "en": "OK, fine. But careful: we're not telling Sarah anything."
+     },
+     {
+      "who": "Manon",
+      "fr": "Évidemment ! ... Ah. Petit problème. Je vais déjeuner avec elle demain.",
+      "en": "Obviously! ... Ah. Small problem. I'm having lunch with her tomorrow."
+     },
+     {
+      "who": "Théo",
+      "fr": "Manon... tu vas garder le secret, hein ?",
+      "en": "Manon... you ARE going to keep the secret, right?"
+     }
+    ]
+   },
+   "mission": "Listen to the full dialogue twice. Then SHADOW it: play each line and speak along, copying the rhythm. Finish by recording the longest line in the Pronunciation Studio."
+  },
+  {
+   "week": 11,
+   "month": 3,
+   "cefr": "A1-A2",
+   "theme": "Near future (aller + infinitive) — making plans",
+   "day": 64,
+   "id": "w11d4",
+   "title": "Big Plans: What You're Going to Do — Drill day",
+   "kind": "drill",
+   "grammar": {
+    "title": "Le futur proche : aller + infinitif",
+    "explain": "To talk about plans, French speakers overwhelmingly use aller in the present plus an infinitive: je vais manger, tu vas voir, on va partir — just like English « going to ». It works for tonight, next week, or even next year, as long as the plan feels real or decided. For the negative, wrap ne...pas around aller: je ne vais pas venir (in casual speech, simply je vais pas venir). Master this one structure and you can already talk about the entire future without learning any new conjugations.",
+    "examples": [
+     {
+      "fr": "Je vais appeler ma mère ce soir.",
+      "en": "I'm going to call my mom tonight."
+     },
+     {
+      "fr": "Tu vas faire quoi ce week-end ?",
+      "en": "What are you going to do this weekend?"
+     },
+     {
+      "fr": "On va prendre un verre après le travail.",
+      "en": "We're going to grab a drink after work."
+     },
+     {
+      "fr": "Il va pleuvoir demain.",
+      "en": "It's going to rain tomorrow."
+     },
+     {
+      "fr": "Ils ne vont pas venir, finalement.",
+      "en": "They're not going to come after all."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "demain",
+     "en": "tomorrow"
+    },
+    {
+     "fr": "ce soir",
+     "en": "tonight"
+    },
+    {
+     "fr": "la semaine prochaine",
+     "en": "next week"
+    },
+    {
+     "fr": "le week-end prochain",
+     "en": "next weekend"
+    },
+    {
+     "fr": "bientôt",
+     "en": "soon"
+    },
+    {
+     "fr": "un projet",
+     "en": "a plan, a project"
+    },
+    {
+     "fr": "un rendez-vous",
+     "en": "an appointment, a date"
+    },
+    {
+     "fr": "une fête",
+     "en": "a party"
+    },
+    {
+     "fr": "un anniversaire",
+     "en": "a birthday"
+    },
+    {
+     "fr": "les vacances",
+     "en": "vacation, the holidays"
+    },
+    {
+     "fr": "inviter",
+     "en": "to invite"
+    },
+    {
+     "fr": "organiser",
+     "en": "to organize"
+    },
+    {
+     "fr": "réserver",
+     "en": "to book"
+    },
+    {
+     "fr": "ensemble",
+     "en": "together"
+    }
+   ],
+   "mission": "Heavy drill day: clear your flashcard queue, run a conjugation sprint, and do a listening drill. Short lesson, long practice."
+  },
+  {
+   "week": 11,
+   "month": 3,
+   "cefr": "A1-A2",
+   "theme": "Near future (aller + infinitive) — making plans",
+   "day": 65,
+   "id": "w11d5",
+   "title": "Big Plans: What You're Going to Do — Scenario day",
+   "kind": "scenario",
+   "phrases": [
+    {
+     "fr": "Tu vas faire quoi ce week-end ?",
+     "en": "What are you up to this weekend?"
+    },
+    {
+     "fr": "On va où ce soir ?",
+     "en": "Where are we going tonight?"
+    },
+    {
+     "fr": "Je vais y réfléchir.",
+     "en": "I'll think about it."
+    },
+    {
+     "fr": "Ça va être génial !",
+     "en": "It's going to be great!"
+    },
+    {
+     "fr": "On se voit demain ?",
+     "en": "See you tomorrow?"
+    },
+    {
+     "fr": "Je vais pas pouvoir venir.",
+     "en": "I'm not going to be able to make it."
+    },
+    {
+     "fr": "On va bien s'amuser.",
+     "en": "We're going to have a great time."
+    }
+   ],
+   "scenario_hint": "Make weekend plans with a friend: propose an activity, a day and a time, and react to their counter-proposals.",
+   "mission": "Make weekend plans with a friend: propose an activity, a day and a time, and react to their counter-proposals."
+  },
+  {
+   "week": 11,
+   "month": 3,
+   "cefr": "A1-A2",
+   "theme": "Near future (aller + infinitive) — making plans",
+   "day": 66,
+   "id": "w11d6",
+   "title": "Big Plans: What You're Going to Do — Weekly review",
+   "kind": "review",
+   "vocab": [
+    {
+     "fr": "demain",
+     "en": "tomorrow"
+    },
+    {
+     "fr": "ce soir",
+     "en": "tonight"
+    },
+    {
+     "fr": "la semaine prochaine",
+     "en": "next week"
+    },
+    {
+     "fr": "le week-end prochain",
+     "en": "next weekend"
+    },
+    {
+     "fr": "bientôt",
+     "en": "soon"
+    },
+    {
+     "fr": "un projet",
+     "en": "a plan, a project"
+    },
+    {
+     "fr": "un rendez-vous",
+     "en": "an appointment, a date"
+    },
+    {
+     "fr": "une fête",
+     "en": "a party"
+    },
+    {
+     "fr": "un anniversaire",
+     "en": "a birthday"
+    },
+    {
+     "fr": "les vacances",
+     "en": "vacation, the holidays"
+    },
+    {
+     "fr": "inviter",
+     "en": "to invite"
+    },
+    {
+     "fr": "organiser",
+     "en": "to organize"
+    },
+    {
+     "fr": "réserver",
+     "en": "to book"
+    },
+    {
+     "fr": "ensemble",
+     "en": "together"
+    }
+   ],
+   "phrases": [
+    {
+     "fr": "Tu vas faire quoi ce week-end ?",
+     "en": "What are you up to this weekend?"
+    },
+    {
+     "fr": "On va où ce soir ?",
+     "en": "Where are we going tonight?"
+    },
+    {
+     "fr": "Je vais y réfléchir.",
+     "en": "I'll think about it."
+    },
+    {
+     "fr": "Ça va être génial !",
+     "en": "It's going to be great!"
+    },
+    {
+     "fr": "On se voit demain ?",
+     "en": "See you tomorrow?"
+    },
+    {
+     "fr": "Je vais pas pouvoir venir.",
+     "en": "I'm not going to be able to make it."
+    },
+    {
+     "fr": "On va bien s'amuser.",
+     "en": "We're going to have a great time."
+    }
+   ],
+   "dialogue": {
+    "title": "Planning a surprise party",
+    "lines": [
+     {
+      "who": "Manon",
+      "fr": "Théo, c'est l'anniversaire de Sarah samedi. On va organiser quelque chose ?",
+      "en": "Théo, it's Sarah's birthday on Saturday. Should we organize something?"
+     },
+     {
+      "who": "Théo",
+      "fr": "Bonne idée ! On va faire une fête surprise chez moi.",
+      "en": "Good idea! We'll throw a surprise party at my place."
+     },
+     {
+      "who": "Manon",
+      "fr": "Parfait. Je vais m'occuper du gâteau, et toi, tu vas inviter les autres.",
+      "en": "Perfect. I'll take care of the cake, and you'll invite the others."
+     },
+     {
+      "who": "Théo",
+      "fr": "Euh... les autres ? C'est pas toi qui vas envoyer les invitations ?",
+      "en": "Uh... the others? Aren't you the one sending the invites?"
+     },
+     {
+      "who": "Manon",
+      "fr": "Non ! Toi, tu connais tout le monde. Moi, je vais acheter les décorations.",
+      "en": "No! You know everyone. I'm going to buy the decorations."
+     },
+     {
+      "who": "Théo",
+      "fr": "Bon, d'accord. Mais attention : on va rien dire à Sarah.",
+      "en": "OK, fine. But careful: we're not telling Sarah anything."
+     },
+     {
+      "who": "Manon",
+      "fr": "Évidemment ! ... Ah. Petit problème. Je vais déjeuner avec elle demain.",
+      "en": "Obviously! ... Ah. Small problem. I'm having lunch with her tomorrow."
+     },
+     {
+      "who": "Théo",
+      "fr": "Manon... tu vas garder le secret, hein ?",
+      "en": "Manon... you ARE going to keep the secret, right?"
+     }
+    ]
+   },
+   "culture": "In France, the birthday person often treats everyone else — at the office, turning a year older means YOU bring the croissants or the cake for your colleagues, not the other way around.",
+   "mission": "Review week: re-listen to the dialogue, clear your flashcards, then do a free Talk session using this week's theme. Read the culture note — it's your mingle fuel."
+  },
+  {
+   "week": 12,
+   "month": 3,
+   "cefr": "A1-A2",
+   "theme": "Opinions & preferences — je pense que, je trouve, préférer",
+   "day": 67,
+   "id": "w12d1",
+   "title": "So, What Do You Think? — New ground I",
+   "kind": "new",
+   "grammar": {
+    "title": "Giving opinions: je pense que, je trouve, préférer",
+    "explain": "Three tools cover most everyday opinions. Je pense que and je crois que introduce a full sentence: je pense que c'est cher. Je trouve works two ways — je trouve que c'est cher, or directly with an adjective: je trouve ça cher, je trouve ce film génial. For preferences, use préférer with a noun or a verb: je préfère le thé, je préfère rester ici — and to compare two things, je préfère X à Y. Sprinkle in à mon avis (in my opinion) and franchement (honestly) and you'll sound like you actually have opinions, not just vocabulary.",
+    "examples": [
+     {
+      "fr": "Je pense que c'est une bonne idée.",
+      "en": "I think it's a good idea."
+     },
+     {
+      "fr": "Je trouve ce film génial.",
+      "en": "I think this movie is great."
+     },
+     {
+      "fr": "Je préfère le thé au café.",
+      "en": "I prefer tea to coffee."
+     },
+     {
+      "fr": "À mon avis, il a raison.",
+      "en": "In my opinion, he's right."
+     },
+     {
+      "fr": "Tu trouves que c'est trop cher ?",
+      "en": "Do you think it's too expensive?"
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "un avis",
+     "en": "an opinion"
+    },
+    {
+     "fr": "penser",
+     "en": "to think"
+    },
+    {
+     "fr": "trouver",
+     "en": "to find, to think (something is...)"
+    },
+    {
+     "fr": "croire",
+     "en": "to believe"
+    },
+    {
+     "fr": "préférer",
+     "en": "to prefer"
+    },
+    {
+     "fr": "avoir raison",
+     "en": "to be right"
+    },
+    {
+     "fr": "avoir tort",
+     "en": "to be wrong"
+    }
+   ],
+   "mission": "Read the grammar point aloud, listen to every example, then add today's vocab to your flashcards. Say each word out loud 3 times."
+  },
+  {
+   "week": 12,
+   "month": 3,
+   "cefr": "A1-A2",
+   "theme": "Opinions & preferences — je pense que, je trouve, préférer",
+   "day": 68,
+   "id": "w12d2",
+   "title": "So, What Do You Think? — New ground II",
+   "kind": "new",
+   "vocab": [
+    {
+     "fr": "d'accord",
+     "en": "agreed, OK"
+    },
+    {
+     "fr": "génial(e)",
+     "en": "great, awesome"
+    },
+    {
+     "fr": "nul(le)",
+     "en": "terrible, lame"
+    },
+    {
+     "fr": "intéressant(e)",
+     "en": "interesting"
+    },
+    {
+     "fr": "ennuyeux / ennuyeuse",
+     "en": "boring"
+    },
+    {
+     "fr": "pareil",
+     "en": "the same"
+    },
+    {
+     "fr": "franchement",
+     "en": "frankly, honestly"
+    }
+   ],
+   "phrases": [
+    {
+     "fr": "T'en penses quoi ?",
+     "en": "What do you think?"
+    },
+    {
+     "fr": "Franchement, c'est pas terrible.",
+     "en": "Honestly, it's not great."
+    },
+    {
+     "fr": "Je suis pas d'accord.",
+     "en": "I don't agree."
+    },
+    {
+     "fr": "T'as raison, en fait.",
+     "en": "You're right, actually."
+    },
+    {
+     "fr": "Moi, je préfère rester ici.",
+     "en": "Personally, I'd rather stay here."
+    },
+    {
+     "fr": "C'est pas mal du tout !",
+     "en": "That's not bad at all!"
+    },
+    {
+     "fr": "Chacun ses goûts.",
+     "en": "To each their own."
+    }
+   ],
+   "mission": "Learn today's vocab, then the phrases — these are chunks to memorize whole. Listen and repeat each phrase until it flows."
+  },
+  {
+   "week": 12,
+   "month": 3,
+   "cefr": "A1-A2",
+   "theme": "Opinions & preferences — je pense que, je trouve, préférer",
+   "day": 69,
+   "id": "w12d3",
+   "title": "So, What Do You Think? — Dialogue day",
+   "kind": "dialogue",
+   "dialogue": {
+    "title": "Movie night debate",
+    "lines": [
+     {
+      "who": "Inès",
+      "fr": "Bon, on regarde quoi ce soir ? Moi, je vote pour le film d'horreur.",
+      "en": "So, what are we watching tonight? I vote for the horror movie."
+     },
+     {
+      "who": "Marc",
+      "fr": "Ah non ! Je trouve ça nul, les films d'horreur. Je dors pas après.",
+      "en": "Oh no! I think horror movies are lame. I can't sleep afterwards."
+     },
+     {
+      "who": "Inès",
+      "fr": "Sérieux ? Bah, une comédie alors ?",
+      "en": "Seriously? Well, a comedy then?"
+     },
+     {
+      "who": "Marc",
+      "fr": "Mouais... Je pense que les comédies, c'est toujours pareil.",
+      "en": "Meh... I think comedies are always the same."
+     },
+     {
+      "who": "Inès",
+      "fr": "T'es difficile, en fait ! T'aimes quoi, du coup ?",
+      "en": "You're actually really picky! So what DO you like?"
+     },
+     {
+      "who": "Marc",
+      "fr": "Les documentaires. Franchement, y'a un truc super sur les volcans.",
+      "en": "Documentaries. Honestly, there's a great one about volcanoes."
+     },
+     {
+      "who": "Inès",
+      "fr": "Un documentaire sur les volcans... Bon, d'accord, mais c'est moi qui choisis la pizza.",
+      "en": "A documentary about volcanoes... Fine, OK, but I'm choosing the pizza."
+     },
+     {
+      "who": "Marc",
+      "fr": "Marché conclu. Mais pas d'ananas, je trouve ça criminel.",
+      "en": "Deal. But no pineapple — I find that criminal."
+     }
+    ]
+   },
+   "mission": "Listen to the full dialogue twice. Then SHADOW it: play each line and speak along, copying the rhythm. Finish by recording the longest line in the Pronunciation Studio."
+  },
+  {
+   "week": 12,
+   "month": 3,
+   "cefr": "A1-A2",
+   "theme": "Opinions & preferences — je pense que, je trouve, préférer",
+   "day": 70,
+   "id": "w12d4",
+   "title": "So, What Do You Think? — Drill day",
+   "kind": "drill",
+   "grammar": {
+    "title": "Giving opinions: je pense que, je trouve, préférer",
+    "explain": "Three tools cover most everyday opinions. Je pense que and je crois que introduce a full sentence: je pense que c'est cher. Je trouve works two ways — je trouve que c'est cher, or directly with an adjective: je trouve ça cher, je trouve ce film génial. For preferences, use préférer with a noun or a verb: je préfère le thé, je préfère rester ici — and to compare two things, je préfère X à Y. Sprinkle in à mon avis (in my opinion) and franchement (honestly) and you'll sound like you actually have opinions, not just vocabulary.",
+    "examples": [
+     {
+      "fr": "Je pense que c'est une bonne idée.",
+      "en": "I think it's a good idea."
+     },
+     {
+      "fr": "Je trouve ce film génial.",
+      "en": "I think this movie is great."
+     },
+     {
+      "fr": "Je préfère le thé au café.",
+      "en": "I prefer tea to coffee."
+     },
+     {
+      "fr": "À mon avis, il a raison.",
+      "en": "In my opinion, he's right."
+     },
+     {
+      "fr": "Tu trouves que c'est trop cher ?",
+      "en": "Do you think it's too expensive?"
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "un avis",
+     "en": "an opinion"
+    },
+    {
+     "fr": "penser",
+     "en": "to think"
+    },
+    {
+     "fr": "trouver",
+     "en": "to find, to think (something is...)"
+    },
+    {
+     "fr": "croire",
+     "en": "to believe"
+    },
+    {
+     "fr": "préférer",
+     "en": "to prefer"
+    },
+    {
+     "fr": "avoir raison",
+     "en": "to be right"
+    },
+    {
+     "fr": "avoir tort",
+     "en": "to be wrong"
+    },
+    {
+     "fr": "d'accord",
+     "en": "agreed, OK"
+    },
+    {
+     "fr": "génial(e)",
+     "en": "great, awesome"
+    },
+    {
+     "fr": "nul(le)",
+     "en": "terrible, lame"
+    },
+    {
+     "fr": "intéressant(e)",
+     "en": "interesting"
+    },
+    {
+     "fr": "ennuyeux / ennuyeuse",
+     "en": "boring"
+    },
+    {
+     "fr": "pareil",
+     "en": "the same"
+    },
+    {
+     "fr": "franchement",
+     "en": "frankly, honestly"
+    }
+   ],
+   "mission": "Heavy drill day: clear your flashcard queue, run a conjugation sprint, and do a listening drill. Short lesson, long practice."
+  },
+  {
+   "week": 12,
+   "month": 3,
+   "cefr": "A1-A2",
+   "theme": "Opinions & preferences — je pense que, je trouve, préférer",
+   "day": 71,
+   "id": "w12d5",
+   "title": "So, What Do You Think? — Scenario day",
+   "kind": "scenario",
+   "phrases": [
+    {
+     "fr": "T'en penses quoi ?",
+     "en": "What do you think?"
+    },
+    {
+     "fr": "Franchement, c'est pas terrible.",
+     "en": "Honestly, it's not great."
+    },
+    {
+     "fr": "Je suis pas d'accord.",
+     "en": "I don't agree."
+    },
+    {
+     "fr": "T'as raison, en fait.",
+     "en": "You're right, actually."
+    },
+    {
+     "fr": "Moi, je préfère rester ici.",
+     "en": "Personally, I'd rather stay here."
+    },
+    {
+     "fr": "C'est pas mal du tout !",
+     "en": "That's not bad at all!"
+    },
+    {
+     "fr": "Chacun ses goûts.",
+     "en": "To each their own."
+    }
+   ],
+   "scenario_hint": "Debate with a friend which restaurant or movie to pick, defending your preference and reacting to theirs.",
+   "mission": "Debate with a friend which restaurant or movie to pick, defending your preference and reacting to theirs."
+  },
+  {
+   "week": 12,
+   "month": 3,
+   "cefr": "A1-A2",
+   "theme": "Opinions & preferences — je pense que, je trouve, préférer",
+   "day": 72,
+   "id": "w12d6",
+   "title": "So, What Do You Think? — Weekly review",
+   "kind": "review",
+   "vocab": [
+    {
+     "fr": "un avis",
+     "en": "an opinion"
+    },
+    {
+     "fr": "penser",
+     "en": "to think"
+    },
+    {
+     "fr": "trouver",
+     "en": "to find, to think (something is...)"
+    },
+    {
+     "fr": "croire",
+     "en": "to believe"
+    },
+    {
+     "fr": "préférer",
+     "en": "to prefer"
+    },
+    {
+     "fr": "avoir raison",
+     "en": "to be right"
+    },
+    {
+     "fr": "avoir tort",
+     "en": "to be wrong"
+    },
+    {
+     "fr": "d'accord",
+     "en": "agreed, OK"
+    },
+    {
+     "fr": "génial(e)",
+     "en": "great, awesome"
+    },
+    {
+     "fr": "nul(le)",
+     "en": "terrible, lame"
+    },
+    {
+     "fr": "intéressant(e)",
+     "en": "interesting"
+    },
+    {
+     "fr": "ennuyeux / ennuyeuse",
+     "en": "boring"
+    },
+    {
+     "fr": "pareil",
+     "en": "the same"
+    },
+    {
+     "fr": "franchement",
+     "en": "frankly, honestly"
+    }
+   ],
+   "phrases": [
+    {
+     "fr": "T'en penses quoi ?",
+     "en": "What do you think?"
+    },
+    {
+     "fr": "Franchement, c'est pas terrible.",
+     "en": "Honestly, it's not great."
+    },
+    {
+     "fr": "Je suis pas d'accord.",
+     "en": "I don't agree."
+    },
+    {
+     "fr": "T'as raison, en fait.",
+     "en": "You're right, actually."
+    },
+    {
+     "fr": "Moi, je préfère rester ici.",
+     "en": "Personally, I'd rather stay here."
+    },
+    {
+     "fr": "C'est pas mal du tout !",
+     "en": "That's not bad at all!"
+    },
+    {
+     "fr": "Chacun ses goûts.",
+     "en": "To each their own."
+    }
+   ],
+   "dialogue": {
+    "title": "Movie night debate",
+    "lines": [
+     {
+      "who": "Inès",
+      "fr": "Bon, on regarde quoi ce soir ? Moi, je vote pour le film d'horreur.",
+      "en": "So, what are we watching tonight? I vote for the horror movie."
+     },
+     {
+      "who": "Marc",
+      "fr": "Ah non ! Je trouve ça nul, les films d'horreur. Je dors pas après.",
+      "en": "Oh no! I think horror movies are lame. I can't sleep afterwards."
+     },
+     {
+      "who": "Inès",
+      "fr": "Sérieux ? Bah, une comédie alors ?",
+      "en": "Seriously? Well, a comedy then?"
+     },
+     {
+      "who": "Marc",
+      "fr": "Mouais... Je pense que les comédies, c'est toujours pareil.",
+      "en": "Meh... I think comedies are always the same."
+     },
+     {
+      "who": "Inès",
+      "fr": "T'es difficile, en fait ! T'aimes quoi, du coup ?",
+      "en": "You're actually really picky! So what DO you like?"
+     },
+     {
+      "who": "Marc",
+      "fr": "Les documentaires. Franchement, y'a un truc super sur les volcans.",
+      "en": "Documentaries. Honestly, there's a great one about volcanoes."
+     },
+     {
+      "who": "Inès",
+      "fr": "Un documentaire sur les volcans... Bon, d'accord, mais c'est moi qui choisis la pizza.",
+      "en": "A documentary about volcanoes... Fine, OK, but I'm choosing the pizza."
+     },
+     {
+      "who": "Marc",
+      "fr": "Marché conclu. Mais pas d'ananas, je trouve ça criminel.",
+      "en": "Deal. But no pineapple — I find that criminal."
+     }
+    ]
+   },
+   "culture": "Debating opinions is a national sport in France — disagreeing openly at the dinner table isn't rude, it's how the French show a conversation is worth having.",
+   "mission": "Review week: re-listen to the dialogue, clear your flashcards, then do a free Talk session using this week's theme. Read the culture note — it's your mingle fuel.",
+   "checkpoint": "Hold a 15-minute conversation about your week, past and plans — what you did, what you're going to do, and at least three opinions along the way."
+  }
+ ],
+ "themes": [
+  "Passé composé with avoir — talking about yesterday",
+  "Passé composé with être + movement verbs — where you went",
+  "Near future (aller + infinitive) — making plans",
+  "Opinions & preferences — je pense que, je trouve, préférer"
+ ]
+}

@@ -1,0 +1,58 @@
+{
+  "week": 15,
+  "month": 4,
+  "cefr": "A2",
+  "theme": "Direct & indirect object pronouns — le, la, les, lui, leur",
+  "title": "Small Words, Big Shortcuts: Le, La, Les, Lui, Leur",
+  "grammar": {
+    "title": "Object pronouns: le, la, les, lui, leur",
+    "explain": "Instead of repeating nouns, French drops in tiny pronouns BEFORE the verb. Le, la and les replace direct objects — things or people the verb acts on: tu vois le film ? je le vois. Lui and leur replace à + a person, typical with verbs like parler à, téléphoner à, dire à, donner à: je téléphone à ma mère → je lui téléphone. In the passé composé, the pronoun goes before avoir or être: je l'ai vu, je lui ai dit. Getting these right instantly makes your French sound less like translation and more like conversation.",
+    "examples": [
+      {"fr": "Tu as vu mes clés ? — Oui, je les ai vues sur la table.", "en": "Have you seen my keys? — Yes, I saw them on the table."},
+      {"fr": "J'adore ce film, je le regarde tous les ans.", "en": "I love that movie, I watch it every year."},
+      {"fr": "Tu as appelé ta mère ? — Oui, je lui ai téléphoné hier.", "en": "Did you call your mom? — Yes, I phoned her yesterday."},
+      {"fr": "Mes voisins sont sympas, je leur dis bonjour tous les matins.", "en": "My neighbors are nice, I say hi to them every morning."},
+      {"fr": "Cette chanson, je la connais par cœur.", "en": "That song — I know it by heart."}
+    ]
+  },
+  "vocab": [
+    {"fr": "appeler", "en": "to call"},
+    {"fr": "téléphoner à", "en": "to phone (someone)"},
+    {"fr": "envoyer", "en": "to send"},
+    {"fr": "un message", "en": "a message, a text"},
+    {"fr": "un cadeau", "en": "a gift"},
+    {"fr": "offrir", "en": "to give (as a gift)"},
+    {"fr": "prêter", "en": "to lend"},
+    {"fr": "rendre", "en": "to give back"},
+    {"fr": "demander à", "en": "to ask (someone)"},
+    {"fr": "répondre à", "en": "to answer (someone)"},
+    {"fr": "aider", "en": "to help"},
+    {"fr": "montrer", "en": "to show"},
+    {"fr": "les clés", "en": "the keys"},
+    {"fr": "connaître", "en": "to know (someone, a place)"}
+  ],
+  "phrases": [
+    {"fr": "Tu peux me le prêter ?", "en": "Can you lend it to me?"},
+    {"fr": "Je te le rends demain, promis.", "en": "I'll give it back to you tomorrow, promise."},
+    {"fr": "Dis-lui bonjour de ma part.", "en": "Say hi to her for me."},
+    {"fr": "Je les ai pas vus.", "en": "I haven't seen them."},
+    {"fr": "Tu lui as dit quoi ?", "en": "What did you tell him?"},
+    {"fr": "Appelle-moi ce soir.", "en": "Call me tonight."},
+    {"fr": "Je le savais !", "en": "I knew it!"}
+  ],
+  "dialogue": {
+    "title": "The borrowed charger",
+    "lines": [
+      {"who": "Élise", "fr": "Sofiane, t'as vu mon chargeur ? Je le trouve plus.", "en": "Sofiane, have you seen my charger? I can't find it anywhere."},
+      {"who": "Sofiane", "fr": "Euh... ton chargeur blanc ? Je te l'ai emprunté la semaine dernière.", "en": "Uh... your white charger? I borrowed it from you last week."},
+      {"who": "Élise", "fr": "Quoi ? Et tu me l'as pas rendu ?", "en": "What? And you never gave it back?"},
+      {"who": "Sofiane", "fr": "Bah, en fait, je l'ai prêté à Thomas...", "en": "Well, actually, I lent it to Thomas..."},
+      {"who": "Élise", "fr": "T'as prêté MON chargeur à Thomas ? Tu lui as demandé de le rendre, au moins ?", "en": "You lent MY charger to Thomas? Did you at least ask him to give it back?"},
+      {"who": "Sofiane", "fr": "Je lui envoie un message tout de suite. Promis, tu l'auras ce soir.", "en": "I'm texting him right now. Promise, you'll have it back tonight."},
+      {"who": "Élise", "fr": "T'as de la chance que je t'aime bien. Tu me payes un café pour la peine.", "en": "You're lucky I like you. You're buying me a coffee for the trouble."},
+      {"who": "Sofiane", "fr": "D'accord, d'accord. Je te le paye... si tu me prêtes deux euros.", "en": "Fine, fine. I'll buy it for you... if you lend me two euros."}
+    ]
+  },
+  "culture": "Between French friends, small favors — lending a charger, buying the next round of coffee — run on an unspoken tab; forgetting to return something is forgivable, but pretending it never happened is not.",
+  "scenario_hint": "Ask a friend to lend you something and negotiate when you'll return it, using le, la and lui as much as you can."
+}

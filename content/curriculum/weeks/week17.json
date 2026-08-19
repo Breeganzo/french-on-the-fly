@@ -1,0 +1,58 @@
+{
+  "week": 17,
+  "month": 5,
+  "cefr": "A2-B1",
+  "theme": "Future simple — projects, dreams, predictions",
+  "title": "Crystal Ball French: The Future Simple",
+  "grammar": {
+    "title": "Le futur simple",
+    "explain": "For dreams, promises and predictions, French uses the futur simple: take the infinitive and add -ai, -as, -a, -ons, -ez, -ont — je parlerai, tu finiras (for -re verbs, drop the final e: je vendrai). The catch is a handful of irregular stems you already hear constantly: ser- (je serai), aur- (j'aurai), ir- (j'irai), fer- (je ferai), pourr- (je pourrai), viendr- (je viendrai), verr- (je verrai). Compared with aller + infinitive, the futur simple feels a bit more distant or less certain — perfect for « one day » talk. Bonus rule English gets wrong: after quand, French uses the future too — quand tu arriveras, appelle-moi.",
+    "examples": [
+      {"fr": "Un jour, j'habiterai au bord de la mer.", "en": "One day, I'll live by the sea."},
+      {"fr": "On verra bien !", "en": "We'll see!"},
+      {"fr": "Quand tu arriveras, appelle-moi.", "en": "Call me when you arrive."},
+      {"fr": "Il fera beau demain, normalement.", "en": "It should be nice out tomorrow."},
+      {"fr": "Dans dix ans, tout le monde parlera à son frigo.", "en": "In ten years, everyone will be talking to their fridge."}
+    ]
+  },
+  "vocab": [
+    {"fr": "l'avenir", "en": "the future"},
+    {"fr": "un rêve", "en": "a dream"},
+    {"fr": "un objectif", "en": "a goal"},
+    {"fr": "espérer", "en": "to hope"},
+    {"fr": "réussir", "en": "to succeed"},
+    {"fr": "changer", "en": "to change"},
+    {"fr": "devenir", "en": "to become"},
+    {"fr": "peut-être", "en": "maybe"},
+    {"fr": "sûrement", "en": "most likely, surely"},
+    {"fr": "dans dix ans", "en": "in ten years"},
+    {"fr": "un jour", "en": "one day"},
+    {"fr": "la retraite", "en": "retirement"},
+    {"fr": "gagner", "en": "to earn, to win"},
+    {"fr": "déménager", "en": "to move (house)"}
+  ],
+  "phrases": [
+    {"fr": "On verra bien.", "en": "We'll see."},
+    {"fr": "Ça ira, t'inquiète.", "en": "It'll be fine, don't worry."},
+    {"fr": "Je te dirai.", "en": "I'll let you know."},
+    {"fr": "Un jour, peut-être.", "en": "One day, maybe."},
+    {"fr": "Tu verras, ça vaut le coup.", "en": "You'll see, it's worth it."},
+    {"fr": "Je croise les doigts.", "en": "Fingers crossed."},
+    {"fr": "Qui vivra verra.", "en": "Time will tell."}
+  ],
+  "dialogue": {
+    "title": "Dreams over drinks",
+    "lines": [
+      {"who": "Louise", "fr": "Alors, tu feras quoi dans dix ans, à ton avis ?", "en": "So, what do you think you'll be doing in ten years?"},
+      {"who": "Bastien", "fr": "Facile. J'aurai une maison en Bretagne, un potager, et je travaillerai plus jamais le lundi.", "en": "Easy. I'll have a house in Brittany, a vegetable garden, and I'll never work another Monday."},
+      {"who": "Louise", "fr": "Rien que ça ! Et tu gagneras ta vie comment, monsieur le rêveur ?", "en": "Is that all! And how will you earn a living, Mr. Dreamer?"},
+      {"who": "Bastien", "fr": "Bah, je vendrai mes légumes au marché. Les gens en achèteront plein, tu verras.", "en": "Well, I'll sell my vegetables at the market. People will buy loads, you'll see."},
+      {"who": "Louise", "fr": "T'as déjà fait pousser une tomate dans ta vie, au moins ?", "en": "Have you ever even grown a single tomato in your life?"},
+      {"who": "Bastien", "fr": "Non, mais j'apprendrai. Et toi, du coup ? Tu seras où ?", "en": "No, but I'll learn. What about you, then? Where will you be?"},
+      {"who": "Louise", "fr": "Moi ? Je serai ta première cliente. Et je te dirai si tes tomates sont nulles.", "en": "Me? I'll be your first customer. And I'll tell you if your tomatoes are terrible."},
+      {"who": "Bastien", "fr": "Marché conclu. Pour toi, elles seront gratuites... enfin, la première.", "en": "Deal. For you, they'll be free... well, the first one."}
+    ]
+  },
+  "culture": "Ask French people about the future and you'll often hear « on verra » — a shrug-friendly national motto; grand plans are shared enthusiastically over drinks, then carefully hedged with « normalement ».",
+  "scenario_hint": "Talk about your five-year plan: where you'll live, what you'll do, and make one bold prediction about the world."
+}

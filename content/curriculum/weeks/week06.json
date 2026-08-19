@@ -1,0 +1,58 @@
+{
+  "week": 6,
+  "month": 2,
+  "cefr": "A1",
+  "theme": "Family & describing people",
+  "title": "The people in your life",
+  "grammar": {
+    "title": "Possessives (mon/ma/mes) + adjective agreement",
+    "explain": "Possessives match the NOUN's gender, not yours: 'mon frère' (my brother), 'ma sœur' (my sister), 'mes parents'. Adjectives agree too: 'il est grand', 'elle est grande' — often you HEAR the difference (grand ends silent, grande sounds the D). Most adjectives go after the noun ('une voiture rouge'), but a small band of common ones go before: beau, petit, grand, bon, jeune, vieux.",
+    "examples": [
+      {"fr": "Ma sœur est plus jeune que moi.", "en": "My sister is younger than me."},
+      {"fr": "Mon collègue est très sympa.", "en": "My colleague is very nice."},
+      {"fr": "Elle est intelligente et drôle.", "en": "She's smart and funny."},
+      {"fr": "C'est un bon restaurant.", "en": "It's a good restaurant."},
+      {"fr": "Mes parents habitent en Inde.", "en": "My parents live in India."}
+    ]
+  },
+  "vocab": [
+    {"fr": "la famille", "en": "family"},
+    {"fr": "le père / la mère", "en": "father / mother"},
+    {"fr": "le frère / la sœur", "en": "brother / sister"},
+    {"fr": "le mari / la femme", "en": "husband / wife"},
+    {"fr": "le fils / la fille", "en": "son / daughter"},
+    {"fr": "les enfants", "en": "children"},
+    {"fr": "un ami / une amie", "en": "friend (m/f)"},
+    {"fr": "sympa", "en": "nice, friendly (spoken)"},
+    {"fr": "drôle", "en": "funny"},
+    {"fr": "grand(e) / petit(e)", "en": "tall / short"},
+    {"fr": "jeune / âgé(e)", "en": "young / old(er)"},
+    {"fr": "marié(e) / célibataire", "en": "married / single"},
+    {"fr": "les cheveux / les yeux", "en": "hair / eyes"},
+    {"fr": "il/elle ressemble à", "en": "he/she looks like"}
+  ],
+  "phrases": [
+    {"fr": "T'as des frères et sœurs ?", "en": "Do you have brothers and sisters? (spoken)"},
+    {"fr": "On est quatre dans ma famille.", "en": "There are four of us in my family."},
+    {"fr": "Il est comment, ton frère ?", "en": "What's your brother like?"},
+    {"fr": "Elle est super sympa.", "en": "She's really nice."},
+    {"fr": "Je te montre une photo ?", "en": "Shall I show you a photo?"},
+    {"fr": "Vous êtes marié ?", "en": "Are you married?"},
+    {"fr": "Mes parents me manquent.", "en": "I miss my parents. (lit. 'my parents are missing to me')"}
+  ],
+  "dialogue": {
+    "title": "Photos at coffee break",
+    "lines": [
+      {"who": "Chloé", "fr": "C'est qui sur la photo ? Ta famille ?", "en": "Who's in the photo? Your family?"},
+      {"who": "Anthony", "fr": "Oui ! Là, c'est ma mère, et là, mon petit frère.", "en": "Yes! That's my mother, and there, my little brother."},
+      {"who": "Chloé", "fr": "Il te ressemble ! Il est plus jeune que toi ?", "en": "He looks like you! Is he younger than you?"},
+      {"who": "Anthony", "fr": "Oui, de cinq ans. Il est très drôle.", "en": "Yes, by five years. He's very funny."},
+      {"who": "Chloé", "fr": "Et ils habitent où ?", "en": "And where do they live?"},
+      {"who": "Anthony", "fr": "En Inde, à Chennai. Ils me manquent un peu.", "en": "In India, in Chennai. I miss them a bit."},
+      {"who": "Chloé", "fr": "J'imagine... Et toi, t'es marié ?", "en": "I can imagine... And you, are you married?"},
+      {"who": "Anthony", "fr": "Ah, ça, c'est une longue histoire !", "en": "Ah, that's a long story!"}
+    ]
+  },
+  "culture": "French small talk avoids salary and religion but family, food and holidays are warm, safe territory. 'Tu' arrives fast among same-age colleagues — if someone your age says 'on se tutoie ?', say yes happily.",
+  "scenario_hint": "In Talk, describe three people you love — appearance, personality, what they do — and answer follow-up questions about them."
+}

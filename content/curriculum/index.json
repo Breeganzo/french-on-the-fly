@@ -1,0 +1,119 @@
+[
+ {
+  "month": 1,
+  "cefr": "A1",
+  "themes": [
+   "First sounds & survival greetings",
+   "Introducing yourself",
+   "Café & food",
+   "City & directions"
+  ],
+  "first_day": 1,
+  "last_day": 24,
+  "n_lessons": 24
+ },
+ {
+  "month": 2,
+  "cefr": "A1",
+  "themes": [
+   "Daily routine & time",
+   "Family & describing people",
+   "Shopping & money",
+   "Weather, hobbies & the weekend"
+  ],
+  "first_day": 25,
+  "last_day": 48,
+  "n_lessons": 24
+ },
+ {
+  "month": 3,
+  "cefr": "A1-A2",
+  "themes": [
+   "Passé composé with avoir — talking about yesterday",
+   "Passé composé with être + movement verbs — where you went",
+   "Near future (aller + infinitive) — making plans",
+   "Opinions & preferences — je pense que, je trouve, préférer"
+  ],
+  "first_day": 49,
+  "last_day": 72,
+  "n_lessons": 24
+ },
+ {
+  "month": 4,
+  "cefr": "A2",
+  "themes": [
+   "Imparfait introduction — childhood memories & how things used to be",
+   "Imparfait vs passé composé — telling stories",
+   "Direct & indirect object pronouns — le, la, les, lui, leur",
+   "Pronouns y & en + quantities — beaucoup de, assez de"
+  ],
+  "first_day": 73,
+  "last_day": 96,
+  "n_lessons": 24
+ },
+ {
+  "month": 5,
+  "cefr": "A2-B1",
+  "themes": [
+   "Future simple — projects, dreams, predictions",
+   "Workplace French — meetings, teams, polite formulas",
+   "Phone calls & appointments — booking, spelling names, numbers fast",
+   "Comparatives & superlatives — feedback & recommendations"
+  ],
+  "first_day": 97,
+  "last_day": 120,
+  "n_lessons": 24
+ },
+ {
+  "month": 6,
+  "cefr": "B1",
+  "themes": [
+   "Necessity & desires",
+   "Debating & opinions",
+   "Humor & banter",
+   "Verlan & slang"
+  ],
+  "first_day": 121,
+  "last_day": 144,
+  "n_lessons": 24
+ },
+ {
+  "month": 7,
+  "cefr": "B1",
+  "themes": [
+   "Polite requests & advice",
+   "What-ifs & plan B",
+   "Describing richly",
+   "Retelling & gossip"
+  ],
+  "first_day": 145,
+  "last_day": 168,
+  "n_lessons": 24
+ },
+ {
+  "month": 8,
+  "cefr": "B1-B2",
+  "themes": [
+   "Professional meetings",
+   "Disagreement & negotiation",
+   "Regional France",
+   "Idioms & imagery"
+  ],
+  "first_day": 169,
+  "last_day": 192,
+  "n_lessons": 24
+ },
+ {
+  "month": 9,
+  "cefr": "B2",
+  "themes": [
+   "Register switching",
+   "News, culture & society",
+   "Thinking in French",
+   "Project week in France"
+  ],
+  "first_day": 193,
+  "last_day": 216,
+  "n_lessons": 24
+ }
+]

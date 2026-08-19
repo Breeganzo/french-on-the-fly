@@ -1,0 +1,58 @@
+{
+  "week": 31,
+  "month": 8,
+  "cefr": "B1-B2",
+  "theme": "Regional France",
+  "title": "One country, many Frenches",
+  "grammar": {
+    "title": "Decoding fast, regional spoken French",
+    "explain": "Real-life French gets compressed: 'je ne sais pas' becomes 'chais pas', 'il y a' becomes 'y'a', 'tu as' becomes 't'as' — learn to hear these reductions and fast speech suddenly slows down. On top of that, regions add their own flavor: in the South, silent final e's come back to life ('mainten-euh'), in the North the ch'ti accent turns 'c'est' into 'ch'est', and Québec French keeps old contractions like 'j'suis' and words France has forgotten. You don't need to imitate any accent — your job is recognition. When you're lost, listen for the anchors (subject, verb, 'pas') and let the rest fall into place.",
+    "examples": [
+      {"fr": "Chais pas, demande à Marc.", "en": "Dunno, ask Marc. (= je ne sais pas)"},
+      {"fr": "Y'a dégun sur la plage ce matin !", "en": "There's nobody on the beach this morning! (Marseille)"},
+      {"fr": "T'inquiète, ça va le faire.", "en": "Don't worry, it'll work out. (= ne t'inquiète pas)"},
+      {"fr": "Ch'est toudis comme cha ichi !", "en": "It's always like that around here! (ch'ti for 'c'est toujours comme ça ici')"},
+      {"fr": "J'suis tanné de c't'hiver-là.", "en": "I'm so sick of this winter. (Québec)"}
+    ]
+  },
+  "vocab": [
+    {"fr": "peuchère", "en": "oh dear / poor thing (Marseille)"},
+    {"fr": "dégun", "en": "nobody — 'y'a dégun' = there's no one around (Marseille)"},
+    {"fr": "fada", "en": "crazy, nuts — affectionately (Marseille)"},
+    {"fr": "tarpin", "en": "really, super — 'c'est tarpin bon' (Marseille)"},
+    {"fr": "un cagnard", "en": "blazing sun, scorching heat (the South)"},
+    {"fr": "un gone", "en": "a kid (Lyon)"},
+    {"fr": "le pélo", "en": "the guy, the dude (Lyon)"},
+    {"fr": "la vogue", "en": "the funfair (Lyon)"},
+    {"fr": "biloute", "en": "mate, buddy (the North, ch'ti)"},
+    {"fr": "dracher", "en": "to pour down rain (the North & Belgium)"},
+    {"fr": "braire", "en": "to cry, to whine — lit. 'to bray' (the North)"},
+    {"fr": "un char", "en": "a car (Québec)"},
+    {"fr": "une blonde", "en": "a girlfriend (Québec)"},
+    {"fr": "jaser", "en": "to chat (Québec)"}
+  ],
+  "phrases": [
+    {"fr": "Tu peux répéter moins vite ?", "en": "Can you say that again, a bit slower?"},
+    {"fr": "Il vient d'où, ton accent ?", "en": "Where's your accent from?"},
+    {"fr": "Ça se dit chez toi, ça ?", "en": "Do people actually say that where you're from?"},
+    {"fr": "J'ai rien capté, désolé.", "en": "I didn't catch any of that, sorry."},
+    {"fr": "Chez nous, on dit pas ça du tout.", "en": "Back home, we don't say that at all."},
+    {"fr": "Vas-y mollo sur l'accent !", "en": "Go easy on the accent!"},
+    {"fr": "Ça veut dire quoi, ça, exactement ?", "en": "What does that mean, exactly?"}
+  ],
+  "dialogue": {
+    "title": "Marseille vs Lille, coffee-machine showdown",
+    "lines": [
+      {"who": "Magali", "fr": "Oh peuchère, t'as vu cette pluie ? Chez moi à Marseille, y'a jamais ça.", "en": "Oh good grief, have you seen this rain? Back home in Marseille, we never get this."},
+      {"who": "Baptiste", "fr": "Ça ? C'est rien, biloute. Chez nous dans le Nord, on dit qu'il drache.", "en": "This? This is nothing, pal. Up North we say it's 'draching' — bucketing down."},
+      {"who": "Magali", "fr": "Il « drache » ? T'es fada, ça existe pas ce mot !", "en": "It's 'draching'? You're nuts, that's not even a word!"},
+      {"who": "Baptiste", "fr": "Bah si ! Et « fada », ça veut dire quoi, hein ?", "en": "Sure it is! And what's 'fada' supposed to mean, huh?"},
+      {"who": "Magali", "fr": "Ça veut dire fou, mais gentiment. Comme toi, quoi.", "en": "It means crazy, but in a nice way. Like you, basically."},
+      {"who": "Baptiste", "fr": "Eh, doucement ! Chez nous, quelqu'un qui pleure, on dit qu'il brait.", "en": "Hey, easy now! Where I'm from, when someone cries, we say they're 'braying'."},
+      {"who": "Magali", "fr": "Comme un âne ? Elles sont tarpin bizarres, vos expressions.", "en": "Like a donkey? Your expressions are seriously weird."},
+      {"who": "Baptiste", "fr": "« Tarpin » ? Bon, OK... on a chacun notre dialecte, hein !", "en": "'Tarpin'? Alright, fair enough... we've each got our own dialect!"}
+    ]
+  },
+  "culture": "France has long stigmatized regional accents — there's even a word for it, 'la glottophobie' — and southern or ch'ti speakers still get teased in Parisian offices, though regional pride is making a strong comeback. Québec French, meanwhile, isn't 'old-fashioned French' but a living variety that preserved words and vowels mainland France dropped.",
+  "scenario_hint": "Roleplay a coffee break with a fast-talking colleague from Marseille: ask them to slow down, get them to explain two local expressions, and teach them one of yours."
+}

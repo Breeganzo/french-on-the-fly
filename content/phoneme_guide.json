@@ -1,0 +1,86 @@
+[
+  {
+    "symbol": "on / om  [ɔ̃]",
+    "name": "The nasal O — bonjour, bon, mon",
+    "how": "Say 'oh', then let the air escape through your NOSE instead of your mouth, and never close into an N. Your tongue stays down, lips rounded.",
+    "examples": ["bonjour", "bon", "mon nom", "on va au pont"],
+    "trap": "English speakers say 'bon-JOOR' with a real N. There is NO N — the vowel itself is nasal: 'boh~'."
+  },
+  {
+    "symbol": "an / en  [ɑ̃]",
+    "name": "The nasal A — France, vent, comment",
+    "how": "Open your jaw as for 'ah', send the air through the nose. Deeper and more open than 'on'.",
+    "examples": ["la France", "comment", "vendredi", "en attendant"],
+    "trap": "Don't confuse with 'on': 'vent' (wind) vs 'vont' (they go). Jaw open = an, lips rounded = on."
+  },
+  {
+    "symbol": "in / ain / un  [ɛ̃]",
+    "name": "The nasal É — vin, pain, demain",
+    "how": "Smile slightly, say the vowel of 'cat' and nasalize it. Lips spread, not rounded.",
+    "examples": ["le vin", "le pain", "demain matin", "un bon copain"],
+    "trap": "'Vin' with lips rounded becomes 'vent'. Smile for in, open for an, round for on."
+  },
+  {
+    "symbol": "u  [y]",
+    "name": "The French U — tu, rue, salut",
+    "how": "Say a long 'eeee', hold your tongue exactly there, then round your lips into a tight circle. The sound that comes out is the French U.",
+    "examples": ["tu", "salut", "la rue", "bien sûr"],
+    "trap": "Saying 'oo' instead changes words: tu/tout, rue/roue, dessus/dessous. This vowel does not exist in English — train it daily."
+  },
+  {
+    "symbol": "r  [ʁ]",
+    "name": "The French R — merci, Paris, très",
+    "how": "It lives at the BACK of the mouth: a soft gargle, like gently clearing your throat, or the Spanish 'j' with voice. The tongue tip stays DOWN behind your lower teeth.",
+    "examples": ["merci", "Paris", "très bien", "au revoir"],
+    "trap": "Don't roll it (Spanish) and don't curl your tongue (English). When in doubt, make it SOFTER — a barely-there R sounds more French than a strong one."
+  },
+  {
+    "symbol": "eu  [ø/œ]",
+    "name": "The EU sound — deux, jeune, peur",
+    "how": "Say 'ay' and round your lips (closed 'eu' as in 'deux'), or say 'eh' and round (open 'eu' as in 'peur'). Lips forward like a small trumpet.",
+    "examples": ["deux", "je veux", "jeune", "un peu"],
+    "trap": "'Je' uses a lazy version of this sound: 'zhuh', never 'jee'."
+  },
+  {
+    "symbol": "liaison  ‿",
+    "name": "Liaison — linking words together",
+    "how": "A silent final consonant wakes up before a vowel: 'vous avez' = voo-ZAVAY, 'les amis' = lay-ZAMEE, 'un petit ami' = uh~-p'ti-TAMEE. S and X become Z; D becomes T.",
+    "examples": ["vous avez", "les amis", "c'est un", "deux heures"],
+    "trap": "No liaison after 'et': 'et il' = ay-eel, never ay-TEEL."
+  },
+  {
+    "symbol": "silent finals",
+    "name": "Final consonants — usually silent",
+    "how": "Most final consonants are silent: peti(t), gran(d), Pari(s), beaucou(p). Remember the word 'CaReFuL': final C, R, F, L are usually pronounced (avec, pour, neuf, mal).",
+    "examples": ["petit", "grand", "beaucoup", "avec"],
+    "trap": "Pronouncing final S is the fastest way to sound foreign: 'Paris' = pa-REE."
+  },
+  {
+    "symbol": "h muet",
+    "name": "The silent H — hôtel, heure, homme",
+    "how": "H is ALWAYS silent in French. 'L'hôtel', 'une heure' = une-EUR. Treat words starting with H as starting with their vowel.",
+    "examples": ["l'hôtel", "une heure", "un homme", "j'habite"],
+    "trap": "'J'habite' = zha-BEET, one flow — never 'juh HA-bit'."
+  },
+  {
+    "symbol": "gn  [ɲ]",
+    "name": "The GN — champagne, montagne",
+    "how": "Like the 'ny' in 'canyon': tongue flat against the roof of the mouth. cham-PAN-yuh.",
+    "examples": ["le champagne", "la montagne", "magnifique", "la campagne"],
+    "trap": "Not a hard G+N: 'mag-ni-fique' should be ma-NYEE-feek."
+  },
+  {
+    "symbol": "ille  [j]",
+    "name": "The ILLE — famille, travail, fille",
+    "how": "Usually a 'y' sound: famille = fa-MEE-yuh, travail = tra-VIE. Exceptions where it's a real L: ville, mille, tranquille.",
+    "examples": ["la famille", "la fille", "le travail", "la ville (exception: VEEL)"],
+    "trap": "'Fille' = FEE-yuh, never 'fill'."
+  },
+  {
+    "symbol": "rhythm & stress",
+    "name": "French rhythm — the secret weapon",
+    "how": "English hops between stressed syllables; French flows in even syllables with a light stress on the LAST syllable of each phrase: 'je vais au maRCHÉ'. Keep every syllable the same length and lift the final one slightly.",
+    "examples": ["je vais au marché", "on se voit demain", "c'est une bonne idée"],
+    "trap": "Applying English stress patterns ('MARket') is the #1 reason French people switch to English on you. Even rhythm beats perfect vowels."
+  }
+]

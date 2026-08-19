@@ -1,0 +1,1917 @@
+{
+ "month": 2,
+ "cefr": "A1",
+ "lessons": [
+  {
+   "week": 5,
+   "month": 2,
+   "cefr": "A1",
+   "theme": "Daily routine & time",
+   "day": 25,
+   "id": "w05d1",
+   "title": "My day, hour by hour — New ground I",
+   "kind": "new",
+   "grammar": {
+    "title": "Regular -er verbs + reflexive verbs + telling time",
+    "explain": "90% of French verbs end in -er and conjugate like 'parler': je parle, tu parles, on parle, vous parlez — most forms SOUND identical, which makes speaking easier than writing. Daily-routine verbs are often reflexive: 'je me lève' (I get up), 'je me douche' (I shower) — the 'me' just means you do it to yourself. Time: 'il est huit heures' (8:00), 'et demie' (half past), 'moins le quart' (quarter to); France also uses the 24h clock constantly.",
+    "examples": [
+     {
+      "fr": "Je me lève à sept heures.",
+      "en": "I get up at 7."
+     },
+     {
+      "fr": "Je commence le travail à neuf heures et demie.",
+      "en": "I start work at 9:30."
+     },
+     {
+      "fr": "On mange à midi.",
+      "en": "We eat at noon."
+     },
+     {
+      "fr": "Tu te couches à quelle heure ?",
+      "en": "What time do you go to bed?"
+     },
+     {
+      "fr": "Je rentre à dix-huit heures.",
+      "en": "I get home at 6 pm."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "se lever",
+     "en": "to get up"
+    },
+    {
+     "fr": "se doucher",
+     "en": "to shower"
+    },
+    {
+     "fr": "le petit-déjeuner",
+     "en": "breakfast"
+    },
+    {
+     "fr": "commencer",
+     "en": "to start"
+    },
+    {
+     "fr": "finir",
+     "en": "to finish"
+    },
+    {
+     "fr": "déjeuner",
+     "en": "to have lunch"
+    },
+    {
+     "fr": "dîner",
+     "en": "to have dinner"
+    }
+   ],
+   "mission": "Read the grammar point aloud, listen to every example, then add today's vocab to your flashcards. Say each word out loud 3 times."
+  },
+  {
+   "week": 5,
+   "month": 2,
+   "cefr": "A1",
+   "theme": "Daily routine & time",
+   "day": 26,
+   "id": "w05d2",
+   "title": "My day, hour by hour — New ground II",
+   "kind": "new",
+   "vocab": [
+    {
+     "fr": "rentrer",
+     "en": "to go/come home"
+    },
+    {
+     "fr": "se coucher",
+     "en": "to go to bed"
+    },
+    {
+     "fr": "tôt / tard",
+     "en": "early / late"
+    },
+    {
+     "fr": "le matin / le soir",
+     "en": "morning / evening"
+    },
+    {
+     "fr": "l'après-midi",
+     "en": "afternoon"
+    },
+    {
+     "fr": "tous les jours",
+     "en": "every day"
+    },
+    {
+     "fr": "d'habitude",
+     "en": "usually"
+    }
+   ],
+   "phrases": [
+    {
+     "fr": "Je me lève tôt, vers six heures.",
+     "en": "I get up early, around six."
+    },
+    {
+     "fr": "D'habitude, je commence à neuf heures.",
+     "en": "Usually I start at nine."
+    },
+    {
+     "fr": "Il est quelle heure ?",
+     "en": "What time is it?"
+    },
+    {
+     "fr": "On se retrouve à midi ?",
+     "en": "Shall we meet at noon?"
+    },
+    {
+     "fr": "Je suis en retard, désolé !",
+     "en": "I'm late, sorry!"
+    },
+    {
+     "fr": "J'ai une réunion à quatorze heures.",
+     "en": "I have a meeting at 2 pm."
+    },
+    {
+     "fr": "Après le travail, je fais du sport.",
+     "en": "After work, I exercise."
+    }
+   ],
+   "mission": "Learn today's vocab, then the phrases — these are chunks to memorize whole. Listen and repeat each phrase until it flows."
+  },
+  {
+   "week": 5,
+   "month": 2,
+   "cefr": "A1",
+   "theme": "Daily routine & time",
+   "day": 27,
+   "id": "w05d3",
+   "title": "My day, hour by hour — Dialogue day",
+   "kind": "dialogue",
+   "dialogue": {
+    "title": "Comparing daily routines",
+    "lines": [
+     {
+      "who": "Hugo",
+      "fr": "Tu te lèves à quelle heure, toi, d'habitude ?",
+      "en": "What time do you usually get up?"
+     },
+     {
+      "who": "Anthony",
+      "fr": "Vers six heures. Je fais du sport avant le travail.",
+      "en": "Around six. I exercise before work."
+     },
+     {
+      "who": "Hugo",
+      "fr": "Sérieux ? Moi, je me lève à huit heures moins le quart.",
+      "en": "Seriously? Me, I get up at quarter to eight."
+     },
+     {
+      "who": "Anthony",
+      "fr": "Et tu commences à quelle heure ?",
+      "en": "And what time do you start?"
+     },
+     {
+      "who": "Hugo",
+      "fr": "À neuf heures et demie. Mais je finis tard, vers dix-neuf heures.",
+      "en": "At nine thirty. But I finish late, around 7 pm."
+     },
+     {
+      "who": "Anthony",
+      "fr": "Ah oui, c'est long ! Moi, je dîne à vingt heures.",
+      "en": "Oh yes, that's long! I have dinner at 8 pm."
+     },
+     {
+      "who": "Hugo",
+      "fr": "Vingt heures ? T'es déjà à moitié français !",
+      "en": "8 pm? You're already half French!"
+     },
+     {
+      "who": "Anthony",
+      "fr": "Ha ! Petit à petit !",
+      "en": "Ha! Little by little!"
+     }
+    ]
+   },
+   "mission": "Listen to the full dialogue twice. Then SHADOW it: play each line and speak along, copying the rhythm. Finish by recording the longest line in the Pronunciation Studio."
+  },
+  {
+   "week": 5,
+   "month": 2,
+   "cefr": "A1",
+   "theme": "Daily routine & time",
+   "day": 28,
+   "id": "w05d4",
+   "title": "My day, hour by hour — Drill day",
+   "kind": "drill",
+   "grammar": {
+    "title": "Regular -er verbs + reflexive verbs + telling time",
+    "explain": "90% of French verbs end in -er and conjugate like 'parler': je parle, tu parles, on parle, vous parlez — most forms SOUND identical, which makes speaking easier than writing. Daily-routine verbs are often reflexive: 'je me lève' (I get up), 'je me douche' (I shower) — the 'me' just means you do it to yourself. Time: 'il est huit heures' (8:00), 'et demie' (half past), 'moins le quart' (quarter to); France also uses the 24h clock constantly.",
+    "examples": [
+     {
+      "fr": "Je me lève à sept heures.",
+      "en": "I get up at 7."
+     },
+     {
+      "fr": "Je commence le travail à neuf heures et demie.",
+      "en": "I start work at 9:30."
+     },
+     {
+      "fr": "On mange à midi.",
+      "en": "We eat at noon."
+     },
+     {
+      "fr": "Tu te couches à quelle heure ?",
+      "en": "What time do you go to bed?"
+     },
+     {
+      "fr": "Je rentre à dix-huit heures.",
+      "en": "I get home at 6 pm."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "se lever",
+     "en": "to get up"
+    },
+    {
+     "fr": "se doucher",
+     "en": "to shower"
+    },
+    {
+     "fr": "le petit-déjeuner",
+     "en": "breakfast"
+    },
+    {
+     "fr": "commencer",
+     "en": "to start"
+    },
+    {
+     "fr": "finir",
+     "en": "to finish"
+    },
+    {
+     "fr": "déjeuner",
+     "en": "to have lunch"
+    },
+    {
+     "fr": "dîner",
+     "en": "to have dinner"
+    },
+    {
+     "fr": "rentrer",
+     "en": "to go/come home"
+    },
+    {
+     "fr": "se coucher",
+     "en": "to go to bed"
+    },
+    {
+     "fr": "tôt / tard",
+     "en": "early / late"
+    },
+    {
+     "fr": "le matin / le soir",
+     "en": "morning / evening"
+    },
+    {
+     "fr": "l'après-midi",
+     "en": "afternoon"
+    },
+    {
+     "fr": "tous les jours",
+     "en": "every day"
+    },
+    {
+     "fr": "d'habitude",
+     "en": "usually"
+    }
+   ],
+   "mission": "Heavy drill day: clear your flashcard queue, run a conjugation sprint, and do a listening drill. Short lesson, long practice."
+  },
+  {
+   "week": 5,
+   "month": 2,
+   "cefr": "A1",
+   "theme": "Daily routine & time",
+   "day": 29,
+   "id": "w05d5",
+   "title": "My day, hour by hour — Scenario day",
+   "kind": "scenario",
+   "phrases": [
+    {
+     "fr": "Je me lève tôt, vers six heures.",
+     "en": "I get up early, around six."
+    },
+    {
+     "fr": "D'habitude, je commence à neuf heures.",
+     "en": "Usually I start at nine."
+    },
+    {
+     "fr": "Il est quelle heure ?",
+     "en": "What time is it?"
+    },
+    {
+     "fr": "On se retrouve à midi ?",
+     "en": "Shall we meet at noon?"
+    },
+    {
+     "fr": "Je suis en retard, désolé !",
+     "en": "I'm late, sorry!"
+    },
+    {
+     "fr": "J'ai une réunion à quatorze heures.",
+     "en": "I have a meeting at 2 pm."
+    },
+    {
+     "fr": "Après le travail, je fais du sport.",
+     "en": "After work, I exercise."
+    }
+   ],
+   "scenario_hint": "In Talk, describe your entire day from waking to sleeping, then ask your partner about theirs and react to the differences.",
+   "mission": "In Talk, describe your entire day from waking to sleeping, then ask your partner about theirs and react to the differences."
+  },
+  {
+   "week": 5,
+   "month": 2,
+   "cefr": "A1",
+   "theme": "Daily routine & time",
+   "day": 30,
+   "id": "w05d6",
+   "title": "My day, hour by hour — Weekly review",
+   "kind": "review",
+   "vocab": [
+    {
+     "fr": "se lever",
+     "en": "to get up"
+    },
+    {
+     "fr": "se doucher",
+     "en": "to shower"
+    },
+    {
+     "fr": "le petit-déjeuner",
+     "en": "breakfast"
+    },
+    {
+     "fr": "commencer",
+     "en": "to start"
+    },
+    {
+     "fr": "finir",
+     "en": "to finish"
+    },
+    {
+     "fr": "déjeuner",
+     "en": "to have lunch"
+    },
+    {
+     "fr": "dîner",
+     "en": "to have dinner"
+    },
+    {
+     "fr": "rentrer",
+     "en": "to go/come home"
+    },
+    {
+     "fr": "se coucher",
+     "en": "to go to bed"
+    },
+    {
+     "fr": "tôt / tard",
+     "en": "early / late"
+    },
+    {
+     "fr": "le matin / le soir",
+     "en": "morning / evening"
+    },
+    {
+     "fr": "l'après-midi",
+     "en": "afternoon"
+    },
+    {
+     "fr": "tous les jours",
+     "en": "every day"
+    },
+    {
+     "fr": "d'habitude",
+     "en": "usually"
+    }
+   ],
+   "phrases": [
+    {
+     "fr": "Je me lève tôt, vers six heures.",
+     "en": "I get up early, around six."
+    },
+    {
+     "fr": "D'habitude, je commence à neuf heures.",
+     "en": "Usually I start at nine."
+    },
+    {
+     "fr": "Il est quelle heure ?",
+     "en": "What time is it?"
+    },
+    {
+     "fr": "On se retrouve à midi ?",
+     "en": "Shall we meet at noon?"
+    },
+    {
+     "fr": "Je suis en retard, désolé !",
+     "en": "I'm late, sorry!"
+    },
+    {
+     "fr": "J'ai une réunion à quatorze heures.",
+     "en": "I have a meeting at 2 pm."
+    },
+    {
+     "fr": "Après le travail, je fais du sport.",
+     "en": "After work, I exercise."
+    }
+   ],
+   "dialogue": {
+    "title": "Comparing daily routines",
+    "lines": [
+     {
+      "who": "Hugo",
+      "fr": "Tu te lèves à quelle heure, toi, d'habitude ?",
+      "en": "What time do you usually get up?"
+     },
+     {
+      "who": "Anthony",
+      "fr": "Vers six heures. Je fais du sport avant le travail.",
+      "en": "Around six. I exercise before work."
+     },
+     {
+      "who": "Hugo",
+      "fr": "Sérieux ? Moi, je me lève à huit heures moins le quart.",
+      "en": "Seriously? Me, I get up at quarter to eight."
+     },
+     {
+      "who": "Anthony",
+      "fr": "Et tu commences à quelle heure ?",
+      "en": "And what time do you start?"
+     },
+     {
+      "who": "Hugo",
+      "fr": "À neuf heures et demie. Mais je finis tard, vers dix-neuf heures.",
+      "en": "At nine thirty. But I finish late, around 7 pm."
+     },
+     {
+      "who": "Anthony",
+      "fr": "Ah oui, c'est long ! Moi, je dîne à vingt heures.",
+      "en": "Oh yes, that's long! I have dinner at 8 pm."
+     },
+     {
+      "who": "Hugo",
+      "fr": "Vingt heures ? T'es déjà à moitié français !",
+      "en": "8 pm? You're already half French!"
+     },
+     {
+      "who": "Anthony",
+      "fr": "Ha ! Petit à petit !",
+      "en": "Ha! Little by little!"
+     }
+    ]
+   },
+   "culture": "French dinner is late by many standards — 7:30 to 9 pm — and eating in front of a screen alone is rare; the table is a social event, even on weeknights.",
+   "mission": "Review week: re-listen to the dialogue, clear your flashcards, then do a free Talk session using this week's theme. Read the culture note — it's your mingle fuel."
+  },
+  {
+   "week": 6,
+   "month": 2,
+   "cefr": "A1",
+   "theme": "Family & describing people",
+   "day": 31,
+   "id": "w06d1",
+   "title": "The people in your life — New ground I",
+   "kind": "new",
+   "grammar": {
+    "title": "Possessives (mon/ma/mes) + adjective agreement",
+    "explain": "Possessives match the NOUN's gender, not yours: 'mon frère' (my brother), 'ma sœur' (my sister), 'mes parents'. Adjectives agree too: 'il est grand', 'elle est grande' — often you HEAR the difference (grand ends silent, grande sounds the D). Most adjectives go after the noun ('une voiture rouge'), but a small band of common ones go before: beau, petit, grand, bon, jeune, vieux.",
+    "examples": [
+     {
+      "fr": "Ma sœur est plus jeune que moi.",
+      "en": "My sister is younger than me."
+     },
+     {
+      "fr": "Mon collègue est très sympa.",
+      "en": "My colleague is very nice."
+     },
+     {
+      "fr": "Elle est intelligente et drôle.",
+      "en": "She's smart and funny."
+     },
+     {
+      "fr": "C'est un bon restaurant.",
+      "en": "It's a good restaurant."
+     },
+     {
+      "fr": "Mes parents habitent en Inde.",
+      "en": "My parents live in India."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "la famille",
+     "en": "family"
+    },
+    {
+     "fr": "le père / la mère",
+     "en": "father / mother"
+    },
+    {
+     "fr": "le frère / la sœur",
+     "en": "brother / sister"
+    },
+    {
+     "fr": "le mari / la femme",
+     "en": "husband / wife"
+    },
+    {
+     "fr": "le fils / la fille",
+     "en": "son / daughter"
+    },
+    {
+     "fr": "les enfants",
+     "en": "children"
+    },
+    {
+     "fr": "un ami / une amie",
+     "en": "friend (m/f)"
+    }
+   ],
+   "mission": "Read the grammar point aloud, listen to every example, then add today's vocab to your flashcards. Say each word out loud 3 times."
+  },
+  {
+   "week": 6,
+   "month": 2,
+   "cefr": "A1",
+   "theme": "Family & describing people",
+   "day": 32,
+   "id": "w06d2",
+   "title": "The people in your life — New ground II",
+   "kind": "new",
+   "vocab": [
+    {
+     "fr": "sympa",
+     "en": "nice, friendly (spoken)"
+    },
+    {
+     "fr": "drôle",
+     "en": "funny"
+    },
+    {
+     "fr": "grand(e) / petit(e)",
+     "en": "tall / short"
+    },
+    {
+     "fr": "jeune / âgé(e)",
+     "en": "young / old(er)"
+    },
+    {
+     "fr": "marié(e) / célibataire",
+     "en": "married / single"
+    },
+    {
+     "fr": "les cheveux / les yeux",
+     "en": "hair / eyes"
+    },
+    {
+     "fr": "il/elle ressemble à",
+     "en": "he/she looks like"
+    }
+   ],
+   "phrases": [
+    {
+     "fr": "T'as des frères et sœurs ?",
+     "en": "Do you have brothers and sisters? (spoken)"
+    },
+    {
+     "fr": "On est quatre dans ma famille.",
+     "en": "There are four of us in my family."
+    },
+    {
+     "fr": "Il est comment, ton frère ?",
+     "en": "What's your brother like?"
+    },
+    {
+     "fr": "Elle est super sympa.",
+     "en": "She's really nice."
+    },
+    {
+     "fr": "Je te montre une photo ?",
+     "en": "Shall I show you a photo?"
+    },
+    {
+     "fr": "Vous êtes marié ?",
+     "en": "Are you married?"
+    },
+    {
+     "fr": "Mes parents me manquent.",
+     "en": "I miss my parents. (lit. 'my parents are missing to me')"
+    }
+   ],
+   "mission": "Learn today's vocab, then the phrases — these are chunks to memorize whole. Listen and repeat each phrase until it flows."
+  },
+  {
+   "week": 6,
+   "month": 2,
+   "cefr": "A1",
+   "theme": "Family & describing people",
+   "day": 33,
+   "id": "w06d3",
+   "title": "The people in your life — Dialogue day",
+   "kind": "dialogue",
+   "dialogue": {
+    "title": "Photos at coffee break",
+    "lines": [
+     {
+      "who": "Chloé",
+      "fr": "C'est qui sur la photo ? Ta famille ?",
+      "en": "Who's in the photo? Your family?"
+     },
+     {
+      "who": "Anthony",
+      "fr": "Oui ! Là, c'est ma mère, et là, mon petit frère.",
+      "en": "Yes! That's my mother, and there, my little brother."
+     },
+     {
+      "who": "Chloé",
+      "fr": "Il te ressemble ! Il est plus jeune que toi ?",
+      "en": "He looks like you! Is he younger than you?"
+     },
+     {
+      "who": "Anthony",
+      "fr": "Oui, de cinq ans. Il est très drôle.",
+      "en": "Yes, by five years. He's very funny."
+     },
+     {
+      "who": "Chloé",
+      "fr": "Et ils habitent où ?",
+      "en": "And where do they live?"
+     },
+     {
+      "who": "Anthony",
+      "fr": "En Inde, à Chennai. Ils me manquent un peu.",
+      "en": "In India, in Chennai. I miss them a bit."
+     },
+     {
+      "who": "Chloé",
+      "fr": "J'imagine... Et toi, t'es marié ?",
+      "en": "I can imagine... And you, are you married?"
+     },
+     {
+      "who": "Anthony",
+      "fr": "Ah, ça, c'est une longue histoire !",
+      "en": "Ah, that's a long story!"
+     }
+    ]
+   },
+   "mission": "Listen to the full dialogue twice. Then SHADOW it: play each line and speak along, copying the rhythm. Finish by recording the longest line in the Pronunciation Studio."
+  },
+  {
+   "week": 6,
+   "month": 2,
+   "cefr": "A1",
+   "theme": "Family & describing people",
+   "day": 34,
+   "id": "w06d4",
+   "title": "The people in your life — Drill day",
+   "kind": "drill",
+   "grammar": {
+    "title": "Possessives (mon/ma/mes) + adjective agreement",
+    "explain": "Possessives match the NOUN's gender, not yours: 'mon frère' (my brother), 'ma sœur' (my sister), 'mes parents'. Adjectives agree too: 'il est grand', 'elle est grande' — often you HEAR the difference (grand ends silent, grande sounds the D). Most adjectives go after the noun ('une voiture rouge'), but a small band of common ones go before: beau, petit, grand, bon, jeune, vieux.",
+    "examples": [
+     {
+      "fr": "Ma sœur est plus jeune que moi.",
+      "en": "My sister is younger than me."
+     },
+     {
+      "fr": "Mon collègue est très sympa.",
+      "en": "My colleague is very nice."
+     },
+     {
+      "fr": "Elle est intelligente et drôle.",
+      "en": "She's smart and funny."
+     },
+     {
+      "fr": "C'est un bon restaurant.",
+      "en": "It's a good restaurant."
+     },
+     {
+      "fr": "Mes parents habitent en Inde.",
+      "en": "My parents live in India."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "la famille",
+     "en": "family"
+    },
+    {
+     "fr": "le père / la mère",
+     "en": "father / mother"
+    },
+    {
+     "fr": "le frère / la sœur",
+     "en": "brother / sister"
+    },
+    {
+     "fr": "le mari / la femme",
+     "en": "husband / wife"
+    },
+    {
+     "fr": "le fils / la fille",
+     "en": "son / daughter"
+    },
+    {
+     "fr": "les enfants",
+     "en": "children"
+    },
+    {
+     "fr": "un ami / une amie",
+     "en": "friend (m/f)"
+    },
+    {
+     "fr": "sympa",
+     "en": "nice, friendly (spoken)"
+    },
+    {
+     "fr": "drôle",
+     "en": "funny"
+    },
+    {
+     "fr": "grand(e) / petit(e)",
+     "en": "tall / short"
+    },
+    {
+     "fr": "jeune / âgé(e)",
+     "en": "young / old(er)"
+    },
+    {
+     "fr": "marié(e) / célibataire",
+     "en": "married / single"
+    },
+    {
+     "fr": "les cheveux / les yeux",
+     "en": "hair / eyes"
+    },
+    {
+     "fr": "il/elle ressemble à",
+     "en": "he/she looks like"
+    }
+   ],
+   "mission": "Heavy drill day: clear your flashcard queue, run a conjugation sprint, and do a listening drill. Short lesson, long practice."
+  },
+  {
+   "week": 6,
+   "month": 2,
+   "cefr": "A1",
+   "theme": "Family & describing people",
+   "day": 35,
+   "id": "w06d5",
+   "title": "The people in your life — Scenario day",
+   "kind": "scenario",
+   "phrases": [
+    {
+     "fr": "T'as des frères et sœurs ?",
+     "en": "Do you have brothers and sisters? (spoken)"
+    },
+    {
+     "fr": "On est quatre dans ma famille.",
+     "en": "There are four of us in my family."
+    },
+    {
+     "fr": "Il est comment, ton frère ?",
+     "en": "What's your brother like?"
+    },
+    {
+     "fr": "Elle est super sympa.",
+     "en": "She's really nice."
+    },
+    {
+     "fr": "Je te montre une photo ?",
+     "en": "Shall I show you a photo?"
+    },
+    {
+     "fr": "Vous êtes marié ?",
+     "en": "Are you married?"
+    },
+    {
+     "fr": "Mes parents me manquent.",
+     "en": "I miss my parents. (lit. 'my parents are missing to me')"
+    }
+   ],
+   "scenario_hint": "In Talk, describe three people you love — appearance, personality, what they do — and answer follow-up questions about them.",
+   "mission": "In Talk, describe three people you love — appearance, personality, what they do — and answer follow-up questions about them."
+  },
+  {
+   "week": 6,
+   "month": 2,
+   "cefr": "A1",
+   "theme": "Family & describing people",
+   "day": 36,
+   "id": "w06d6",
+   "title": "The people in your life — Weekly review",
+   "kind": "review",
+   "vocab": [
+    {
+     "fr": "la famille",
+     "en": "family"
+    },
+    {
+     "fr": "le père / la mère",
+     "en": "father / mother"
+    },
+    {
+     "fr": "le frère / la sœur",
+     "en": "brother / sister"
+    },
+    {
+     "fr": "le mari / la femme",
+     "en": "husband / wife"
+    },
+    {
+     "fr": "le fils / la fille",
+     "en": "son / daughter"
+    },
+    {
+     "fr": "les enfants",
+     "en": "children"
+    },
+    {
+     "fr": "un ami / une amie",
+     "en": "friend (m/f)"
+    },
+    {
+     "fr": "sympa",
+     "en": "nice, friendly (spoken)"
+    },
+    {
+     "fr": "drôle",
+     "en": "funny"
+    },
+    {
+     "fr": "grand(e) / petit(e)",
+     "en": "tall / short"
+    },
+    {
+     "fr": "jeune / âgé(e)",
+     "en": "young / old(er)"
+    },
+    {
+     "fr": "marié(e) / célibataire",
+     "en": "married / single"
+    },
+    {
+     "fr": "les cheveux / les yeux",
+     "en": "hair / eyes"
+    },
+    {
+     "fr": "il/elle ressemble à",
+     "en": "he/she looks like"
+    }
+   ],
+   "phrases": [
+    {
+     "fr": "T'as des frères et sœurs ?",
+     "en": "Do you have brothers and sisters? (spoken)"
+    },
+    {
+     "fr": "On est quatre dans ma famille.",
+     "en": "There are four of us in my family."
+    },
+    {
+     "fr": "Il est comment, ton frère ?",
+     "en": "What's your brother like?"
+    },
+    {
+     "fr": "Elle est super sympa.",
+     "en": "She's really nice."
+    },
+    {
+     "fr": "Je te montre une photo ?",
+     "en": "Shall I show you a photo?"
+    },
+    {
+     "fr": "Vous êtes marié ?",
+     "en": "Are you married?"
+    },
+    {
+     "fr": "Mes parents me manquent.",
+     "en": "I miss my parents. (lit. 'my parents are missing to me')"
+    }
+   ],
+   "dialogue": {
+    "title": "Photos at coffee break",
+    "lines": [
+     {
+      "who": "Chloé",
+      "fr": "C'est qui sur la photo ? Ta famille ?",
+      "en": "Who's in the photo? Your family?"
+     },
+     {
+      "who": "Anthony",
+      "fr": "Oui ! Là, c'est ma mère, et là, mon petit frère.",
+      "en": "Yes! That's my mother, and there, my little brother."
+     },
+     {
+      "who": "Chloé",
+      "fr": "Il te ressemble ! Il est plus jeune que toi ?",
+      "en": "He looks like you! Is he younger than you?"
+     },
+     {
+      "who": "Anthony",
+      "fr": "Oui, de cinq ans. Il est très drôle.",
+      "en": "Yes, by five years. He's very funny."
+     },
+     {
+      "who": "Chloé",
+      "fr": "Et ils habitent où ?",
+      "en": "And where do they live?"
+     },
+     {
+      "who": "Anthony",
+      "fr": "En Inde, à Chennai. Ils me manquent un peu.",
+      "en": "In India, in Chennai. I miss them a bit."
+     },
+     {
+      "who": "Chloé",
+      "fr": "J'imagine... Et toi, t'es marié ?",
+      "en": "I can imagine... And you, are you married?"
+     },
+     {
+      "who": "Anthony",
+      "fr": "Ah, ça, c'est une longue histoire !",
+      "en": "Ah, that's a long story!"
+     }
+    ]
+   },
+   "culture": "French small talk avoids salary and religion but family, food and holidays are warm, safe territory. 'Tu' arrives fast among same-age colleagues — if someone your age says 'on se tutoie ?', say yes happily.",
+   "mission": "Review week: re-listen to the dialogue, clear your flashcards, then do a free Talk session using this week's theme. Read the culture note — it's your mingle fuel."
+  },
+  {
+   "week": 7,
+   "month": 2,
+   "cefr": "A1",
+   "theme": "Shopping & money",
+   "day": 37,
+   "id": "w07d1",
+   "title": "Buying things without pointing — New ground I",
+   "kind": "new",
+   "grammar": {
+    "title": "Faire, prendre, vouloir, pouvoir — the power four",
+    "explain": "Four irregular verbs unlock hundreds of sentences. 'Faire' (to do/make) is everywhere: 'faire les courses' (grocery shopping), 'ça fait combien ?' (how much is that?). 'Prendre' (to take/have): 'je prends ça'. 'Vouloir' (to want) and 'pouvoir' (can) give polite requests: 'je peux essayer ?' (can I try?). Learn them as spoken chunks, not conjugation tables.",
+    "examples": [
+     {
+      "fr": "Ça fait combien ?",
+      "en": "How much does that come to?"
+     },
+     {
+      "fr": "Je peux essayer, s'il vous plaît ?",
+      "en": "Can I try it on, please?"
+     },
+     {
+      "fr": "Je veux bien un sac.",
+      "en": "I'll gladly take a bag."
+     },
+     {
+      "fr": "On fait les courses ce soir ?",
+      "en": "Shall we do groceries tonight?"
+     },
+     {
+      "fr": "Vous prenez la carte ?",
+      "en": "Do you take card?"
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "les courses",
+     "en": "groceries / shopping"
+    },
+    {
+     "fr": "le marché",
+     "en": "the (open-air) market"
+    },
+    {
+     "fr": "acheter",
+     "en": "to buy"
+    },
+    {
+     "fr": "payer",
+     "en": "to pay"
+    },
+    {
+     "fr": "coûter",
+     "en": "to cost"
+    },
+    {
+     "fr": "cher / pas cher",
+     "en": "expensive / cheap"
+    },
+    {
+     "fr": "le prix",
+     "en": "price"
+    }
+   ],
+   "mission": "Read the grammar point aloud, listen to every example, then add today's vocab to your flashcards. Say each word out loud 3 times."
+  },
+  {
+   "week": 7,
+   "month": 2,
+   "cefr": "A1",
+   "theme": "Shopping & money",
+   "day": 38,
+   "id": "w07d2",
+   "title": "Buying things without pointing — New ground II",
+   "kind": "new",
+   "vocab": [
+    {
+     "fr": "en espèces / par carte",
+     "en": "in cash / by card"
+    },
+    {
+     "fr": "un kilo de / une barquette de",
+     "en": "a kilo of / a tub of"
+    },
+    {
+     "fr": "la taille",
+     "en": "size (clothes)"
+    },
+    {
+     "fr": "essayer",
+     "en": "to try (on)"
+    },
+    {
+     "fr": "trop grand / trop petit",
+     "en": "too big / too small"
+    },
+    {
+     "fr": "les soldes",
+     "en": "the sales"
+    },
+    {
+     "fr": "un sac",
+     "en": "a bag"
+    }
+   ],
+   "phrases": [
+    {
+     "fr": "C'est combien, les tomates ?",
+     "en": "How much are the tomatoes?"
+    },
+    {
+     "fr": "Je vais prendre un kilo, s'il vous plaît.",
+     "en": "I'll take a kilo, please."
+    },
+    {
+     "fr": "C'est un peu cher, non ?",
+     "en": "It's a bit expensive, isn't it?"
+    },
+    {
+     "fr": "Vous avez ça en plus grand ?",
+     "en": "Do you have this in a bigger size?"
+    },
+    {
+     "fr": "Je peux payer par carte ?",
+     "en": "Can I pay by card?"
+    },
+    {
+     "fr": "Je regarde juste, merci.",
+     "en": "I'm just looking, thanks."
+    },
+    {
+     "fr": "Gardez la monnaie.",
+     "en": "Keep the change."
+    }
+   ],
+   "mission": "Learn today's vocab, then the phrases — these are chunks to memorize whole. Listen and repeat each phrase until it flows."
+  },
+  {
+   "week": 7,
+   "month": 2,
+   "cefr": "A1",
+   "theme": "Shopping & money",
+   "day": 39,
+   "id": "w07d3",
+   "title": "Buying things without pointing — Dialogue day",
+   "kind": "dialogue",
+   "dialogue": {
+    "title": "Sunday market",
+    "lines": [
+     {
+      "who": "Marchand",
+      "fr": "Allez-y, goûtez ! Elles sont bonnes, mes fraises !",
+      "en": "Go on, taste! My strawberries are good!"
+     },
+     {
+      "who": "Anthony",
+      "fr": "Mmm, délicieuses ! C'est combien, la barquette ?",
+      "en": "Mmm, delicious! How much is the tub?"
+     },
+     {
+      "who": "Marchand",
+      "fr": "Trois cinquante. Deux pour six euros !",
+      "en": "Three fifty. Two for six euros!"
+     },
+     {
+      "who": "Anthony",
+      "fr": "Allez, je prends deux barquettes.",
+      "en": "Alright, I'll take two tubs."
+     },
+     {
+      "who": "Marchand",
+      "fr": "Et avec ça ? J'ai du bon fromage de chèvre.",
+      "en": "Anything else? I've got good goat cheese."
+     },
+     {
+      "who": "Anthony",
+      "fr": "Pourquoi pas ! Un petit, s'il vous plaît. Ça fait combien en tout ?",
+      "en": "Why not! A small one, please. How much all together?"
+     },
+     {
+      "who": "Marchand",
+      "fr": "Dix euros tout rond. Vous payez comment ?",
+      "en": "Ten euros even. How are you paying?"
+     },
+     {
+      "who": "Anthony",
+      "fr": "En espèces. Voilà. Merci, bonne journée !",
+      "en": "In cash. Here you go. Thanks, have a good day!"
+     }
+    ]
+   },
+   "mission": "Listen to the full dialogue twice. Then SHADOW it: play each line and speak along, copying the rhythm. Finish by recording the longest line in the Pronunciation Studio."
+  },
+  {
+   "week": 7,
+   "month": 2,
+   "cefr": "A1",
+   "theme": "Shopping & money",
+   "day": 40,
+   "id": "w07d4",
+   "title": "Buying things without pointing — Drill day",
+   "kind": "drill",
+   "grammar": {
+    "title": "Faire, prendre, vouloir, pouvoir — the power four",
+    "explain": "Four irregular verbs unlock hundreds of sentences. 'Faire' (to do/make) is everywhere: 'faire les courses' (grocery shopping), 'ça fait combien ?' (how much is that?). 'Prendre' (to take/have): 'je prends ça'. 'Vouloir' (to want) and 'pouvoir' (can) give polite requests: 'je peux essayer ?' (can I try?). Learn them as spoken chunks, not conjugation tables.",
+    "examples": [
+     {
+      "fr": "Ça fait combien ?",
+      "en": "How much does that come to?"
+     },
+     {
+      "fr": "Je peux essayer, s'il vous plaît ?",
+      "en": "Can I try it on, please?"
+     },
+     {
+      "fr": "Je veux bien un sac.",
+      "en": "I'll gladly take a bag."
+     },
+     {
+      "fr": "On fait les courses ce soir ?",
+      "en": "Shall we do groceries tonight?"
+     },
+     {
+      "fr": "Vous prenez la carte ?",
+      "en": "Do you take card?"
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "les courses",
+     "en": "groceries / shopping"
+    },
+    {
+     "fr": "le marché",
+     "en": "the (open-air) market"
+    },
+    {
+     "fr": "acheter",
+     "en": "to buy"
+    },
+    {
+     "fr": "payer",
+     "en": "to pay"
+    },
+    {
+     "fr": "coûter",
+     "en": "to cost"
+    },
+    {
+     "fr": "cher / pas cher",
+     "en": "expensive / cheap"
+    },
+    {
+     "fr": "le prix",
+     "en": "price"
+    },
+    {
+     "fr": "en espèces / par carte",
+     "en": "in cash / by card"
+    },
+    {
+     "fr": "un kilo de / une barquette de",
+     "en": "a kilo of / a tub of"
+    },
+    {
+     "fr": "la taille",
+     "en": "size (clothes)"
+    },
+    {
+     "fr": "essayer",
+     "en": "to try (on)"
+    },
+    {
+     "fr": "trop grand / trop petit",
+     "en": "too big / too small"
+    },
+    {
+     "fr": "les soldes",
+     "en": "the sales"
+    },
+    {
+     "fr": "un sac",
+     "en": "a bag"
+    }
+   ],
+   "mission": "Heavy drill day: clear your flashcard queue, run a conjugation sprint, and do a listening drill. Short lesson, long practice."
+  },
+  {
+   "week": 7,
+   "month": 2,
+   "cefr": "A1",
+   "theme": "Shopping & money",
+   "day": 41,
+   "id": "w07d5",
+   "title": "Buying things without pointing — Scenario day",
+   "kind": "scenario",
+   "phrases": [
+    {
+     "fr": "C'est combien, les tomates ?",
+     "en": "How much are the tomatoes?"
+    },
+    {
+     "fr": "Je vais prendre un kilo, s'il vous plaît.",
+     "en": "I'll take a kilo, please."
+    },
+    {
+     "fr": "C'est un peu cher, non ?",
+     "en": "It's a bit expensive, isn't it?"
+    },
+    {
+     "fr": "Vous avez ça en plus grand ?",
+     "en": "Do you have this in a bigger size?"
+    },
+    {
+     "fr": "Je peux payer par carte ?",
+     "en": "Can I pay by card?"
+    },
+    {
+     "fr": "Je regarde juste, merci.",
+     "en": "I'm just looking, thanks."
+    },
+    {
+     "fr": "Gardez la monnaie.",
+     "en": "Keep the change."
+    }
+   ],
+   "scenario_hint": "In Talk, do a market scenario: ask prices, taste something, get talked into buying more than planned, and close politely.",
+   "mission": "In Talk, do a market scenario: ask prices, taste something, get talked into buying more than planned, and close politely."
+  },
+  {
+   "week": 7,
+   "month": 2,
+   "cefr": "A1",
+   "theme": "Shopping & money",
+   "day": 42,
+   "id": "w07d6",
+   "title": "Buying things without pointing — Weekly review",
+   "kind": "review",
+   "vocab": [
+    {
+     "fr": "les courses",
+     "en": "groceries / shopping"
+    },
+    {
+     "fr": "le marché",
+     "en": "the (open-air) market"
+    },
+    {
+     "fr": "acheter",
+     "en": "to buy"
+    },
+    {
+     "fr": "payer",
+     "en": "to pay"
+    },
+    {
+     "fr": "coûter",
+     "en": "to cost"
+    },
+    {
+     "fr": "cher / pas cher",
+     "en": "expensive / cheap"
+    },
+    {
+     "fr": "le prix",
+     "en": "price"
+    },
+    {
+     "fr": "en espèces / par carte",
+     "en": "in cash / by card"
+    },
+    {
+     "fr": "un kilo de / une barquette de",
+     "en": "a kilo of / a tub of"
+    },
+    {
+     "fr": "la taille",
+     "en": "size (clothes)"
+    },
+    {
+     "fr": "essayer",
+     "en": "to try (on)"
+    },
+    {
+     "fr": "trop grand / trop petit",
+     "en": "too big / too small"
+    },
+    {
+     "fr": "les soldes",
+     "en": "the sales"
+    },
+    {
+     "fr": "un sac",
+     "en": "a bag"
+    }
+   ],
+   "phrases": [
+    {
+     "fr": "C'est combien, les tomates ?",
+     "en": "How much are the tomatoes?"
+    },
+    {
+     "fr": "Je vais prendre un kilo, s'il vous plaît.",
+     "en": "I'll take a kilo, please."
+    },
+    {
+     "fr": "C'est un peu cher, non ?",
+     "en": "It's a bit expensive, isn't it?"
+    },
+    {
+     "fr": "Vous avez ça en plus grand ?",
+     "en": "Do you have this in a bigger size?"
+    },
+    {
+     "fr": "Je peux payer par carte ?",
+     "en": "Can I pay by card?"
+    },
+    {
+     "fr": "Je regarde juste, merci.",
+     "en": "I'm just looking, thanks."
+    },
+    {
+     "fr": "Gardez la monnaie.",
+     "en": "Keep the change."
+    }
+   ],
+   "dialogue": {
+    "title": "Sunday market",
+    "lines": [
+     {
+      "who": "Marchand",
+      "fr": "Allez-y, goûtez ! Elles sont bonnes, mes fraises !",
+      "en": "Go on, taste! My strawberries are good!"
+     },
+     {
+      "who": "Anthony",
+      "fr": "Mmm, délicieuses ! C'est combien, la barquette ?",
+      "en": "Mmm, delicious! How much is the tub?"
+     },
+     {
+      "who": "Marchand",
+      "fr": "Trois cinquante. Deux pour six euros !",
+      "en": "Three fifty. Two for six euros!"
+     },
+     {
+      "who": "Anthony",
+      "fr": "Allez, je prends deux barquettes.",
+      "en": "Alright, I'll take two tubs."
+     },
+     {
+      "who": "Marchand",
+      "fr": "Et avec ça ? J'ai du bon fromage de chèvre.",
+      "en": "Anything else? I've got good goat cheese."
+     },
+     {
+      "who": "Anthony",
+      "fr": "Pourquoi pas ! Un petit, s'il vous plaît. Ça fait combien en tout ?",
+      "en": "Why not! A small one, please. How much all together?"
+     },
+     {
+      "who": "Marchand",
+      "fr": "Dix euros tout rond. Vous payez comment ?",
+      "en": "Ten euros even. How are you paying?"
+     },
+     {
+      "who": "Anthony",
+      "fr": "En espèces. Voilà. Merci, bonne journée !",
+      "en": "In cash. Here you go. Thanks, have a good day!"
+     }
+    ]
+   },
+   "culture": "The weekly open-air market is where French life happens — vendors offer tastes, expect a little chat, and 'Et avec ça ?' (anything else?) is the classic refrain. Cards are accepted almost everywhere now, but tiny market stalls may still prefer cash.",
+   "mission": "Review week: re-listen to the dialogue, clear your flashcards, then do a free Talk session using this week's theme. Read the culture note — it's your mingle fuel."
+  },
+  {
+   "week": 8,
+   "month": 2,
+   "cefr": "A1",
+   "theme": "Weather, hobbies & the weekend",
+   "day": 43,
+   "id": "w08d1",
+   "title": "What do you do for fun? — New ground I",
+   "kind": "new",
+   "grammar": {
+    "title": "Jouer à/de, faire de + weather expressions",
+    "explain": "Hobbies use three patterns: 'jouer à' for games and team sports ('jouer au foot'), 'jouer de' for instruments ('jouer de la guitare'), and 'faire de' for activities ('faire du vélo, faire de la natation'). Weather runs on 'il fait': 'il fait beau/chaud/froid', plus 'il pleut' (it's raining). These are high-frequency small-talk fuel — the French DO talk about the weather.",
+    "examples": [
+     {
+      "fr": "Je fais du vélo le week-end.",
+      "en": "I cycle on weekends."
+     },
+     {
+      "fr": "Tu joues au foot ?",
+      "en": "Do you play football?"
+     },
+     {
+      "fr": "Il fait super beau aujourd'hui !",
+      "en": "The weather's gorgeous today!"
+     },
+     {
+      "fr": "Il pleut encore...",
+      "en": "It's raining again..."
+     },
+     {
+      "fr": "Qu'est-ce que tu fais ce week-end ?",
+      "en": "What are you doing this weekend?"
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "le week-end",
+     "en": "the weekend"
+    },
+    {
+     "fr": "le sport",
+     "en": "sport"
+    },
+    {
+     "fr": "le foot",
+     "en": "football (soccer)"
+    },
+    {
+     "fr": "la natation",
+     "en": "swimming"
+    },
+    {
+     "fr": "le vélo",
+     "en": "bike / cycling"
+    },
+    {
+     "fr": "la randonnée",
+     "en": "hiking"
+    },
+    {
+     "fr": "lire / la lecture",
+     "en": "to read / reading"
+    }
+   ],
+   "mission": "Read the grammar point aloud, listen to every example, then add today's vocab to your flashcards. Say each word out loud 3 times."
+  },
+  {
+   "week": 8,
+   "month": 2,
+   "cefr": "A1",
+   "theme": "Weather, hobbies & the weekend",
+   "day": 44,
+   "id": "w08d2",
+   "title": "What do you do for fun? — New ground II",
+   "kind": "new",
+   "vocab": [
+    {
+     "fr": "cuisiner",
+     "en": "to cook"
+    },
+    {
+     "fr": "voyager",
+     "en": "to travel"
+    },
+    {
+     "fr": "un film / une série",
+     "en": "a film / a series"
+    },
+    {
+     "fr": "il fait beau / mauvais",
+     "en": "the weather is nice / bad"
+    },
+    {
+     "fr": "il fait chaud / froid",
+     "en": "it's hot / cold"
+    },
+    {
+     "fr": "il pleut",
+     "en": "it's raining"
+    },
+    {
+     "fr": "sortir",
+     "en": "to go out"
+    }
+   ],
+   "phrases": [
+    {
+     "fr": "Qu'est-ce que tu fais de beau ce week-end ?",
+     "en": "What nice things are you up to this weekend?"
+    },
+    {
+     "fr": "J'adore cuisiner, surtout les plats épicés.",
+     "en": "I love cooking, especially spicy dishes."
+    },
+    {
+     "fr": "On va boire un verre ?",
+     "en": "Shall we go for a drink?"
+    },
+    {
+     "fr": "Ça te dit de sortir samedi ?",
+     "en": "Fancy going out on Saturday?"
+    },
+    {
+     "fr": "Il fait trop chaud pour courir.",
+     "en": "It's too hot to run."
+    },
+    {
+     "fr": "J'ai regardé une super série.",
+     "en": "I watched a great series."
+    },
+    {
+     "fr": "C'était génial !",
+     "en": "It was great!"
+    }
+   ],
+   "mission": "Learn today's vocab, then the phrases — these are chunks to memorize whole. Listen and repeat each phrase until it flows."
+  },
+  {
+   "week": 8,
+   "month": 2,
+   "cefr": "A1",
+   "theme": "Weather, hobbies & the weekend",
+   "day": 45,
+   "id": "w08d3",
+   "title": "What do you do for fun? — Dialogue day",
+   "kind": "dialogue",
+   "dialogue": {
+    "title": "Friday plans",
+    "lines": [
+     {
+      "who": "Nadia",
+      "fr": "Alors, qu'est-ce que tu fais de beau ce week-end ?",
+      "en": "So, what are you up to this weekend?"
+     },
+     {
+      "who": "Anthony",
+      "fr": "S'il fait beau, je fais une randonnée. Et toi ?",
+      "en": "If the weather's nice, I'm going hiking. And you?"
+     },
+     {
+      "who": "Nadia",
+      "fr": "Moi, foot avec les collègues samedi matin. Tu joues ?",
+      "en": "Me, football with colleagues Saturday morning. Do you play?"
+     },
+     {
+      "who": "Anthony",
+      "fr": "Un peu ! En Inde, je jouais au cricket, surtout.",
+      "en": "A little! In India I mostly played cricket."
+     },
+     {
+      "who": "Nadia",
+      "fr": "Au cricket ? Faut m'expliquer les règles un jour !",
+      "en": "Cricket? You'll have to explain the rules to me someday!"
+     },
+     {
+      "who": "Anthony",
+      "fr": "Ha ! Il faut du temps... et du thé.",
+      "en": "Ha! It takes time... and tea."
+     },
+     {
+      "who": "Nadia",
+      "fr": "Bon, viens samedi, on t'apprend le foot, nous.",
+      "en": "Well, come Saturday, we'll teach you football."
+     },
+     {
+      "who": "Anthony",
+      "fr": "Ça marche ! À samedi alors !",
+      "en": "Deal! See you Saturday then!"
+     }
+    ]
+   },
+   "mission": "Listen to the full dialogue twice. Then SHADOW it: play each line and speak along, copying the rhythm. Finish by recording the longest line in the Pronunciation Studio."
+  },
+  {
+   "week": 8,
+   "month": 2,
+   "cefr": "A1",
+   "theme": "Weather, hobbies & the weekend",
+   "day": 46,
+   "id": "w08d4",
+   "title": "What do you do for fun? — Drill day",
+   "kind": "drill",
+   "grammar": {
+    "title": "Jouer à/de, faire de + weather expressions",
+    "explain": "Hobbies use three patterns: 'jouer à' for games and team sports ('jouer au foot'), 'jouer de' for instruments ('jouer de la guitare'), and 'faire de' for activities ('faire du vélo, faire de la natation'). Weather runs on 'il fait': 'il fait beau/chaud/froid', plus 'il pleut' (it's raining). These are high-frequency small-talk fuel — the French DO talk about the weather.",
+    "examples": [
+     {
+      "fr": "Je fais du vélo le week-end.",
+      "en": "I cycle on weekends."
+     },
+     {
+      "fr": "Tu joues au foot ?",
+      "en": "Do you play football?"
+     },
+     {
+      "fr": "Il fait super beau aujourd'hui !",
+      "en": "The weather's gorgeous today!"
+     },
+     {
+      "fr": "Il pleut encore...",
+      "en": "It's raining again..."
+     },
+     {
+      "fr": "Qu'est-ce que tu fais ce week-end ?",
+      "en": "What are you doing this weekend?"
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "le week-end",
+     "en": "the weekend"
+    },
+    {
+     "fr": "le sport",
+     "en": "sport"
+    },
+    {
+     "fr": "le foot",
+     "en": "football (soccer)"
+    },
+    {
+     "fr": "la natation",
+     "en": "swimming"
+    },
+    {
+     "fr": "le vélo",
+     "en": "bike / cycling"
+    },
+    {
+     "fr": "la randonnée",
+     "en": "hiking"
+    },
+    {
+     "fr": "lire / la lecture",
+     "en": "to read / reading"
+    },
+    {
+     "fr": "cuisiner",
+     "en": "to cook"
+    },
+    {
+     "fr": "voyager",
+     "en": "to travel"
+    },
+    {
+     "fr": "un film / une série",
+     "en": "a film / a series"
+    },
+    {
+     "fr": "il fait beau / mauvais",
+     "en": "the weather is nice / bad"
+    },
+    {
+     "fr": "il fait chaud / froid",
+     "en": "it's hot / cold"
+    },
+    {
+     "fr": "il pleut",
+     "en": "it's raining"
+    },
+    {
+     "fr": "sortir",
+     "en": "to go out"
+    }
+   ],
+   "mission": "Heavy drill day: clear your flashcard queue, run a conjugation sprint, and do a listening drill. Short lesson, long practice."
+  },
+  {
+   "week": 8,
+   "month": 2,
+   "cefr": "A1",
+   "theme": "Weather, hobbies & the weekend",
+   "day": 47,
+   "id": "w08d5",
+   "title": "What do you do for fun? — Scenario day",
+   "kind": "scenario",
+   "phrases": [
+    {
+     "fr": "Qu'est-ce que tu fais de beau ce week-end ?",
+     "en": "What nice things are you up to this weekend?"
+    },
+    {
+     "fr": "J'adore cuisiner, surtout les plats épicés.",
+     "en": "I love cooking, especially spicy dishes."
+    },
+    {
+     "fr": "On va boire un verre ?",
+     "en": "Shall we go for a drink?"
+    },
+    {
+     "fr": "Ça te dit de sortir samedi ?",
+     "en": "Fancy going out on Saturday?"
+    },
+    {
+     "fr": "Il fait trop chaud pour courir.",
+     "en": "It's too hot to run."
+    },
+    {
+     "fr": "J'ai regardé une super série.",
+     "en": "I watched a great series."
+    },
+    {
+     "fr": "C'était génial !",
+     "en": "It was great!"
+    }
+   ],
+   "scenario_hint": "In Talk, chat about hobbies and make a concrete weekend plan with your partner: what, when, where, weather backup.",
+   "mission": "In Talk, chat about hobbies and make a concrete weekend plan with your partner: what, when, where, weather backup."
+  },
+  {
+   "week": 8,
+   "month": 2,
+   "cefr": "A1",
+   "theme": "Weather, hobbies & the weekend",
+   "day": 48,
+   "id": "w08d6",
+   "title": "What do you do for fun? — Weekly review",
+   "kind": "review",
+   "vocab": [
+    {
+     "fr": "le week-end",
+     "en": "the weekend"
+    },
+    {
+     "fr": "le sport",
+     "en": "sport"
+    },
+    {
+     "fr": "le foot",
+     "en": "football (soccer)"
+    },
+    {
+     "fr": "la natation",
+     "en": "swimming"
+    },
+    {
+     "fr": "le vélo",
+     "en": "bike / cycling"
+    },
+    {
+     "fr": "la randonnée",
+     "en": "hiking"
+    },
+    {
+     "fr": "lire / la lecture",
+     "en": "to read / reading"
+    },
+    {
+     "fr": "cuisiner",
+     "en": "to cook"
+    },
+    {
+     "fr": "voyager",
+     "en": "to travel"
+    },
+    {
+     "fr": "un film / une série",
+     "en": "a film / a series"
+    },
+    {
+     "fr": "il fait beau / mauvais",
+     "en": "the weather is nice / bad"
+    },
+    {
+     "fr": "il fait chaud / froid",
+     "en": "it's hot / cold"
+    },
+    {
+     "fr": "il pleut",
+     "en": "it's raining"
+    },
+    {
+     "fr": "sortir",
+     "en": "to go out"
+    }
+   ],
+   "phrases": [
+    {
+     "fr": "Qu'est-ce que tu fais de beau ce week-end ?",
+     "en": "What nice things are you up to this weekend?"
+    },
+    {
+     "fr": "J'adore cuisiner, surtout les plats épicés.",
+     "en": "I love cooking, especially spicy dishes."
+    },
+    {
+     "fr": "On va boire un verre ?",
+     "en": "Shall we go for a drink?"
+    },
+    {
+     "fr": "Ça te dit de sortir samedi ?",
+     "en": "Fancy going out on Saturday?"
+    },
+    {
+     "fr": "Il fait trop chaud pour courir.",
+     "en": "It's too hot to run."
+    },
+    {
+     "fr": "J'ai regardé une super série.",
+     "en": "I watched a great series."
+    },
+    {
+     "fr": "C'était génial !",
+     "en": "It was great!"
+    }
+   ],
+   "dialogue": {
+    "title": "Friday plans",
+    "lines": [
+     {
+      "who": "Nadia",
+      "fr": "Alors, qu'est-ce que tu fais de beau ce week-end ?",
+      "en": "So, what are you up to this weekend?"
+     },
+     {
+      "who": "Anthony",
+      "fr": "S'il fait beau, je fais une randonnée. Et toi ?",
+      "en": "If the weather's nice, I'm going hiking. And you?"
+     },
+     {
+      "who": "Nadia",
+      "fr": "Moi, foot avec les collègues samedi matin. Tu joues ?",
+      "en": "Me, football with colleagues Saturday morning. Do you play?"
+     },
+     {
+      "who": "Anthony",
+      "fr": "Un peu ! En Inde, je jouais au cricket, surtout.",
+      "en": "A little! In India I mostly played cricket."
+     },
+     {
+      "who": "Nadia",
+      "fr": "Au cricket ? Faut m'expliquer les règles un jour !",
+      "en": "Cricket? You'll have to explain the rules to me someday!"
+     },
+     {
+      "who": "Anthony",
+      "fr": "Ha ! Il faut du temps... et du thé.",
+      "en": "Ha! It takes time... and tea."
+     },
+     {
+      "who": "Nadia",
+      "fr": "Bon, viens samedi, on t'apprend le foot, nous.",
+      "en": "Well, come Saturday, we'll teach you football."
+     },
+     {
+      "who": "Anthony",
+      "fr": "Ça marche ! À samedi alors !",
+      "en": "Deal! See you Saturday then!"
+     }
+    ]
+   },
+   "culture": "The 'apéro' — pre-dinner drinks with snacks — is a French institution and the easiest 'yes' you can give a colleague. Accepting an apéro invitation does more for integration than perfect grammar ever will.",
+   "mission": "Review week: re-listen to the dialogue, clear your flashcards, then do a free Talk session using this week's theme. Read the culture note — it's your mingle fuel.",
+   "checkpoint": "Month 2 checkpoint: hold your first 10-minute FREE conversation (no scenario) — your routine, your family, your hobbies, your weekend plans."
+  }
+ ],
+ "themes": [
+  "Daily routine & time",
+  "Family & describing people",
+  "Shopping & money",
+  "Weather, hobbies & the weekend"
+ ]
+}

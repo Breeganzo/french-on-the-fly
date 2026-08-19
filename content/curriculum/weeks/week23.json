@@ -1,0 +1,58 @@
+{
+  "week": 23,
+  "month": 6,
+  "cefr": "B1",
+  "theme": "Humor & banter",
+  "title": "Second degré: cracking the French humor code",
+  "grammar": {
+    "title": "L'ironie à la française — antiphrase, exclamations et 'hein'",
+    "explain": "French humor runs on 'le second degré': saying the opposite of what you mean with a straight face, and trusting the listener to catch it. The main tool is the antiphrase — 'Bravo, c'est malin !' (well done, real smart) actually means someone messed up. Exclamative structures carry the irony: 'quel(le) + noun' ('quelle bonne idée...'), 'qu'est-ce que + clause' ('qu'est-ce qu'il fait beau !' said in the pouring rain), and the deadpan 'c'est ça, oui'. Intonation and a flat delivery do most of the work, so listen for tone, not just words. If someone takes your joke literally, you can rescue it with 'je déconne !' (I'm kidding).",
+    "examples": [
+      {"fr": "Bravo, c'est malin !", "en": "Well done, real smart! (ironic)"},
+      {"fr": "Quelle bonne idée... vraiment.", "en": "What a great idea... really. (ironic)"},
+      {"fr": "Qu'est-ce qu'il fait beau aujourd'hui !", "en": "What gorgeous weather today! (ironic if it's raining)"},
+      {"fr": "Non mais je rêve !", "en": "I can't believe this!"},
+      {"fr": "C'est ça, oui.", "en": "Yeah, right. (sarcastic)"}
+    ]
+  },
+  "vocab": [
+    {"fr": "une blague", "en": "a joke"},
+    {"fr": "l'humour (m)", "en": "humor"},
+    {"fr": "le second degré", "en": "irony, not-meant-literally humor"},
+    {"fr": "au premier degré", "en": "literally, at face value"},
+    {"fr": "une vanne", "en": "a jab, a quip (informal)"},
+    {"fr": "un jeu de mots", "en": "a pun, a play on words"},
+    {"fr": "un fou rire", "en": "a fit of laughter, the giggles"},
+    {"fr": "taquiner", "en": "to tease"},
+    {"fr": "charrier", "en": "to tease, to wind someone up (informal)"},
+    {"fr": "se moquer de", "en": "to make fun of"},
+    {"fr": "rigoler", "en": "to laugh, to joke around (informal)"},
+    {"fr": "marrant / marrante", "en": "funny (informal)"},
+    {"fr": "ironique", "en": "ironic"},
+    {"fr": "avoir le sens de l'humour", "en": "to have a sense of humor"}
+  ],
+  "phrases": [
+    {"fr": "C'est une blague ?", "en": "Are you kidding me?"},
+    {"fr": "Tu me charries, là ?", "en": "You're winding me up, right? (informal)"},
+    {"fr": "Je déconne !", "en": "I'm just kidding! (informal)"},
+    {"fr": "Elle est bonne, celle-là !", "en": "Good one!"},
+    {"fr": "C'est du second degré, hein.", "en": "That was irony, just so you know."},
+    {"fr": "Arrête, j'ai failli y croire !", "en": "Stop it, I almost fell for that!"},
+    {"fr": "On rigole, on rigole...", "en": "We laugh, but still... (half-serious)"}
+  ],
+  "dialogue": {
+    "title": "The beaver farm announcement",
+    "lines": [
+      {"who": "Karim", "fr": "Bon, Manon, j'ai un truc à t'annoncer. Je pars vivre au Canada.", "en": "So, Manon, I've got some news. I'm moving to Canada."},
+      {"who": "Manon", "fr": "Quoi ?! Mais... et ton boulot ? Et l'appart ?", "en": "What?! But... what about your job? And the apartment?"},
+      {"who": "Karim", "fr": "Bah j'ai tout plaqué. Je vais élever des castors.", "en": "Well, I quit everything. I'm gonna raise beavers."},
+      {"who": "Manon", "fr": "Des cast... Attends. Tu me charries, là ?", "en": "Bea... Wait. You're messing with me, aren't you?"},
+      {"who": "Karim", "fr": "Évidemment que je déconne ! T'aurais vu ta tête !", "en": "Of course I'm kidding! You should've seen your face!"},
+      {"who": "Manon", "fr": "T'es bête, j'ai failli y croire ! Les castors, quand même...", "en": "You're such a dork, I almost believed you! Beavers, seriously..."},
+      {"who": "Karim", "fr": "Bah quoi, c'était crédible jusqu'aux castors, avoue.", "en": "What? It was believable right up until the beavers, admit it."},
+      {"who": "Manon", "fr": "Mouais. La prochaine fois, c'est moi qui te piège. Prépare-toi.", "en": "Yeah, yeah. Next time I'm the one pranking you. Get ready."}
+    ]
+  },
+  "culture": "In France, teasing your friends ('charrier') is a sign of affection — the closer you are, the more you get roasted. Taking everything 'au premier degré' (literally) is gently mocked, so when in doubt, assume there's a wink behind the words.",
+  "scenario_hint": "Trade jokes and teasing with a French friend: try a deadpan fake announcement, catch their irony, and react like a native."
+}

@@ -1,0 +1,1917 @@
+{
+ "month": 9,
+ "cefr": "B2",
+ "lessons": [
+  {
+   "week": 33,
+   "month": 9,
+   "cefr": "B2",
+   "theme": "Register switching",
+   "day": 193,
+   "id": "w33d1",
+   "title": "One message, three Frenches — New ground I",
+   "kind": "new",
+   "grammar": {
+    "title": "Register markers — questions, ne-dropping and word choice",
+    "explain": "The same French question exists in three gears: inversion for formal ('Pourriez-vous... ?'), 'est-ce que' for standard, and plain intonation for casual ('Tu peux... ?'). In relaxed speech the 'ne' of negation disappears ('je sais pas'), and whole word families shift register: travail/boulot/taf, voiture/bagnole, ami/pote. Getting the register right matters more than getting the grammar right — a perfectly conjugated 'bagnole' in a client meeting is still a mistake. Read the room: 'vous' plus inversion plus full negation for clients and strangers, then downshift as the relationship warms up.",
+    "examples": [
+     {
+      "fr": "Pourriez-vous m'envoyer le dossier ?",
+      "en": "Could you send me the file? (formal)"
+     },
+     {
+      "fr": "Est-ce que tu peux m'envoyer le dossier ?",
+      "en": "Can you send me the file? (standard)"
+     },
+     {
+      "fr": "Tu m'envoies le dossier ?",
+      "en": "Send me the file, yeah? (casual)"
+     },
+     {
+      "fr": "Je ne sais pas. → Je sais pas. → Chais pas.",
+      "en": "I don't know — from formal to standard to very casual."
+     },
+     {
+      "fr": "Nous avons beaucoup de travail. → On a un boulot de dingue.",
+      "en": "We have a great deal of work. → We're crazy busy."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "le boulot",
+     "en": "work, job (casual; 'le taf' is even more casual)"
+    },
+    {
+     "fr": "une bagnole",
+     "en": "a car (casual; standard: 'une voiture')"
+    },
+    {
+     "fr": "bouffer",
+     "en": "to eat (slangy; standard: 'manger')"
+    },
+    {
+     "fr": "un pote",
+     "en": "a buddy (casual; standard: 'un ami')"
+    },
+    {
+     "fr": "le fric",
+     "en": "dough, cash (casual; standard: 'l'argent')"
+    },
+    {
+     "fr": "crevé",
+     "en": "wiped out, knackered (casual; standard: 'fatigué')"
+    },
+    {
+     "fr": "les fringues",
+     "en": "clothes, gear (casual; standard: 'les vêtements')"
+    }
+   ],
+   "mission": "Read the grammar point aloud, listen to every example, then add today's vocab to your flashcards. Say each word out loud 3 times."
+  },
+  {
+   "week": 33,
+   "month": 9,
+   "cefr": "B2",
+   "theme": "Register switching",
+   "day": 194,
+   "id": "w33d2",
+   "title": "One message, three Frenches — New ground II",
+   "kind": "new",
+   "vocab": [
+    {
+     "fr": "un gamin",
+     "en": "a kid (casual; standard: 'un enfant')"
+    },
+    {
+     "fr": "relou",
+     "en": "annoying, a pain (verlan of 'lourd'; standard: 'pénible')"
+    },
+    {
+     "fr": "un bouquin",
+     "en": "a book (casual; standard: 'un livre')"
+    },
+    {
+     "fr": "un mec",
+     "en": "a guy (casual; standard: 'un homme')"
+    },
+    {
+     "fr": "une nana",
+     "en": "a girl, a woman (casual; standard: 'une femme')"
+    },
+    {
+     "fr": "bosser",
+     "en": "to work (casual; standard: 'travailler')"
+    },
+    {
+     "fr": "une galère",
+     "en": "a hassle, a nightmare situation (casual; standard: 'un problème')"
+    }
+   ],
+   "phrases": [
+    {
+     "fr": "Je vous prie de m'excuser pour ce retard.",
+     "en": "Please accept my apologies for the delay. (formal)"
+    },
+    {
+     "fr": "Désolé pour le retard !",
+     "en": "Sorry I'm late! (standard)"
+    },
+    {
+     "fr": "Oups, à la bourre, désolé !",
+     "en": "Oops, running late, my bad! (casual)"
+    },
+    {
+     "fr": "Serait-il envisageable de décaler la réunion ?",
+     "en": "Would it be conceivable to move the meeting? (formal)"
+    },
+    {
+     "fr": "On peut décaler la réunion ?",
+     "en": "Can we move the meeting? (standard)"
+    },
+    {
+     "fr": "Ça te dérange si on décale ?",
+     "en": "Mind if we push it back? (casual)"
+    },
+    {
+     "fr": "N'hésitez pas à revenir vers moi.",
+     "en": "Don't hesitate to get back to me. (formal email French)"
+    }
+   ],
+   "mission": "Learn today's vocab, then the phrases — these are chunks to memorize whole. Listen and repeat each phrase until it flows."
+  },
+  {
+   "week": 33,
+   "month": 9,
+   "cefr": "B2",
+   "theme": "Register switching",
+   "day": 195,
+   "id": "w33d3",
+   "title": "One message, three Frenches — Dialogue day",
+   "kind": "dialogue",
+   "dialogue": {
+    "title": "From client call to cafeteria",
+    "lines": [
+     {
+      "who": "Léa",
+      "fr": "Bien sûr, monsieur Perrin. Nous vous enverrons le compte rendu dès ce soir. Je vous remercie de votre patience.",
+      "en": "Of course, Mr. Perrin. We will send you the minutes this evening. Thank you for your patience."
+     },
+     {
+      "who": "Hugo",
+      "fr": "Eh ben, quel numéro de charme ! C'était qui ?",
+      "en": "Well well, quite the charm offensive! Who was that?"
+     },
+     {
+      "who": "Léa",
+      "fr": "Perrin. Il est relou, mais bon, c'est le client, hein.",
+      "en": "Perrin. He's a pain, but hey, he's the client."
+     },
+     {
+      "who": "Hugo",
+      "fr": "T'as vu comme tu changes de voix ? « Je vous remercie de votre patiiience »...",
+      "en": "Have you noticed how your voice changes? 'Thank you for your paaatience'..."
+     },
+     {
+      "who": "Léa",
+      "fr": "Bah ouais, faut bien. Avec toi je vais pas faire des phrases, t'es qu'un pote.",
+      "en": "Well yeah, gotta do it. I'm not going to talk fancy with you, you're just a buddy."
+     },
+     {
+      "who": "Hugo",
+      "fr": "« Qu'un pote » ? Sympa ! Bon, on va bouffer ? Je suis crevé et j'ai la dalle.",
+      "en": "'Just a buddy'? Charming! Anyway, shall we grab food? I'm wiped and I'm starving."
+     },
+     {
+      "who": "Léa",
+      "fr": "Deux minutes, j'envoie ce mail. « Cordialement »... et voilà.",
+      "en": "Two minutes, I'm sending this email. 'Kind regards'... and done."
+     },
+     {
+      "who": "Hugo",
+      "fr": "T'es bilingue, en fait : français client et français cantine.",
+      "en": "You're bilingual, really: client French and cafeteria French."
+     }
+    ]
+   },
+   "mission": "Listen to the full dialogue twice. Then SHADOW it: play each line and speak along, copying the rhythm. Finish by recording the longest line in the Pronunciation Studio."
+  },
+  {
+   "week": 33,
+   "month": 9,
+   "cefr": "B2",
+   "theme": "Register switching",
+   "day": 196,
+   "id": "w33d4",
+   "title": "One message, three Frenches — Drill day",
+   "kind": "drill",
+   "grammar": {
+    "title": "Register markers — questions, ne-dropping and word choice",
+    "explain": "The same French question exists in three gears: inversion for formal ('Pourriez-vous... ?'), 'est-ce que' for standard, and plain intonation for casual ('Tu peux... ?'). In relaxed speech the 'ne' of negation disappears ('je sais pas'), and whole word families shift register: travail/boulot/taf, voiture/bagnole, ami/pote. Getting the register right matters more than getting the grammar right — a perfectly conjugated 'bagnole' in a client meeting is still a mistake. Read the room: 'vous' plus inversion plus full negation for clients and strangers, then downshift as the relationship warms up.",
+    "examples": [
+     {
+      "fr": "Pourriez-vous m'envoyer le dossier ?",
+      "en": "Could you send me the file? (formal)"
+     },
+     {
+      "fr": "Est-ce que tu peux m'envoyer le dossier ?",
+      "en": "Can you send me the file? (standard)"
+     },
+     {
+      "fr": "Tu m'envoies le dossier ?",
+      "en": "Send me the file, yeah? (casual)"
+     },
+     {
+      "fr": "Je ne sais pas. → Je sais pas. → Chais pas.",
+      "en": "I don't know — from formal to standard to very casual."
+     },
+     {
+      "fr": "Nous avons beaucoup de travail. → On a un boulot de dingue.",
+      "en": "We have a great deal of work. → We're crazy busy."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "le boulot",
+     "en": "work, job (casual; 'le taf' is even more casual)"
+    },
+    {
+     "fr": "une bagnole",
+     "en": "a car (casual; standard: 'une voiture')"
+    },
+    {
+     "fr": "bouffer",
+     "en": "to eat (slangy; standard: 'manger')"
+    },
+    {
+     "fr": "un pote",
+     "en": "a buddy (casual; standard: 'un ami')"
+    },
+    {
+     "fr": "le fric",
+     "en": "dough, cash (casual; standard: 'l'argent')"
+    },
+    {
+     "fr": "crevé",
+     "en": "wiped out, knackered (casual; standard: 'fatigué')"
+    },
+    {
+     "fr": "les fringues",
+     "en": "clothes, gear (casual; standard: 'les vêtements')"
+    },
+    {
+     "fr": "un gamin",
+     "en": "a kid (casual; standard: 'un enfant')"
+    },
+    {
+     "fr": "relou",
+     "en": "annoying, a pain (verlan of 'lourd'; standard: 'pénible')"
+    },
+    {
+     "fr": "un bouquin",
+     "en": "a book (casual; standard: 'un livre')"
+    },
+    {
+     "fr": "un mec",
+     "en": "a guy (casual; standard: 'un homme')"
+    },
+    {
+     "fr": "une nana",
+     "en": "a girl, a woman (casual; standard: 'une femme')"
+    },
+    {
+     "fr": "bosser",
+     "en": "to work (casual; standard: 'travailler')"
+    },
+    {
+     "fr": "une galère",
+     "en": "a hassle, a nightmare situation (casual; standard: 'un problème')"
+    }
+   ],
+   "mission": "Heavy drill day: clear your flashcard queue, run a conjugation sprint, and do a listening drill. Short lesson, long practice."
+  },
+  {
+   "week": 33,
+   "month": 9,
+   "cefr": "B2",
+   "theme": "Register switching",
+   "day": 197,
+   "id": "w33d5",
+   "title": "One message, three Frenches — Scenario day",
+   "kind": "scenario",
+   "phrases": [
+    {
+     "fr": "Je vous prie de m'excuser pour ce retard.",
+     "en": "Please accept my apologies for the delay. (formal)"
+    },
+    {
+     "fr": "Désolé pour le retard !",
+     "en": "Sorry I'm late! (standard)"
+    },
+    {
+     "fr": "Oups, à la bourre, désolé !",
+     "en": "Oops, running late, my bad! (casual)"
+    },
+    {
+     "fr": "Serait-il envisageable de décaler la réunion ?",
+     "en": "Would it be conceivable to move the meeting? (formal)"
+    },
+    {
+     "fr": "On peut décaler la réunion ?",
+     "en": "Can we move the meeting? (standard)"
+    },
+    {
+     "fr": "Ça te dérange si on décale ?",
+     "en": "Mind if we push it back? (casual)"
+    },
+    {
+     "fr": "N'hésitez pas à revenir vers moi.",
+     "en": "Don't hesitate to get back to me. (formal email French)"
+    }
+   ],
+   "scenario_hint": "Roleplay making the same request three times — to a director you've never met, to a colleague, and to a close friend — shifting register each time.",
+   "mission": "Roleplay making the same request three times — to a director you've never met, to a colleague, and to a close friend — shifting register each time."
+  },
+  {
+   "week": 33,
+   "month": 9,
+   "cefr": "B2",
+   "theme": "Register switching",
+   "day": 198,
+   "id": "w33d6",
+   "title": "One message, three Frenches — Weekly review",
+   "kind": "review",
+   "vocab": [
+    {
+     "fr": "le boulot",
+     "en": "work, job (casual; 'le taf' is even more casual)"
+    },
+    {
+     "fr": "une bagnole",
+     "en": "a car (casual; standard: 'une voiture')"
+    },
+    {
+     "fr": "bouffer",
+     "en": "to eat (slangy; standard: 'manger')"
+    },
+    {
+     "fr": "un pote",
+     "en": "a buddy (casual; standard: 'un ami')"
+    },
+    {
+     "fr": "le fric",
+     "en": "dough, cash (casual; standard: 'l'argent')"
+    },
+    {
+     "fr": "crevé",
+     "en": "wiped out, knackered (casual; standard: 'fatigué')"
+    },
+    {
+     "fr": "les fringues",
+     "en": "clothes, gear (casual; standard: 'les vêtements')"
+    },
+    {
+     "fr": "un gamin",
+     "en": "a kid (casual; standard: 'un enfant')"
+    },
+    {
+     "fr": "relou",
+     "en": "annoying, a pain (verlan of 'lourd'; standard: 'pénible')"
+    },
+    {
+     "fr": "un bouquin",
+     "en": "a book (casual; standard: 'un livre')"
+    },
+    {
+     "fr": "un mec",
+     "en": "a guy (casual; standard: 'un homme')"
+    },
+    {
+     "fr": "une nana",
+     "en": "a girl, a woman (casual; standard: 'une femme')"
+    },
+    {
+     "fr": "bosser",
+     "en": "to work (casual; standard: 'travailler')"
+    },
+    {
+     "fr": "une galère",
+     "en": "a hassle, a nightmare situation (casual; standard: 'un problème')"
+    }
+   ],
+   "phrases": [
+    {
+     "fr": "Je vous prie de m'excuser pour ce retard.",
+     "en": "Please accept my apologies for the delay. (formal)"
+    },
+    {
+     "fr": "Désolé pour le retard !",
+     "en": "Sorry I'm late! (standard)"
+    },
+    {
+     "fr": "Oups, à la bourre, désolé !",
+     "en": "Oops, running late, my bad! (casual)"
+    },
+    {
+     "fr": "Serait-il envisageable de décaler la réunion ?",
+     "en": "Would it be conceivable to move the meeting? (formal)"
+    },
+    {
+     "fr": "On peut décaler la réunion ?",
+     "en": "Can we move the meeting? (standard)"
+    },
+    {
+     "fr": "Ça te dérange si on décale ?",
+     "en": "Mind if we push it back? (casual)"
+    },
+    {
+     "fr": "N'hésitez pas à revenir vers moi.",
+     "en": "Don't hesitate to get back to me. (formal email French)"
+    }
+   ],
+   "dialogue": {
+    "title": "From client call to cafeteria",
+    "lines": [
+     {
+      "who": "Léa",
+      "fr": "Bien sûr, monsieur Perrin. Nous vous enverrons le compte rendu dès ce soir. Je vous remercie de votre patience.",
+      "en": "Of course, Mr. Perrin. We will send you the minutes this evening. Thank you for your patience."
+     },
+     {
+      "who": "Hugo",
+      "fr": "Eh ben, quel numéro de charme ! C'était qui ?",
+      "en": "Well well, quite the charm offensive! Who was that?"
+     },
+     {
+      "who": "Léa",
+      "fr": "Perrin. Il est relou, mais bon, c'est le client, hein.",
+      "en": "Perrin. He's a pain, but hey, he's the client."
+     },
+     {
+      "who": "Hugo",
+      "fr": "T'as vu comme tu changes de voix ? « Je vous remercie de votre patiiience »...",
+      "en": "Have you noticed how your voice changes? 'Thank you for your paaatience'..."
+     },
+     {
+      "who": "Léa",
+      "fr": "Bah ouais, faut bien. Avec toi je vais pas faire des phrases, t'es qu'un pote.",
+      "en": "Well yeah, gotta do it. I'm not going to talk fancy with you, you're just a buddy."
+     },
+     {
+      "who": "Hugo",
+      "fr": "« Qu'un pote » ? Sympa ! Bon, on va bouffer ? Je suis crevé et j'ai la dalle.",
+      "en": "'Just a buddy'? Charming! Anyway, shall we grab food? I'm wiped and I'm starving."
+     },
+     {
+      "who": "Léa",
+      "fr": "Deux minutes, j'envoie ce mail. « Cordialement »... et voilà.",
+      "en": "Two minutes, I'm sending this email. 'Kind regards'... and done."
+     },
+     {
+      "who": "Hugo",
+      "fr": "T'es bilingue, en fait : français client et français cantine.",
+      "en": "You're bilingual, really: client French and cafeteria French."
+     }
+    ]
+   },
+   "culture": "French professionals flip between ceremonious 'vous' French and rapid-fire slang within the same minute, and reading which gear a situation calls for is a core skill. Emails stay stubbornly formal — 'Cordialement' closes messages even between colleagues who joke in verlan at lunch.",
+   "mission": "Review week: re-listen to the dialogue, clear your flashcards, then do a free Talk session using this week's theme. Read the culture note — it's your mingle fuel."
+  },
+  {
+   "week": 34,
+   "month": 9,
+   "cefr": "B2",
+   "theme": "News, culture & society",
+   "day": 199,
+   "id": "w34d1",
+   "title": "Talking about the world like a local — New ground I",
+   "kind": "new",
+   "grammar": {
+    "title": "Nuance and concession — certes... mais, bien que, avoir beau",
+    "explain": "To discuss the news like an adult, French gives you concession tools: 'certes... mais' concedes a point before countering it ('Certes c'est cher, mais...'), and 'd'un côté... de l'autre' weighs two sides. 'Bien que' means 'although' and takes the subjunctive ('bien que je comprenne'), while 'malgré' does the same job before a noun ('malgré les grèves'). The most French of all is 'avoir beau' + infinitive: 'on a beau critiquer' means 'no matter how much we criticize'. Sprinkle these in and your opinions instantly sound considered rather than blunt.",
+    "examples": [
+     {
+      "fr": "Certes, c'est cher, mais ça change tout.",
+      "en": "Sure, it's expensive, but it changes everything."
+     },
+     {
+      "fr": "Bien que je comprenne l'idée, je reste sceptique.",
+      "en": "Although I understand the idea, I remain skeptical."
+     },
+     {
+      "fr": "D'un côté, ça crée des emplois ; de l'autre, ça pollue.",
+      "en": "On the one hand it creates jobs; on the other, it pollutes."
+     },
+     {
+      "fr": "On a beau critiquer les réseaux sociaux, tout le monde y est.",
+      "en": "Criticize social media all you like, everyone's on it."
+     },
+     {
+      "fr": "Malgré les grèves, la réforme est passée.",
+      "en": "Despite the strikes, the reform went through."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "l'actualité (l'actu)",
+     "en": "the news, current events"
+    },
+    {
+     "fr": "un fait divers",
+     "en": "a minor news story (crime, accident)"
+    },
+    {
+     "fr": "une grève",
+     "en": "a strike"
+    },
+    {
+     "fr": "une manif",
+     "en": "a protest, a demo (short for 'manifestation')"
+    },
+    {
+     "fr": "un débat de société",
+     "en": "a societal debate"
+    },
+    {
+     "fr": "un sondage",
+     "en": "an opinion poll"
+    },
+    {
+     "fr": "une polémique",
+     "en": "a controversy"
+    }
+   ],
+   "mission": "Read the grammar point aloud, listen to every example, then add today's vocab to your flashcards. Say each word out loud 3 times."
+  },
+  {
+   "week": 34,
+   "month": 9,
+   "cefr": "B2",
+   "theme": "News, culture & society",
+   "day": 200,
+   "id": "w34d2",
+   "title": "Talking about the world like a local — New ground II",
+   "kind": "new",
+   "vocab": [
+    {
+     "fr": "les réseaux sociaux",
+     "en": "social media"
+    },
+    {
+     "fr": "une réforme",
+     "en": "a reform"
+    },
+    {
+     "fr": "le pouvoir d'achat",
+     "en": "purchasing power (a French obsession in the news)"
+    },
+    {
+     "fr": "le réchauffement climatique",
+     "en": "global warming"
+    },
+    {
+     "fr": "la une",
+     "en": "the front page"
+    },
+    {
+     "fr": "les gros titres",
+     "en": "the headlines"
+    },
+    {
+     "fr": "s'informer",
+     "en": "to keep oneself informed"
+    }
+   ],
+   "phrases": [
+    {
+     "fr": "T'as suivi l'actu, ce week-end ?",
+     "en": "Did you follow the news this weekend?"
+    },
+    {
+     "fr": "C'est un sujet qui divise, ça.",
+     "en": "Now that's a divisive topic."
+    },
+    {
+     "fr": "Franchement, ça dépend d'où on se place.",
+     "en": "Honestly, it depends where you stand."
+    },
+    {
+     "fr": "Je dis pas le contraire, mais quand même.",
+     "en": "I'm not saying otherwise, but still."
+    },
+    {
+     "fr": "Faut nuancer, c'est pas tout noir ou tout blanc.",
+     "en": "You have to nuance it — it's not all black and white."
+    },
+    {
+     "fr": "On en parle beaucoup en ce moment.",
+     "en": "There's a lot of talk about it at the moment."
+    },
+    {
+     "fr": "Chacun voit midi à sa porte.",
+     "en": "Everyone sees it from their own doorstep."
+    }
+   ],
+   "mission": "Learn today's vocab, then the phrases — these are chunks to memorize whole. Listen and repeat each phrase until it flows."
+  },
+  {
+   "week": 34,
+   "month": 9,
+   "cefr": "B2",
+   "theme": "News, culture & society",
+   "day": 201,
+   "id": "w34d3",
+   "title": "Talking about the world like a local — Dialogue day",
+   "kind": "dialogue",
+   "dialogue": {
+    "title": "Coffee-machine debate: the four-day week",
+    "lines": [
+     {
+      "who": "Paul",
+      "fr": "T'as vu ? Encore un sondage sur la semaine de quatre jours à la une.",
+      "en": "Did you see? Another poll about the four-day week on the front page."
+     },
+     {
+      "who": "Nadia",
+      "fr": "Ouais, et alors ? Moi, je signe tout de suite, hein.",
+      "en": "Yeah, so? I'd sign up right now, I'm telling you."
+     },
+     {
+      "who": "Paul",
+      "fr": "Certes, c'est tentant, mais qui fait le boulot le vendredi ?",
+      "en": "Sure, it's tempting, but who does the work on Friday?"
+     },
+     {
+      "who": "Nadia",
+      "fr": "Bah, le même boulot en quatre jours. Des boîtes l'ont testé, ça marche.",
+      "en": "Well, the same work in four days. Companies have tested it — it works."
+     },
+     {
+      "who": "Paul",
+      "fr": "D'un côté je veux bien te croire, de l'autre j'imagine mal ça chez nous.",
+      "en": "On the one hand I'm willing to believe you, on the other I can't quite picture it here."
+     },
+     {
+      "who": "Nadia",
+      "fr": "T'as beau dire, y'a dix ans, le télétravail aussi paraissait impossible.",
+      "en": "Say what you like — ten years ago remote work seemed impossible too."
+     },
+     {
+      "who": "Paul",
+      "fr": "Pas faux. Bien que ça me coûte de l'admettre, t'as marqué un point.",
+      "en": "Fair point. Although it pains me to admit it, you've scored one there."
+     },
+     {
+      "who": "Nadia",
+      "fr": "Bref, rendez-vous dans cinq ans. Je te parie un resto que ça arrive.",
+      "en": "Anyway, see you in five years. I bet you a restaurant dinner it happens."
+     }
+    ]
+   },
+   "mission": "Listen to the full dialogue twice. Then SHADOW it: play each line and speak along, copying the rhythm. Finish by recording the longest line in the Pronunciation Studio."
+  },
+  {
+   "week": 34,
+   "month": 9,
+   "cefr": "B2",
+   "theme": "News, culture & society",
+   "day": 202,
+   "id": "w34d4",
+   "title": "Talking about the world like a local — Drill day",
+   "kind": "drill",
+   "grammar": {
+    "title": "Nuance and concession — certes... mais, bien que, avoir beau",
+    "explain": "To discuss the news like an adult, French gives you concession tools: 'certes... mais' concedes a point before countering it ('Certes c'est cher, mais...'), and 'd'un côté... de l'autre' weighs two sides. 'Bien que' means 'although' and takes the subjunctive ('bien que je comprenne'), while 'malgré' does the same job before a noun ('malgré les grèves'). The most French of all is 'avoir beau' + infinitive: 'on a beau critiquer' means 'no matter how much we criticize'. Sprinkle these in and your opinions instantly sound considered rather than blunt.",
+    "examples": [
+     {
+      "fr": "Certes, c'est cher, mais ça change tout.",
+      "en": "Sure, it's expensive, but it changes everything."
+     },
+     {
+      "fr": "Bien que je comprenne l'idée, je reste sceptique.",
+      "en": "Although I understand the idea, I remain skeptical."
+     },
+     {
+      "fr": "D'un côté, ça crée des emplois ; de l'autre, ça pollue.",
+      "en": "On the one hand it creates jobs; on the other, it pollutes."
+     },
+     {
+      "fr": "On a beau critiquer les réseaux sociaux, tout le monde y est.",
+      "en": "Criticize social media all you like, everyone's on it."
+     },
+     {
+      "fr": "Malgré les grèves, la réforme est passée.",
+      "en": "Despite the strikes, the reform went through."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "l'actualité (l'actu)",
+     "en": "the news, current events"
+    },
+    {
+     "fr": "un fait divers",
+     "en": "a minor news story (crime, accident)"
+    },
+    {
+     "fr": "une grève",
+     "en": "a strike"
+    },
+    {
+     "fr": "une manif",
+     "en": "a protest, a demo (short for 'manifestation')"
+    },
+    {
+     "fr": "un débat de société",
+     "en": "a societal debate"
+    },
+    {
+     "fr": "un sondage",
+     "en": "an opinion poll"
+    },
+    {
+     "fr": "une polémique",
+     "en": "a controversy"
+    },
+    {
+     "fr": "les réseaux sociaux",
+     "en": "social media"
+    },
+    {
+     "fr": "une réforme",
+     "en": "a reform"
+    },
+    {
+     "fr": "le pouvoir d'achat",
+     "en": "purchasing power (a French obsession in the news)"
+    },
+    {
+     "fr": "le réchauffement climatique",
+     "en": "global warming"
+    },
+    {
+     "fr": "la une",
+     "en": "the front page"
+    },
+    {
+     "fr": "les gros titres",
+     "en": "the headlines"
+    },
+    {
+     "fr": "s'informer",
+     "en": "to keep oneself informed"
+    }
+   ],
+   "mission": "Heavy drill day: clear your flashcard queue, run a conjugation sprint, and do a listening drill. Short lesson, long practice."
+  },
+  {
+   "week": 34,
+   "month": 9,
+   "cefr": "B2",
+   "theme": "News, culture & society",
+   "day": 203,
+   "id": "w34d5",
+   "title": "Talking about the world like a local — Scenario day",
+   "kind": "scenario",
+   "phrases": [
+    {
+     "fr": "T'as suivi l'actu, ce week-end ?",
+     "en": "Did you follow the news this weekend?"
+    },
+    {
+     "fr": "C'est un sujet qui divise, ça.",
+     "en": "Now that's a divisive topic."
+    },
+    {
+     "fr": "Franchement, ça dépend d'où on se place.",
+     "en": "Honestly, it depends where you stand."
+    },
+    {
+     "fr": "Je dis pas le contraire, mais quand même.",
+     "en": "I'm not saying otherwise, but still."
+    },
+    {
+     "fr": "Faut nuancer, c'est pas tout noir ou tout blanc.",
+     "en": "You have to nuance it — it's not all black and white."
+    },
+    {
+     "fr": "On en parle beaucoup en ce moment.",
+     "en": "There's a lot of talk about it at the moment."
+    },
+    {
+     "fr": "Chacun voit midi à sa porte.",
+     "en": "Everyone sees it from their own doorstep."
+    }
+   ],
+   "scenario_hint": "Roleplay debating a current news topic with a colleague at the coffee machine, conceding one point with 'certes... mais' and weighing sides with 'd'un côté... de l'autre'.",
+   "mission": "Roleplay debating a current news topic with a colleague at the coffee machine, conceding one point with 'certes... mais' and weighing sides with 'd'un côté... de l'autre'."
+  },
+  {
+   "week": 34,
+   "month": 9,
+   "cefr": "B2",
+   "theme": "News, culture & society",
+   "day": 204,
+   "id": "w34d6",
+   "title": "Talking about the world like a local — Weekly review",
+   "kind": "review",
+   "vocab": [
+    {
+     "fr": "l'actualité (l'actu)",
+     "en": "the news, current events"
+    },
+    {
+     "fr": "un fait divers",
+     "en": "a minor news story (crime, accident)"
+    },
+    {
+     "fr": "une grève",
+     "en": "a strike"
+    },
+    {
+     "fr": "une manif",
+     "en": "a protest, a demo (short for 'manifestation')"
+    },
+    {
+     "fr": "un débat de société",
+     "en": "a societal debate"
+    },
+    {
+     "fr": "un sondage",
+     "en": "an opinion poll"
+    },
+    {
+     "fr": "une polémique",
+     "en": "a controversy"
+    },
+    {
+     "fr": "les réseaux sociaux",
+     "en": "social media"
+    },
+    {
+     "fr": "une réforme",
+     "en": "a reform"
+    },
+    {
+     "fr": "le pouvoir d'achat",
+     "en": "purchasing power (a French obsession in the news)"
+    },
+    {
+     "fr": "le réchauffement climatique",
+     "en": "global warming"
+    },
+    {
+     "fr": "la une",
+     "en": "the front page"
+    },
+    {
+     "fr": "les gros titres",
+     "en": "the headlines"
+    },
+    {
+     "fr": "s'informer",
+     "en": "to keep oneself informed"
+    }
+   ],
+   "phrases": [
+    {
+     "fr": "T'as suivi l'actu, ce week-end ?",
+     "en": "Did you follow the news this weekend?"
+    },
+    {
+     "fr": "C'est un sujet qui divise, ça.",
+     "en": "Now that's a divisive topic."
+    },
+    {
+     "fr": "Franchement, ça dépend d'où on se place.",
+     "en": "Honestly, it depends where you stand."
+    },
+    {
+     "fr": "Je dis pas le contraire, mais quand même.",
+     "en": "I'm not saying otherwise, but still."
+    },
+    {
+     "fr": "Faut nuancer, c'est pas tout noir ou tout blanc.",
+     "en": "You have to nuance it — it's not all black and white."
+    },
+    {
+     "fr": "On en parle beaucoup en ce moment.",
+     "en": "There's a lot of talk about it at the moment."
+    },
+    {
+     "fr": "Chacun voit midi à sa porte.",
+     "en": "Everyone sees it from their own doorstep."
+    }
+   ],
+   "dialogue": {
+    "title": "Coffee-machine debate: the four-day week",
+    "lines": [
+     {
+      "who": "Paul",
+      "fr": "T'as vu ? Encore un sondage sur la semaine de quatre jours à la une.",
+      "en": "Did you see? Another poll about the four-day week on the front page."
+     },
+     {
+      "who": "Nadia",
+      "fr": "Ouais, et alors ? Moi, je signe tout de suite, hein.",
+      "en": "Yeah, so? I'd sign up right now, I'm telling you."
+     },
+     {
+      "who": "Paul",
+      "fr": "Certes, c'est tentant, mais qui fait le boulot le vendredi ?",
+      "en": "Sure, it's tempting, but who does the work on Friday?"
+     },
+     {
+      "who": "Nadia",
+      "fr": "Bah, le même boulot en quatre jours. Des boîtes l'ont testé, ça marche.",
+      "en": "Well, the same work in four days. Companies have tested it — it works."
+     },
+     {
+      "who": "Paul",
+      "fr": "D'un côté je veux bien te croire, de l'autre j'imagine mal ça chez nous.",
+      "en": "On the one hand I'm willing to believe you, on the other I can't quite picture it here."
+     },
+     {
+      "who": "Nadia",
+      "fr": "T'as beau dire, y'a dix ans, le télétravail aussi paraissait impossible.",
+      "en": "Say what you like — ten years ago remote work seemed impossible too."
+     },
+     {
+      "who": "Paul",
+      "fr": "Pas faux. Bien que ça me coûte de l'admettre, t'as marqué un point.",
+      "en": "Fair point. Although it pains me to admit it, you've scored one there."
+     },
+     {
+      "who": "Nadia",
+      "fr": "Bref, rendez-vous dans cinq ans. Je te parie un resto que ça arrive.",
+      "en": "Anyway, see you in five years. I bet you a restaurant dinner it happens."
+     }
+    ]
+   },
+   "culture": "Debating the news is practically a national sport in France — at dinner, disagreeing about politics or society isn't rude, it's expected, and staying silent can even read as having nothing to say. What earns respect isn't winning but nuance: conceding a point with 'certes' before countering is the mark of a good sparring partner.",
+   "mission": "Review week: re-listen to the dialogue, clear your flashcards, then do a free Talk session using this week's theme. Read the culture note — it's your mingle fuel."
+  },
+  {
+   "week": 35,
+   "month": 9,
+   "cefr": "B2",
+   "theme": "Thinking in French",
+   "day": 205,
+   "id": "w35d1",
+   "title": "Never get stuck: talk your way around anything — New ground I",
+   "kind": "new",
+   "grammar": {
+    "title": "Circumlocution — describing what you can't name",
+    "explain": "Fluency isn't knowing every word; it's never letting a missing word stop you. The workhorse structure is 'un truc qui/que...': 'un truc qui sert à ouvrir les bouteilles' gets you a corkscrew without knowing 'tire-bouchon'. 'Ce que je veux dire, c'est que...' lets you restart a tangled sentence, and 'enfin' plus the correction fixes mistakes on the fly ('lundi... enfin, mardi'). Fillers like 'comment dire', 'attends' and 'tu vois' aren't cheating — they're how natives keep the floor while their brain catches up. Master these and silence, your real enemy, disappears.",
+    "examples": [
+     {
+      "fr": "C'est un truc qui sert à ouvrir les bouteilles.",
+      "en": "It's a thingy you use to open bottles."
+     },
+     {
+      "fr": "Ce que je veux dire, c'est qu'on manque de temps.",
+      "en": "What I mean is, we're short on time."
+     },
+     {
+      "fr": "Comment dire... c'est le contraire de généreux.",
+      "en": "How to put it... it's the opposite of generous."
+     },
+     {
+      "fr": "Il est parti lundi... enfin non, mardi.",
+      "en": "He left on Monday... no wait, Tuesday."
+     },
+     {
+      "fr": "C'est le machin qu'on met sur les documents, là... un tampon !",
+      "en": "It's the whatsit you put on documents... a stamp!"
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "un truc",
+     "en": "a thing, a thingy"
+    },
+    {
+     "fr": "un machin",
+     "en": "a whatsit, a doodad"
+    },
+    {
+     "fr": "comment dire",
+     "en": "how to put it, how do I say this"
+    },
+    {
+     "fr": "enfin",
+     "en": "I mean, well (self-correction marker)"
+    },
+    {
+     "fr": "bref",
+     "en": "anyway, in short"
+    },
+    {
+     "fr": "du coup",
+     "en": "so, as a result (the great conversation glue)"
+    },
+    {
+     "fr": "en fait",
+     "en": "actually"
+    }
+   ],
+   "mission": "Read the grammar point aloud, listen to every example, then add today's vocab to your flashcards. Say each word out loud 3 times."
+  },
+  {
+   "week": 35,
+   "month": 9,
+   "cefr": "B2",
+   "theme": "Thinking in French",
+   "day": 206,
+   "id": "w35d2",
+   "title": "Never get stuck: talk your way around anything — New ground II",
+   "kind": "new",
+   "vocab": [
+    {
+     "fr": "genre",
+     "en": "like, kind of"
+    },
+    {
+     "fr": "c'est-à-dire",
+     "en": "that is to say, meaning"
+    },
+    {
+     "fr": "autrement dit",
+     "en": "in other words"
+    },
+    {
+     "fr": "tu vois",
+     "en": "you see, you know"
+    },
+    {
+     "fr": "quoi (en fin de phrase)",
+     "en": "y'know (tacked on at the end of a sentence)"
+    },
+    {
+     "fr": "un genre de",
+     "en": "a kind of, a sort of"
+    },
+    {
+     "fr": "bafouiller",
+     "en": "to stumble over one's words"
+    }
+   ],
+   "phrases": [
+    {
+     "fr": "Comment on dit, déjà ?",
+     "en": "What's the word again?"
+    },
+    {
+     "fr": "C'est un genre de gâteau, mais salé.",
+     "en": "It's a kind of cake, but savory."
+    },
+    {
+     "fr": "Attends, je reprends.",
+     "en": "Hang on, let me start over."
+    },
+    {
+     "fr": "Ce que je veux dire, c'est que c'est pas si simple.",
+     "en": "What I mean is, it's not that simple."
+    },
+    {
+     "fr": "J'ai le mot sur le bout de la langue.",
+     "en": "The word is on the tip of my tongue."
+    },
+    {
+     "fr": "Enfin bref, tu vois l'idée.",
+     "en": "Anyway, you get the idea."
+    },
+    {
+     "fr": "Laisse-moi finir, deux secondes.",
+     "en": "Let me finish, two seconds."
+    }
+   ],
+   "mission": "Learn today's vocab, then the phrases — these are chunks to memorize whole. Listen and repeat each phrase until it flows."
+  },
+  {
+   "week": 35,
+   "month": 9,
+   "cefr": "B2",
+   "theme": "Thinking in French",
+   "day": 207,
+   "id": "w35d3",
+   "title": "Never get stuck: talk your way around anything — Dialogue day",
+   "kind": "dialogue",
+   "dialogue": {
+    "title": "The word on the tip of the tongue",
+    "lines": [
+     {
+      "who": "Emma",
+      "fr": "Attends, j'ai le mot sur le bout de la langue... le truc pour ouvrir le vin, là.",
+      "en": "Hang on, it's on the tip of my tongue... the thingy for opening wine, you know."
+     },
+     {
+      "who": "Thomas",
+      "fr": "Un tire-bouchon ?",
+      "en": "A corkscrew?"
+     },
+     {
+      "who": "Emma",
+      "fr": "Voilà, un tire-bouchon ! Bah j'en trouve plus. Du coup, apéro compromis.",
+      "en": "That's it, a corkscrew! Well, I can't find one anymore. So, the apéro is in jeopardy."
+     },
+     {
+      "who": "Thomas",
+      "fr": "T'as qu'à pousser le bouchon dans la bouteille, genre technique d'étudiant.",
+      "en": "Just push the cork into the bottle — you know, student technique."
+     },
+     {
+      "who": "Emma",
+      "fr": "N'importe quoi ! Enfin... c'est pas bête, en fait.",
+      "en": "That's ridiculous! Well... actually, that's not dumb."
+     },
+     {
+      "who": "Thomas",
+      "fr": "Tu vois ! Bon, et sinon, il vient d'où, ce vin ?",
+      "en": "See! So anyway, where's this wine from?"
+     },
+     {
+      "who": "Emma",
+      "fr": "C'est un... comment dire... un vin du Sud-Ouest, là, qui commence par un C... Cahors !",
+      "en": "It's a... how do I put it... one of those wines from the Southwest, starts with a C... Cahors!"
+     },
+     {
+      "who": "Thomas",
+      "fr": "Bah tu vois, quand tu cherches, tu trouves. Bref, à l'apéro, quoi !",
+      "en": "See, when you dig for it, you find it. Anyway — here's to the apéro!"
+     }
+    ]
+   },
+   "mission": "Listen to the full dialogue twice. Then SHADOW it: play each line and speak along, copying the rhythm. Finish by recording the longest line in the Pronunciation Studio."
+  },
+  {
+   "week": 35,
+   "month": 9,
+   "cefr": "B2",
+   "theme": "Thinking in French",
+   "day": 208,
+   "id": "w35d4",
+   "title": "Never get stuck: talk your way around anything — Drill day",
+   "kind": "drill",
+   "grammar": {
+    "title": "Circumlocution — describing what you can't name",
+    "explain": "Fluency isn't knowing every word; it's never letting a missing word stop you. The workhorse structure is 'un truc qui/que...': 'un truc qui sert à ouvrir les bouteilles' gets you a corkscrew without knowing 'tire-bouchon'. 'Ce que je veux dire, c'est que...' lets you restart a tangled sentence, and 'enfin' plus the correction fixes mistakes on the fly ('lundi... enfin, mardi'). Fillers like 'comment dire', 'attends' and 'tu vois' aren't cheating — they're how natives keep the floor while their brain catches up. Master these and silence, your real enemy, disappears.",
+    "examples": [
+     {
+      "fr": "C'est un truc qui sert à ouvrir les bouteilles.",
+      "en": "It's a thingy you use to open bottles."
+     },
+     {
+      "fr": "Ce que je veux dire, c'est qu'on manque de temps.",
+      "en": "What I mean is, we're short on time."
+     },
+     {
+      "fr": "Comment dire... c'est le contraire de généreux.",
+      "en": "How to put it... it's the opposite of generous."
+     },
+     {
+      "fr": "Il est parti lundi... enfin non, mardi.",
+      "en": "He left on Monday... no wait, Tuesday."
+     },
+     {
+      "fr": "C'est le machin qu'on met sur les documents, là... un tampon !",
+      "en": "It's the whatsit you put on documents... a stamp!"
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "un truc",
+     "en": "a thing, a thingy"
+    },
+    {
+     "fr": "un machin",
+     "en": "a whatsit, a doodad"
+    },
+    {
+     "fr": "comment dire",
+     "en": "how to put it, how do I say this"
+    },
+    {
+     "fr": "enfin",
+     "en": "I mean, well (self-correction marker)"
+    },
+    {
+     "fr": "bref",
+     "en": "anyway, in short"
+    },
+    {
+     "fr": "du coup",
+     "en": "so, as a result (the great conversation glue)"
+    },
+    {
+     "fr": "en fait",
+     "en": "actually"
+    },
+    {
+     "fr": "genre",
+     "en": "like, kind of"
+    },
+    {
+     "fr": "c'est-à-dire",
+     "en": "that is to say, meaning"
+    },
+    {
+     "fr": "autrement dit",
+     "en": "in other words"
+    },
+    {
+     "fr": "tu vois",
+     "en": "you see, you know"
+    },
+    {
+     "fr": "quoi (en fin de phrase)",
+     "en": "y'know (tacked on at the end of a sentence)"
+    },
+    {
+     "fr": "un genre de",
+     "en": "a kind of, a sort of"
+    },
+    {
+     "fr": "bafouiller",
+     "en": "to stumble over one's words"
+    }
+   ],
+   "mission": "Heavy drill day: clear your flashcard queue, run a conjugation sprint, and do a listening drill. Short lesson, long practice."
+  },
+  {
+   "week": 35,
+   "month": 9,
+   "cefr": "B2",
+   "theme": "Thinking in French",
+   "day": 209,
+   "id": "w35d5",
+   "title": "Never get stuck: talk your way around anything — Scenario day",
+   "kind": "scenario",
+   "phrases": [
+    {
+     "fr": "Comment on dit, déjà ?",
+     "en": "What's the word again?"
+    },
+    {
+     "fr": "C'est un genre de gâteau, mais salé.",
+     "en": "It's a kind of cake, but savory."
+    },
+    {
+     "fr": "Attends, je reprends.",
+     "en": "Hang on, let me start over."
+    },
+    {
+     "fr": "Ce que je veux dire, c'est que c'est pas si simple.",
+     "en": "What I mean is, it's not that simple."
+    },
+    {
+     "fr": "J'ai le mot sur le bout de la langue.",
+     "en": "The word is on the tip of my tongue."
+    },
+    {
+     "fr": "Enfin bref, tu vois l'idée.",
+     "en": "Anyway, you get the idea."
+    },
+    {
+     "fr": "Laisse-moi finir, deux secondes.",
+     "en": "Let me finish, two seconds."
+    }
+   ],
+   "scenario_hint": "Roleplay describing three objects you don't know the word for, keeping the floor with fillers and 'un truc qui...' until your partner guesses each one.",
+   "mission": "Roleplay describing three objects you don't know the word for, keeping the floor with fillers and 'un truc qui...' until your partner guesses each one."
+  },
+  {
+   "week": 35,
+   "month": 9,
+   "cefr": "B2",
+   "theme": "Thinking in French",
+   "day": 210,
+   "id": "w35d6",
+   "title": "Never get stuck: talk your way around anything — Weekly review",
+   "kind": "review",
+   "vocab": [
+    {
+     "fr": "un truc",
+     "en": "a thing, a thingy"
+    },
+    {
+     "fr": "un machin",
+     "en": "a whatsit, a doodad"
+    },
+    {
+     "fr": "comment dire",
+     "en": "how to put it, how do I say this"
+    },
+    {
+     "fr": "enfin",
+     "en": "I mean, well (self-correction marker)"
+    },
+    {
+     "fr": "bref",
+     "en": "anyway, in short"
+    },
+    {
+     "fr": "du coup",
+     "en": "so, as a result (the great conversation glue)"
+    },
+    {
+     "fr": "en fait",
+     "en": "actually"
+    },
+    {
+     "fr": "genre",
+     "en": "like, kind of"
+    },
+    {
+     "fr": "c'est-à-dire",
+     "en": "that is to say, meaning"
+    },
+    {
+     "fr": "autrement dit",
+     "en": "in other words"
+    },
+    {
+     "fr": "tu vois",
+     "en": "you see, you know"
+    },
+    {
+     "fr": "quoi (en fin de phrase)",
+     "en": "y'know (tacked on at the end of a sentence)"
+    },
+    {
+     "fr": "un genre de",
+     "en": "a kind of, a sort of"
+    },
+    {
+     "fr": "bafouiller",
+     "en": "to stumble over one's words"
+    }
+   ],
+   "phrases": [
+    {
+     "fr": "Comment on dit, déjà ?",
+     "en": "What's the word again?"
+    },
+    {
+     "fr": "C'est un genre de gâteau, mais salé.",
+     "en": "It's a kind of cake, but savory."
+    },
+    {
+     "fr": "Attends, je reprends.",
+     "en": "Hang on, let me start over."
+    },
+    {
+     "fr": "Ce que je veux dire, c'est que c'est pas si simple.",
+     "en": "What I mean is, it's not that simple."
+    },
+    {
+     "fr": "J'ai le mot sur le bout de la langue.",
+     "en": "The word is on the tip of my tongue."
+    },
+    {
+     "fr": "Enfin bref, tu vois l'idée.",
+     "en": "Anyway, you get the idea."
+    },
+    {
+     "fr": "Laisse-moi finir, deux secondes.",
+     "en": "Let me finish, two seconds."
+    }
+   ],
+   "dialogue": {
+    "title": "The word on the tip of the tongue",
+    "lines": [
+     {
+      "who": "Emma",
+      "fr": "Attends, j'ai le mot sur le bout de la langue... le truc pour ouvrir le vin, là.",
+      "en": "Hang on, it's on the tip of my tongue... the thingy for opening wine, you know."
+     },
+     {
+      "who": "Thomas",
+      "fr": "Un tire-bouchon ?",
+      "en": "A corkscrew?"
+     },
+     {
+      "who": "Emma",
+      "fr": "Voilà, un tire-bouchon ! Bah j'en trouve plus. Du coup, apéro compromis.",
+      "en": "That's it, a corkscrew! Well, I can't find one anymore. So, the apéro is in jeopardy."
+     },
+     {
+      "who": "Thomas",
+      "fr": "T'as qu'à pousser le bouchon dans la bouteille, genre technique d'étudiant.",
+      "en": "Just push the cork into the bottle — you know, student technique."
+     },
+     {
+      "who": "Emma",
+      "fr": "N'importe quoi ! Enfin... c'est pas bête, en fait.",
+      "en": "That's ridiculous! Well... actually, that's not dumb."
+     },
+     {
+      "who": "Thomas",
+      "fr": "Tu vois ! Bon, et sinon, il vient d'où, ce vin ?",
+      "en": "See! So anyway, where's this wine from?"
+     },
+     {
+      "who": "Emma",
+      "fr": "C'est un... comment dire... un vin du Sud-Ouest, là, qui commence par un C... Cahors !",
+      "en": "It's a... how do I put it... one of those wines from the Southwest, starts with a C... Cahors!"
+     },
+     {
+      "who": "Thomas",
+      "fr": "Bah tu vois, quand tu cherches, tu trouves. Bref, à l'apéro, quoi !",
+      "en": "See, when you dig for it, you find it. Anyway — here's to the apéro!"
+     }
+    ]
+   },
+   "culture": "Native French speakers lean on 'truc', 'machin' and a thick layer of fillers far more than textbooks admit — a French conversation without 'du coup' or 'enfin bref' barely exists. In France, hesitating out loud is fine; going silent is what actually breaks a conversation.",
+   "mission": "Review week: re-listen to the dialogue, clear your flashcards, then do a free Talk session using this week's theme. Read the culture note — it's your mingle fuel."
+  },
+  {
+   "week": 36,
+   "month": 9,
+   "cefr": "B2",
+   "theme": "Project week in France",
+   "day": 211,
+   "id": "w36d1",
+   "title": "The final mission: your week on-site in France — New ground I",
+   "kind": "new",
+   "grammar": {
+    "title": "Tense weaving — telling the story of a project",
+    "explain": "A convincing project update weaves three tenses together: the passé composé for what got done ('on a fini les tests'), the imparfait for the background situation ('le planning était serré'), and the futur proche for next steps ('on va déployer lundi'). Add 'venir de' for what just happened ('on vient de terminer') and you can narrate any status meeting. The pattern to internalize: background in imparfait, events in passé composé, plans in futur proche. Practice it as a story arc — where we were, what we did, where we're going — and your updates will sound structured and confident.",
+    "examples": [
+     {
+      "fr": "On vient de terminer la phase de test.",
+      "en": "We've just finished the testing phase."
+     },
+     {
+      "fr": "Pendant qu'on développait, le client a changé d'avis.",
+      "en": "While we were developing, the client changed his mind."
+     },
+     {
+      "fr": "On va déployer la nouvelle version lundi prochain.",
+      "en": "We're going to roll out the new version next Monday."
+     },
+     {
+      "fr": "Au départ, le planning était serré, mais on a tenu les délais.",
+      "en": "At first the schedule was tight, but we met the deadlines."
+     },
+     {
+      "fr": "Si tout se passe bien, on aura fini avant l'été.",
+      "en": "If all goes well, we'll be done before summer."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "un déplacement professionnel",
+     "en": "a business trip"
+    },
+    {
+     "fr": "accueillir",
+     "en": "to welcome, to greet"
+    },
+    {
+     "fr": "faire connaissance",
+     "en": "to get acquainted"
+    },
+    {
+     "fr": "un interlocuteur",
+     "en": "a contact person, a counterpart"
+    },
+    {
+     "fr": "un point d'avancement",
+     "en": "a progress update"
+    },
+    {
+     "fr": "une objection",
+     "en": "an objection, a pushback"
+    },
+    {
+     "fr": "lever un doute",
+     "en": "to clear up a doubt"
+    }
+   ],
+   "mission": "Read the grammar point aloud, listen to every example, then add today's vocab to your flashcards. Say each word out loud 3 times."
+  },
+  {
+   "week": 36,
+   "month": 9,
+   "cefr": "B2",
+   "theme": "Project week in France",
+   "day": 212,
+   "id": "w36d2",
+   "title": "The final mission: your week on-site in France — New ground II",
+   "kind": "new",
+   "vocab": [
+    {
+     "fr": "un pot",
+     "en": "office drinks (welcome, farewell, or just because)"
+    },
+    {
+     "fr": "trinquer",
+     "en": "to clink glasses, to toast"
+    },
+    {
+     "fr": "la pause déjeuner",
+     "en": "the lunch break (sacred in France)"
+    },
+    {
+     "fr": "tutoyer",
+     "en": "to address someone with 'tu'"
+    },
+    {
+     "fr": "vouvoyer",
+     "en": "to address someone with 'vous'"
+    },
+    {
+     "fr": "un bilan",
+     "en": "a wrap-up, an assessment"
+    },
+    {
+     "fr": "les prochaines étapes",
+     "en": "the next steps"
+    }
+   ],
+   "phrases": [
+    {
+     "fr": "Enchanté, je serai avec vous toute la semaine.",
+     "en": "Nice to meet you — I'll be with you all week."
+    },
+    {
+     "fr": "On se tutoie ? — Bah oui, bien sûr !",
+     "en": "Shall we use 'tu'? — Of course!"
+    },
+    {
+     "fr": "Je vous fais un point rapide sur l'avancement.",
+     "en": "Let me give you a quick progress update."
+    },
+    {
+     "fr": "Bonne question, je reviens vers vous là-dessus.",
+     "en": "Good question — I'll get back to you on that."
+    },
+    {
+     "fr": "On va déjeuner ? Il est midi et demi.",
+     "en": "Shall we go to lunch? It's half past twelve."
+    },
+    {
+     "fr": "Santé ! Et merci pour l'accueil.",
+     "en": "Cheers! And thanks for the warm welcome."
+    },
+    {
+     "fr": "On fait le bilan vendredi, avant mon départ.",
+     "en": "We'll do the wrap-up on Friday, before I leave."
+    }
+   ],
+   "mission": "Learn today's vocab, then the phrases — these are chunks to memorize whole. Listen and repeat each phrase until it flows."
+  },
+  {
+   "week": 36,
+   "month": 9,
+   "cefr": "B2",
+   "theme": "Project week in France",
+   "day": 213,
+   "id": "w36d3",
+   "title": "The final mission: your week on-site in France — Dialogue day",
+   "kind": "dialogue",
+   "dialogue": {
+    "title": "First day on-site in Lyon",
+    "lines": [
+     {
+      "who": "Élodie",
+      "fr": "Antoine ? Bienvenue à Lyon ! Le voyage s'est bien passé ?",
+      "en": "Antoine? Welcome to Lyon! Did you have a good trip?"
+     },
+     {
+      "who": "Antoine",
+      "fr": "Nickel, merci. Un peu de retard au décollage, mais bon, je suis là.",
+      "en": "Perfect, thanks. A slight delay at takeoff, but hey, I made it."
+     },
+     {
+      "who": "Élodie",
+      "fr": "Parfait. Bon, on se tutoie, hein ? Ici, tout le monde se tutoie.",
+      "en": "Great. Right, we'll use 'tu', yeah? Everyone here does."
+     },
+     {
+      "who": "Antoine",
+      "fr": "Avec plaisir. Du coup, je vous... je TE fais le point d'avancement à quelle heure ?",
+      "en": "Gladly. So, what time do I give you — sorry, give YOU — the progress update?"
+     },
+     {
+      "who": "Élodie",
+      "fr": "À quatorze heures. Je te préviens, Karim va te challenger sur les délais.",
+      "en": "At two. Fair warning: Karim is going to grill you on the deadlines."
+     },
+     {
+      "who": "Antoine",
+      "fr": "T'inquiète, j'ai préparé mes réponses. Et à midi, on mange où ?",
+      "en": "Don't worry, I've got my answers ready. And where are we eating at noon?"
+     },
+     {
+      "who": "Élodie",
+      "fr": "Au bouchon d'à côté, évidemment ! T'es à Lyon, mon grand.",
+      "en": "At the bouchon next door, obviously! You're in Lyon, my friend."
+     },
+     {
+      "who": "Antoine",
+      "fr": "Génial. Et vendredi, c'est moi qui offre le pot. Santé d'avance !",
+      "en": "Brilliant. And on Friday, drinks are on me. Cheers in advance!"
+     }
+    ]
+   },
+   "mission": "Listen to the full dialogue twice. Then SHADOW it: play each line and speak along, copying the rhythm. Finish by recording the longest line in the Pronunciation Studio."
+  },
+  {
+   "week": 36,
+   "month": 9,
+   "cefr": "B2",
+   "theme": "Project week in France",
+   "day": 214,
+   "id": "w36d4",
+   "title": "The final mission: your week on-site in France — Drill day",
+   "kind": "drill",
+   "grammar": {
+    "title": "Tense weaving — telling the story of a project",
+    "explain": "A convincing project update weaves three tenses together: the passé composé for what got done ('on a fini les tests'), the imparfait for the background situation ('le planning était serré'), and the futur proche for next steps ('on va déployer lundi'). Add 'venir de' for what just happened ('on vient de terminer') and you can narrate any status meeting. The pattern to internalize: background in imparfait, events in passé composé, plans in futur proche. Practice it as a story arc — where we were, what we did, where we're going — and your updates will sound structured and confident.",
+    "examples": [
+     {
+      "fr": "On vient de terminer la phase de test.",
+      "en": "We've just finished the testing phase."
+     },
+     {
+      "fr": "Pendant qu'on développait, le client a changé d'avis.",
+      "en": "While we were developing, the client changed his mind."
+     },
+     {
+      "fr": "On va déployer la nouvelle version lundi prochain.",
+      "en": "We're going to roll out the new version next Monday."
+     },
+     {
+      "fr": "Au départ, le planning était serré, mais on a tenu les délais.",
+      "en": "At first the schedule was tight, but we met the deadlines."
+     },
+     {
+      "fr": "Si tout se passe bien, on aura fini avant l'été.",
+      "en": "If all goes well, we'll be done before summer."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "un déplacement professionnel",
+     "en": "a business trip"
+    },
+    {
+     "fr": "accueillir",
+     "en": "to welcome, to greet"
+    },
+    {
+     "fr": "faire connaissance",
+     "en": "to get acquainted"
+    },
+    {
+     "fr": "un interlocuteur",
+     "en": "a contact person, a counterpart"
+    },
+    {
+     "fr": "un point d'avancement",
+     "en": "a progress update"
+    },
+    {
+     "fr": "une objection",
+     "en": "an objection, a pushback"
+    },
+    {
+     "fr": "lever un doute",
+     "en": "to clear up a doubt"
+    },
+    {
+     "fr": "un pot",
+     "en": "office drinks (welcome, farewell, or just because)"
+    },
+    {
+     "fr": "trinquer",
+     "en": "to clink glasses, to toast"
+    },
+    {
+     "fr": "la pause déjeuner",
+     "en": "the lunch break (sacred in France)"
+    },
+    {
+     "fr": "tutoyer",
+     "en": "to address someone with 'tu'"
+    },
+    {
+     "fr": "vouvoyer",
+     "en": "to address someone with 'vous'"
+    },
+    {
+     "fr": "un bilan",
+     "en": "a wrap-up, an assessment"
+    },
+    {
+     "fr": "les prochaines étapes",
+     "en": "the next steps"
+    }
+   ],
+   "mission": "Heavy drill day: clear your flashcard queue, run a conjugation sprint, and do a listening drill. Short lesson, long practice."
+  },
+  {
+   "week": 36,
+   "month": 9,
+   "cefr": "B2",
+   "theme": "Project week in France",
+   "day": 215,
+   "id": "w36d5",
+   "title": "The final mission: your week on-site in France — Scenario day",
+   "kind": "scenario",
+   "phrases": [
+    {
+     "fr": "Enchanté, je serai avec vous toute la semaine.",
+     "en": "Nice to meet you — I'll be with you all week."
+    },
+    {
+     "fr": "On se tutoie ? — Bah oui, bien sûr !",
+     "en": "Shall we use 'tu'? — Of course!"
+    },
+    {
+     "fr": "Je vous fais un point rapide sur l'avancement.",
+     "en": "Let me give you a quick progress update."
+    },
+    {
+     "fr": "Bonne question, je reviens vers vous là-dessus.",
+     "en": "Good question — I'll get back to you on that."
+    },
+    {
+     "fr": "On va déjeuner ? Il est midi et demi.",
+     "en": "Shall we go to lunch? It's half past twelve."
+    },
+    {
+     "fr": "Santé ! Et merci pour l'accueil.",
+     "en": "Cheers! And thanks for the warm welcome."
+    },
+    {
+     "fr": "On fait le bilan vendredi, avant mon départ.",
+     "en": "We'll do the wrap-up on Friday, before I leave."
+    }
+   ],
+   "scenario_hint": "Simulate your full first day on-site: arrive, get introduced to the team, negotiate the tu/vous switch, and deliver a short project update weaving past, present and future.",
+   "mission": "Simulate your full first day on-site: arrive, get introduced to the team, negotiate the tu/vous switch, and deliver a short project update weaving past, present and future."
+  },
+  {
+   "week": 36,
+   "month": 9,
+   "cefr": "B2",
+   "theme": "Project week in France",
+   "day": 216,
+   "id": "w36d6",
+   "title": "The final mission: your week on-site in France — Weekly review",
+   "kind": "review",
+   "vocab": [
+    {
+     "fr": "un déplacement professionnel",
+     "en": "a business trip"
+    },
+    {
+     "fr": "accueillir",
+     "en": "to welcome, to greet"
+    },
+    {
+     "fr": "faire connaissance",
+     "en": "to get acquainted"
+    },
+    {
+     "fr": "un interlocuteur",
+     "en": "a contact person, a counterpart"
+    },
+    {
+     "fr": "un point d'avancement",
+     "en": "a progress update"
+    },
+    {
+     "fr": "une objection",
+     "en": "an objection, a pushback"
+    },
+    {
+     "fr": "lever un doute",
+     "en": "to clear up a doubt"
+    },
+    {
+     "fr": "un pot",
+     "en": "office drinks (welcome, farewell, or just because)"
+    },
+    {
+     "fr": "trinquer",
+     "en": "to clink glasses, to toast"
+    },
+    {
+     "fr": "la pause déjeuner",
+     "en": "the lunch break (sacred in France)"
+    },
+    {
+     "fr": "tutoyer",
+     "en": "to address someone with 'tu'"
+    },
+    {
+     "fr": "vouvoyer",
+     "en": "to address someone with 'vous'"
+    },
+    {
+     "fr": "un bilan",
+     "en": "a wrap-up, an assessment"
+    },
+    {
+     "fr": "les prochaines étapes",
+     "en": "the next steps"
+    }
+   ],
+   "phrases": [
+    {
+     "fr": "Enchanté, je serai avec vous toute la semaine.",
+     "en": "Nice to meet you — I'll be with you all week."
+    },
+    {
+     "fr": "On se tutoie ? — Bah oui, bien sûr !",
+     "en": "Shall we use 'tu'? — Of course!"
+    },
+    {
+     "fr": "Je vous fais un point rapide sur l'avancement.",
+     "en": "Let me give you a quick progress update."
+    },
+    {
+     "fr": "Bonne question, je reviens vers vous là-dessus.",
+     "en": "Good question — I'll get back to you on that."
+    },
+    {
+     "fr": "On va déjeuner ? Il est midi et demi.",
+     "en": "Shall we go to lunch? It's half past twelve."
+    },
+    {
+     "fr": "Santé ! Et merci pour l'accueil.",
+     "en": "Cheers! And thanks for the warm welcome."
+    },
+    {
+     "fr": "On fait le bilan vendredi, avant mon départ.",
+     "en": "We'll do the wrap-up on Friday, before I leave."
+    }
+   ],
+   "dialogue": {
+    "title": "First day on-site in Lyon",
+    "lines": [
+     {
+      "who": "Élodie",
+      "fr": "Antoine ? Bienvenue à Lyon ! Le voyage s'est bien passé ?",
+      "en": "Antoine? Welcome to Lyon! Did you have a good trip?"
+     },
+     {
+      "who": "Antoine",
+      "fr": "Nickel, merci. Un peu de retard au décollage, mais bon, je suis là.",
+      "en": "Perfect, thanks. A slight delay at takeoff, but hey, I made it."
+     },
+     {
+      "who": "Élodie",
+      "fr": "Parfait. Bon, on se tutoie, hein ? Ici, tout le monde se tutoie.",
+      "en": "Great. Right, we'll use 'tu', yeah? Everyone here does."
+     },
+     {
+      "who": "Antoine",
+      "fr": "Avec plaisir. Du coup, je vous... je TE fais le point d'avancement à quelle heure ?",
+      "en": "Gladly. So, what time do I give you — sorry, give YOU — the progress update?"
+     },
+     {
+      "who": "Élodie",
+      "fr": "À quatorze heures. Je te préviens, Karim va te challenger sur les délais.",
+      "en": "At two. Fair warning: Karim is going to grill you on the deadlines."
+     },
+     {
+      "who": "Antoine",
+      "fr": "T'inquiète, j'ai préparé mes réponses. Et à midi, on mange où ?",
+      "en": "Don't worry, I've got my answers ready. And where are we eating at noon?"
+     },
+     {
+      "who": "Élodie",
+      "fr": "Au bouchon d'à côté, évidemment ! T'es à Lyon, mon grand.",
+      "en": "At the bouchon next door, obviously! You're in Lyon, my friend."
+     },
+     {
+      "who": "Antoine",
+      "fr": "Génial. Et vendredi, c'est moi qui offre le pot. Santé d'avance !",
+      "en": "Brilliant. And on Friday, drinks are on me. Cheers in advance!"
+     }
+    ]
+   },
+   "culture": "In France, real integration into a team happens at the lunch table and at the 'pot', not in the meeting room — turning down these invitations can cost you more than a weak presentation. Navigating the tu/vous switch gracefully, and eating whatever the local 'bouchon' serves, marks you as someone who gets it.",
+   "mission": "Review week: re-listen to the dialogue, clear your flashcards, then do a free Talk session using this week's theme. Read the culture note — it's your mingle fuel.",
+   "checkpoint": "Run a complete work-visit simulation entirely in French: introduce yourself to the team, present a project update, handle one objection, and hold 10 minutes of lunch small talk."
+  }
+ ],
+ "themes": [
+  "Register switching",
+  "News, culture & society",
+  "Thinking in French",
+  "Project week in France"
+ ]
+}

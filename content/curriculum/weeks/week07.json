@@ -1,0 +1,58 @@
+{
+  "week": 7,
+  "month": 2,
+  "cefr": "A1",
+  "theme": "Shopping & money",
+  "title": "Buying things without pointing",
+  "grammar": {
+    "title": "Faire, prendre, vouloir, pouvoir — the power four",
+    "explain": "Four irregular verbs unlock hundreds of sentences. 'Faire' (to do/make) is everywhere: 'faire les courses' (grocery shopping), 'ça fait combien ?' (how much is that?). 'Prendre' (to take/have): 'je prends ça'. 'Vouloir' (to want) and 'pouvoir' (can) give polite requests: 'je peux essayer ?' (can I try?). Learn them as spoken chunks, not conjugation tables.",
+    "examples": [
+      {"fr": "Ça fait combien ?", "en": "How much does that come to?"},
+      {"fr": "Je peux essayer, s'il vous plaît ?", "en": "Can I try it on, please?"},
+      {"fr": "Je veux bien un sac.", "en": "I'll gladly take a bag."},
+      {"fr": "On fait les courses ce soir ?", "en": "Shall we do groceries tonight?"},
+      {"fr": "Vous prenez la carte ?", "en": "Do you take card?"}
+    ]
+  },
+  "vocab": [
+    {"fr": "les courses", "en": "groceries / shopping"},
+    {"fr": "le marché", "en": "the (open-air) market"},
+    {"fr": "acheter", "en": "to buy"},
+    {"fr": "payer", "en": "to pay"},
+    {"fr": "coûter", "en": "to cost"},
+    {"fr": "cher / pas cher", "en": "expensive / cheap"},
+    {"fr": "le prix", "en": "price"},
+    {"fr": "en espèces / par carte", "en": "in cash / by card"},
+    {"fr": "un kilo de / une barquette de", "en": "a kilo of / a tub of"},
+    {"fr": "la taille", "en": "size (clothes)"},
+    {"fr": "essayer", "en": "to try (on)"},
+    {"fr": "trop grand / trop petit", "en": "too big / too small"},
+    {"fr": "les soldes", "en": "the sales"},
+    {"fr": "un sac", "en": "a bag"}
+  ],
+  "phrases": [
+    {"fr": "C'est combien, les tomates ?", "en": "How much are the tomatoes?"},
+    {"fr": "Je vais prendre un kilo, s'il vous plaît.", "en": "I'll take a kilo, please."},
+    {"fr": "C'est un peu cher, non ?", "en": "It's a bit expensive, isn't it?"},
+    {"fr": "Vous avez ça en plus grand ?", "en": "Do you have this in a bigger size?"},
+    {"fr": "Je peux payer par carte ?", "en": "Can I pay by card?"},
+    {"fr": "Je regarde juste, merci.", "en": "I'm just looking, thanks."},
+    {"fr": "Gardez la monnaie.", "en": "Keep the change."}
+  ],
+  "dialogue": {
+    "title": "Sunday market",
+    "lines": [
+      {"who": "Marchand", "fr": "Allez-y, goûtez ! Elles sont bonnes, mes fraises !", "en": "Go on, taste! My strawberries are good!"},
+      {"who": "Anthony", "fr": "Mmm, délicieuses ! C'est combien, la barquette ?", "en": "Mmm, delicious! How much is the tub?"},
+      {"who": "Marchand", "fr": "Trois cinquante. Deux pour six euros !", "en": "Three fifty. Two for six euros!"},
+      {"who": "Anthony", "fr": "Allez, je prends deux barquettes.", "en": "Alright, I'll take two tubs."},
+      {"who": "Marchand", "fr": "Et avec ça ? J'ai du bon fromage de chèvre.", "en": "Anything else? I've got good goat cheese."},
+      {"who": "Anthony", "fr": "Pourquoi pas ! Un petit, s'il vous plaît. Ça fait combien en tout ?", "en": "Why not! A small one, please. How much all together?"},
+      {"who": "Marchand", "fr": "Dix euros tout rond. Vous payez comment ?", "en": "Ten euros even. How are you paying?"},
+      {"who": "Anthony", "fr": "En espèces. Voilà. Merci, bonne journée !", "en": "In cash. Here you go. Thanks, have a good day!"}
+    ]
+  },
+  "culture": "The weekly open-air market is where French life happens — vendors offer tastes, expect a little chat, and 'Et avec ça ?' (anything else?) is the classic refrain. Cards are accepted almost everywhere now, but tiny market stalls may still prefer cash.",
+  "scenario_hint": "In Talk, do a market scenario: ask prices, taste something, get talked into buying more than planned, and close politely."
+}

@@ -1,0 +1,58 @@
+{
+  "week": 28,
+  "month": 7,
+  "cefr": "B1",
+  "theme": "Retelling & gossip",
+  "title": "He said, she said: the art of retelling",
+  "grammar": {
+    "title": "Le discours indirect — il m'a dit que, elle m'a demandé si",
+    "explain": "To retell what someone said, use 'il/elle m'a dit que' and shift the tense back one step: present becomes imparfait ('il m'a dit qu'il était fatigué'), passé composé becomes plus-que-parfait, and future becomes conditional ('il a dit qu'il viendrait'). For reported questions, use 'demander si' for yes/no questions and 'demander de + infinitive' for requests: 'elle m'a demandé de la rappeler'. To pass on unverified news — the heart of good gossip — open with 'il paraît que' (apparently) or 'soi-disant' (supposedly), which politely signal you're not vouching for it. Master this and you can retell any conversation, which is half of what French small talk is made of.",
+    "examples": [
+      {"fr": "Il m'a dit qu'il était fatigué.", "en": "He told me he was tired."},
+      {"fr": "Elle m'a demandé si j'étais libre samedi.", "en": "She asked me if I was free on Saturday."},
+      {"fr": "Il a dit qu'il viendrait vers vingt heures.", "en": "He said he'd come around 8 p.m."},
+      {"fr": "Elle m'a demandé de la rappeler.", "en": "She asked me to call her back."},
+      {"fr": "Il paraît qu'ils ont rompu.", "en": "Apparently they broke up."}
+    ]
+  },
+  "vocab": [
+    {"fr": "un ragot", "en": "a piece of gossip (informal)"},
+    {"fr": "une rumeur", "en": "a rumor"},
+    {"fr": "un secret", "en": "a secret"},
+    {"fr": "une confidence", "en": "a secret shared in confidence"},
+    {"fr": "raconter", "en": "to tell (a story), to recount"},
+    {"fr": "avouer", "en": "to admit, to confess"},
+    {"fr": "jurer", "en": "to swear"},
+    {"fr": "répéter", "en": "to repeat, to pass on"},
+    {"fr": "mentir", "en": "to lie"},
+    {"fr": "promettre", "en": "to promise"},
+    {"fr": "prévenir", "en": "to warn, to let someone know"},
+    {"fr": "soi-disant", "en": "supposedly, so-called"},
+    {"fr": "il paraît que", "en": "apparently, word is"},
+    {"fr": "au courant", "en": "in the know, informed"}
+  ],
+  "phrases": [
+    {"fr": "Tu sais pas la dernière ?", "en": "Have you heard the latest?"},
+    {"fr": "Il paraît que c'est du sérieux.", "en": "Apparently it's serious."},
+    {"fr": "Il m'a dit de pas le répéter.", "en": "He told me not to repeat it."},
+    {"fr": "Elle m'a juré que c'était vrai.", "en": "She swore to me it was true."},
+    {"fr": "Je te dis ça, je te dis rien.", "en": "I'm just saying... you didn't hear it from me."},
+    {"fr": "On m'a dit que t'étais au courant.", "en": "I was told you knew."},
+    {"fr": "Motus et bouche cousue.", "en": "My lips are sealed."}
+  ],
+  "dialogue": {
+    "title": "Coffee-machine confidential",
+    "lines": [
+      {"who": "Amélie", "fr": "Romain, tu sais pas la dernière ?", "en": "Romain, have you heard the latest?"},
+      {"who": "Romain", "fr": "Non, vas-y, raconte.", "en": "No, go on, spill."},
+      {"who": "Amélie", "fr": "Il paraît que Julien quitte la boîte. Sophie m'a dit qu'il avait trouvé un poste à Bordeaux.", "en": "Word is Julien's leaving the company. Sophie told me he'd found a job in Bordeaux."},
+      {"who": "Romain", "fr": "Non ?! Mais il m'a dit la semaine dernière qu'il resterait encore un an !", "en": "No way?! But last week he told me he'd stay another year!"},
+      {"who": "Amélie", "fr": "Bah apparemment, il a changé d'avis. Elle m'a demandé si t'étais au courant, d'ailleurs.", "en": "Well, apparently he changed his mind. She asked me if you knew, by the way."},
+      {"who": "Romain", "fr": "Pas du tout. Et il part quand, soi-disant ?", "en": "No idea at all. And when's he supposedly leaving?"},
+      {"who": "Amélie", "fr": "Fin du mois. Mais elle m'a dit de rien répéter, donc motus, hein.", "en": "End of the month. But she told me not to say anything, so lips sealed, okay?"},
+      {"who": "Romain", "fr": "Promis. Enfin... je peux quand même lui demander s'il prévoit un pot de départ ?", "en": "Promise. Although... can I at least ask him if he's planning a leaving do?"}
+    ]
+  },
+  "culture": "In French offices, news travels via 'la machine à café' — the coffee machine is the unofficial newsroom, and a departing colleague is expected to throw a 'pot de départ' (farewell drinks). 'Il paraît que' is the essential hedge: it lets you share juicy news without ever vouching for it.",
+  "scenario_hint": "Share office gossip at the coffee machine, reporting what everyone said with 'il m'a dit que...' and 'elle m'a demandé si...'."
+}

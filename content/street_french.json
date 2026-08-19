@@ -1,0 +1,111 @@
+{
+  "intro": "Textbooks teach 'Ne quittez pas'. The street says 'Bouge pas'. This track teaches the French that French people actually speak — so when you land in France, real conversations sound like conversations, not like static.",
+  "modules": [
+    {
+      "id": "contractions",
+      "emoji": "✂️",
+      "title": "Contractions — how spoken French shrinks",
+      "explain": "Spoken French drops sounds aggressively. 'Tu as' becomes 't'as', 'il y a' becomes 'y'a', 'je ne sais pas' becomes 'chais pas'. Understanding these is 50% of understanding fast French.",
+      "items": [
+        {"fr": "t'as / t'es", "full": "tu as / tu es", "en": "you have / you are", "ex": "T'as vu ça ? T'es sérieux ?"},
+        {"fr": "y'a", "full": "il y a", "en": "there is/are", "ex": "Y'a du monde ce soir !"},
+        {"fr": "chais pas", "full": "je ne sais pas", "en": "I dunno", "ex": "Chais pas, on verra."},
+        {"fr": "j'suis / chuis", "full": "je suis", "en": "I'm", "ex": "Chuis crevé, moi."},
+        {"fr": "faut", "full": "il faut", "en": "gotta / need to", "ex": "Faut qu'on parte, là."},
+        {"fr": "p'tit", "full": "petit", "en": "little", "ex": "Un p'tit café ?"},
+        {"fr": "j'vais", "full": "je vais", "en": "I'm gonna", "ex": "J'vais y aller, moi."},
+        {"fr": "dropped 'ne'", "full": "ne ... pas → ... pas", "en": "negation loses 'ne'", "ex": "Je comprends pas. C'est pas grave."}
+      ]
+    },
+    {
+      "id": "fillers",
+      "emoji": "🗯️",
+      "title": "Fillers — the glue of real conversation",
+      "explain": "Native speech is full of little words that mean almost nothing and everything. Using them correctly makes you sound instantly more fluent — and buys you thinking time.",
+      "items": [
+        {"fr": "bah", "full": "", "en": "well / duh", "ex": "Bah oui, évidemment !"},
+        {"fr": "du coup", "full": "", "en": "so / as a result (the most French phrase alive)", "ex": "Du coup, on fait quoi ?"},
+        {"fr": "en fait", "full": "", "en": "actually", "ex": "En fait, c'est pas compliqué."},
+        {"fr": "genre", "full": "", "en": "like", "ex": "Il est arrivé genre à midi."},
+        {"fr": "bref", "full": "", "en": "anyway / long story short", "ex": "Bref, on a raté le train."},
+        {"fr": "quoi", "full": "", "en": "(end-of-sentence emphasis)", "ex": "C'est pas possible, quoi !"},
+        {"fr": "bon", "full": "", "en": "right / OK (starting or closing)", "ex": "Bon. On y va ?"},
+        {"fr": "hein", "full": "", "en": "right? / eh?", "ex": "C'est joli, hein ?"},
+        {"fr": "franchement", "full": "", "en": "honestly", "ex": "Franchement, c'était top."},
+        {"fr": "carrément", "full": "", "en": "totally / absolutely", "ex": "— C'était bien ? — Carrément !"}
+      ]
+    },
+    {
+      "id": "slang",
+      "emoji": "😎",
+      "title": "Everyday slang — safe with friends",
+      "explain": "Standard informal slang heard everywhere in France, from offices (coffee machine, not client meetings) to apéros. All safe among friends; avoid in formal settings.",
+      "items": [
+        {"fr": "un truc", "full": "une chose", "en": "a thing / stuff", "ex": "J'ai un truc à te dire."},
+        {"fr": "bosser", "full": "travailler", "en": "to work", "ex": "Je bosse tard ce soir."},
+        {"fr": "le boulot", "full": "le travail", "en": "work / job", "ex": "Au boulot !"},
+        {"fr": "crevé(e)", "full": "très fatigué(e)", "en": "exhausted", "ex": "Chuis crevé, j'ai mal dormi."},
+        {"fr": "le fric / la thune", "full": "l'argent", "en": "money / dough", "ex": "Ça coûte un max de fric."},
+        {"fr": "une bagnole", "full": "une voiture", "en": "a car", "ex": "On prend ma bagnole ?"},
+        {"fr": "bouffer / la bouffe", "full": "manger / la nourriture", "en": "to eat / food (grub)", "ex": "On va bouffer où ?"},
+        {"fr": "kiffer", "full": "adorer", "en": "to love / be into", "ex": "Je kiffe ce resto."},
+        {"fr": "ouf", "full": "fou (verlan)", "en": "crazy / insane", "ex": "C'était un truc de ouf !"},
+        {"fr": "chelou", "full": "louche (verlan)", "en": "weird / sketchy", "ex": "Il est chelou, ce mec."},
+        {"fr": "relou", "full": "lourd (verlan)", "en": "annoying", "ex": "C'est relou, cette réunion."},
+        {"fr": "un mec / une meuf", "full": "un homme / une femme", "en": "a guy / a girl", "ex": "C'est qui, ce mec ?"},
+        {"fr": "grave", "full": "vraiment", "en": "totally / so much", "ex": "— T'aimes ? — Grave !"},
+        {"fr": "nickel", "full": "parfait", "en": "perfect / spotless", "ex": "— Ça marche pour toi ? — Nickel !"}
+      ]
+    },
+    {
+      "id": "verlan",
+      "emoji": "🔄",
+      "title": "Verlan — French spoken backwards",
+      "explain": "Verlan flips syllables: 'l'envers' (backwards) → 'verlan'. Born in the banlieues, now everywhere in casual French. You mostly need to UNDERSTAND it; use sparingly until you're comfortable.",
+      "items": [
+        {"fr": "meuf", "full": "femme", "en": "woman / girlfriend", "ex": "Sa meuf est sympa."},
+        {"fr": "mec → keum", "full": "mec", "en": "guy (double flip!)", "ex": "C'est un keum bizarre."},
+        {"fr": "ouf", "full": "fou", "en": "crazy", "ex": "Un plan de ouf !"},
+        {"fr": "chelou", "full": "louche", "en": "shady / weird", "ex": "C'est chelou, cette histoire."},
+        {"fr": "relou", "full": "lourd", "en": "annoying / heavy", "ex": "Arrête, t'es relou !"},
+        {"fr": "vénère", "full": "énervé", "en": "angry / pissed off", "ex": "Il était trop vénère."},
+        {"fr": "cimer", "full": "merci", "en": "thanks (very casual)", "ex": "Cimer pour le café !"},
+        {"fr": "à donf", "full": "à fond", "en": "full blast / all in", "ex": "Il bosse à donf en ce moment."}
+      ]
+    },
+    {
+      "id": "reactions",
+      "emoji": "⚡",
+      "title": "Instant reactions — sound alive",
+      "explain": "Conversations are ping-pong. These tiny reactions keep you in the rally even when you're lost — and French people use them constantly.",
+      "items": [
+        {"fr": "Ah bon ?", "full": "", "en": "Oh really?", "ex": "— Il déménage. — Ah bon ?"},
+        {"fr": "C'est clair.", "full": "", "en": "Totally / for sure.", "ex": "— Trop cher, ce quartier. — C'est clair."},
+        {"fr": "Tant pis.", "full": "", "en": "Oh well / too bad.", "ex": "Pas de place ? Tant pis."},
+        {"fr": "Tant mieux !", "full": "", "en": "Even better / good!", "ex": "— Il vient plus. — Tant mieux !"},
+        {"fr": "N'importe quoi !", "full": "", "en": "Nonsense! / No way!", "ex": "— Il dit que t'as tort. — N'importe quoi !"},
+        {"fr": "Ça marche.", "full": "", "en": "Works for me / deal.", "ex": "— On dit 15h ? — Ça marche."},
+        {"fr": "T'inquiète.", "full": "ne t'inquiète pas", "en": "Don't worry (yes, it means don't worry).", "ex": "— J'ai oublié ! — T'inquiète."},
+        {"fr": "J'avoue.", "full": "", "en": "True / I admit / fair.", "ex": "— Il fait trop chaud. — J'avoue."},
+        {"fr": "Ça y est.", "full": "", "en": "That's it / done / finally.", "ex": "Ça y est, j'ai fini !"},
+        {"fr": "Oh là là", "full": "", "en": "Oh no / wow (rarely romantic, mostly annoyance!)", "ex": "Oh là là, encore une grève..."}
+      ]
+    },
+    {
+      "id": "regional",
+      "emoji": "🗺️",
+      "title": "Regional flavors — France isn't one accent",
+      "explain": "You'll mostly hear standard French, but knowing regional markers helps you mingle anywhere — and instantly charms locals.",
+      "items": [
+        {"fr": "peuchère / fada (Marseille)", "full": "", "en": "poor thing / crazy person — the South sings its vowels and pronounces final 'e'", "ex": "Oh fada, il fait chaud !"},
+        {"fr": "la cagole (Marseille)", "full": "", "en": "flashy loud girl (affectionate stereotype)", "ex": "Elle est un peu cagole, mais adorable."},
+        {"fr": "le pain au chocolat vs chocolatine", "full": "", "en": "THE national debate: Southwest says 'chocolatine', everyone else 'pain au chocolat'", "ex": "Une chocolatine, s'il vous plaît. (in Toulouse)"},
+        {"fr": "biloute (Nord/Ch'ti)", "full": "", "en": "buddy/mate in Ch'ti — the North says 'ch' for 's'", "ex": "Ça va, biloute ?"},
+        {"fr": "y (Lyon)", "full": "le/ça", "en": "Lyonnais uses 'y' as a pronoun", "ex": "J'y sais pas. (= je ne sais pas, in Lyon)"},
+        {"fr": "gone (Lyon)", "full": "enfant", "en": "kid, in Lyonnais", "ex": "C'est un gone de Lyon."},
+        {"fr": "c'est correct (Québec)", "full": "", "en": "it's fine (Québec) — plus 'char' = car, 'blonde' = girlfriend", "ex": "Ton char est correct."},
+        {"fr": "septante/nonante (Belgique/Suisse)", "full": "soixante-dix / quatre-vingt-dix", "en": "70/90 said logically in Belgium & Switzerland", "ex": "Ça coûte septante euros."}
+      ]
+    }
+  ]
+}

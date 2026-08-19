@@ -1,0 +1,59 @@
+{
+  "week": 36,
+  "month": 9,
+  "cefr": "B2",
+  "theme": "Project week in France",
+  "title": "The final mission: your week on-site in France",
+  "grammar": {
+    "title": "Tense weaving — telling the story of a project",
+    "explain": "A convincing project update weaves three tenses together: the passé composé for what got done ('on a fini les tests'), the imparfait for the background situation ('le planning était serré'), and the futur proche for next steps ('on va déployer lundi'). Add 'venir de' for what just happened ('on vient de terminer') and you can narrate any status meeting. The pattern to internalize: background in imparfait, events in passé composé, plans in futur proche. Practice it as a story arc — where we were, what we did, where we're going — and your updates will sound structured and confident.",
+    "examples": [
+      {"fr": "On vient de terminer la phase de test.", "en": "We've just finished the testing phase."},
+      {"fr": "Pendant qu'on développait, le client a changé d'avis.", "en": "While we were developing, the client changed his mind."},
+      {"fr": "On va déployer la nouvelle version lundi prochain.", "en": "We're going to roll out the new version next Monday."},
+      {"fr": "Au départ, le planning était serré, mais on a tenu les délais.", "en": "At first the schedule was tight, but we met the deadlines."},
+      {"fr": "Si tout se passe bien, on aura fini avant l'été.", "en": "If all goes well, we'll be done before summer."}
+    ]
+  },
+  "vocab": [
+    {"fr": "un déplacement professionnel", "en": "a business trip"},
+    {"fr": "accueillir", "en": "to welcome, to greet"},
+    {"fr": "faire connaissance", "en": "to get acquainted"},
+    {"fr": "un interlocuteur", "en": "a contact person, a counterpart"},
+    {"fr": "un point d'avancement", "en": "a progress update"},
+    {"fr": "une objection", "en": "an objection, a pushback"},
+    {"fr": "lever un doute", "en": "to clear up a doubt"},
+    {"fr": "un pot", "en": "office drinks (welcome, farewell, or just because)"},
+    {"fr": "trinquer", "en": "to clink glasses, to toast"},
+    {"fr": "la pause déjeuner", "en": "the lunch break (sacred in France)"},
+    {"fr": "tutoyer", "en": "to address someone with 'tu'"},
+    {"fr": "vouvoyer", "en": "to address someone with 'vous'"},
+    {"fr": "un bilan", "en": "a wrap-up, an assessment"},
+    {"fr": "les prochaines étapes", "en": "the next steps"}
+  ],
+  "phrases": [
+    {"fr": "Enchanté, je serai avec vous toute la semaine.", "en": "Nice to meet you — I'll be with you all week."},
+    {"fr": "On se tutoie ? — Bah oui, bien sûr !", "en": "Shall we use 'tu'? — Of course!"},
+    {"fr": "Je vous fais un point rapide sur l'avancement.", "en": "Let me give you a quick progress update."},
+    {"fr": "Bonne question, je reviens vers vous là-dessus.", "en": "Good question — I'll get back to you on that."},
+    {"fr": "On va déjeuner ? Il est midi et demi.", "en": "Shall we go to lunch? It's half past twelve."},
+    {"fr": "Santé ! Et merci pour l'accueil.", "en": "Cheers! And thanks for the warm welcome."},
+    {"fr": "On fait le bilan vendredi, avant mon départ.", "en": "We'll do the wrap-up on Friday, before I leave."}
+  ],
+  "dialogue": {
+    "title": "First day on-site in Lyon",
+    "lines": [
+      {"who": "Élodie", "fr": "Antoine ? Bienvenue à Lyon ! Le voyage s'est bien passé ?", "en": "Antoine? Welcome to Lyon! Did you have a good trip?"},
+      {"who": "Antoine", "fr": "Nickel, merci. Un peu de retard au décollage, mais bon, je suis là.", "en": "Perfect, thanks. A slight delay at takeoff, but hey, I made it."},
+      {"who": "Élodie", "fr": "Parfait. Bon, on se tutoie, hein ? Ici, tout le monde se tutoie.", "en": "Great. Right, we'll use 'tu', yeah? Everyone here does."},
+      {"who": "Antoine", "fr": "Avec plaisir. Du coup, je vous... je TE fais le point d'avancement à quelle heure ?", "en": "Gladly. So, what time do I give you — sorry, give YOU — the progress update?"},
+      {"who": "Élodie", "fr": "À quatorze heures. Je te préviens, Karim va te challenger sur les délais.", "en": "At two. Fair warning: Karim is going to grill you on the deadlines."},
+      {"who": "Antoine", "fr": "T'inquiète, j'ai préparé mes réponses. Et à midi, on mange où ?", "en": "Don't worry, I've got my answers ready. And where are we eating at noon?"},
+      {"who": "Élodie", "fr": "Au bouchon d'à côté, évidemment ! T'es à Lyon, mon grand.", "en": "At the bouchon next door, obviously! You're in Lyon, my friend."},
+      {"who": "Antoine", "fr": "Génial. Et vendredi, c'est moi qui offre le pot. Santé d'avance !", "en": "Brilliant. And on Friday, drinks are on me. Cheers in advance!"}
+    ]
+  },
+  "culture": "In France, real integration into a team happens at the lunch table and at the 'pot', not in the meeting room — turning down these invitations can cost you more than a weak presentation. Navigating the tu/vous switch gracefully, and eating whatever the local 'bouchon' serves, marks you as someone who gets it.",
+  "scenario_hint": "Simulate your full first day on-site: arrive, get introduced to the team, negotiate the tu/vous switch, and deliver a short project update weaving past, present and future.",
+  "checkpoint": "Run a complete work-visit simulation entirely in French: introduce yourself to the team, present a project update, handle one objection, and hold 10 minutes of lunch small talk."
+}

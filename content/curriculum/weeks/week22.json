@@ -1,0 +1,58 @@
+{
+  "week": 22,
+  "month": 6,
+  "cefr": "B1",
+  "theme": "Debating & opinions",
+  "title": "Agree to disagree: debating like the French",
+  "grammar": {
+    "title": "Exprimer son opinion — penser que, trouver que, ne pas croire que",
+    "explain": "To give an opinion, use 'je pense que', 'je trouve que' or 'je crois que' followed by a normal (indicative) verb: 'je trouve que c'est cher'. The twist: when the opinion verb is negative, French switches to the subjunctive because you're casting doubt — 'je ne pense pas que ce soit cher'. Soften or hedge with 'à mon avis' (in my opinion), 'ça dépend' (it depends), and 'j'avoue' (I'll admit). To agree or push back, French friends use short punchy reactions: 't'as raison', 'pas faux', 'mouais', 'n'importe quoi !'. A good French debate is fast, direct, and nobody gets offended.",
+    "examples": [
+      {"fr": "Je trouve que c'est une super idée.", "en": "I think it's a great idea."},
+      {"fr": "Je ne pense pas que ce soit une bonne solution.", "en": "I don't think that's a good solution."},
+      {"fr": "T'as raison, mais y'a un truc qui me gêne.", "en": "You're right, but something bothers me."},
+      {"fr": "À mon avis, ça va pas marcher.", "en": "In my opinion, it's not gonna work."},
+      {"fr": "Je suis pas sûr que ça vaille le coup.", "en": "I'm not sure it's worth it."}
+    ]
+  },
+  "vocab": [
+    {"fr": "un avis", "en": "an opinion"},
+    {"fr": "un point de vue", "en": "a point of view"},
+    {"fr": "un argument", "en": "an argument, a point"},
+    {"fr": "un débat", "en": "a debate"},
+    {"fr": "un désaccord", "en": "a disagreement"},
+    {"fr": "convaincre", "en": "to convince"},
+    {"fr": "avoir raison", "en": "to be right"},
+    {"fr": "avoir tort", "en": "to be wrong"},
+    {"fr": "exagérer", "en": "to exaggerate, to go too far"},
+    {"fr": "franchement", "en": "frankly, honestly"},
+    {"fr": "par contre", "en": "on the other hand"},
+    {"fr": "quand même", "en": "still, all the same"},
+    {"fr": "ça dépend", "en": "it depends"},
+    {"fr": "d'accord", "en": "agreed, okay"}
+  ],
+  "phrases": [
+    {"fr": "Je suis d'accord avec toi.", "en": "I agree with you."},
+    {"fr": "T'as raison, j'avoue.", "en": "You're right, I'll admit."},
+    {"fr": "Mouais, chais pas trop.", "en": "Meh, I dunno. (skeptical)"},
+    {"fr": "Ça dépend, en fait.", "en": "It depends, actually."},
+    {"fr": "N'importe quoi !", "en": "That's nonsense!"},
+    {"fr": "Pas faux.", "en": "Fair point."},
+    {"fr": "Après, c'est toi qui vois.", "en": "Then again, it's your call."}
+  ],
+  "dialogue": {
+    "title": "Streaming vs. the big screen",
+    "lines": [
+      {"who": "Thomas", "fr": "Franchement, le ciné, c'est fini. Avec le streaming, ça sert plus à rien.", "en": "Honestly, movie theaters are done. With streaming, there's no point anymore."},
+      {"who": "Nadia", "fr": "N'importe quoi ! Le grand écran, l'ambiance... c'est pas pareil du tout.", "en": "Nonsense! The big screen, the atmosphere... it's not the same at all."},
+      {"who": "Thomas", "fr": "Mouais... T'as vu le prix de la place ? Douze euros, genre.", "en": "Meh... Have you seen ticket prices? Like, twelve euros."},
+      {"who": "Nadia", "fr": "Pas faux. Mais je trouve que certains films méritent la salle.", "en": "Fair point. But I think some movies deserve the theater."},
+      {"who": "Thomas", "fr": "Ça dépend lesquels, en fait. Les gros films d'action, ok, j'avoue.", "en": "Depends which ones, actually. Big action movies, okay, I'll admit."},
+      {"who": "Nadia", "fr": "Tu vois ! Au fond, t'es d'accord avec moi.", "en": "See! Deep down you agree with me."},
+      {"who": "Thomas", "fr": "Bah non, je dis juste que t'as pas complètement tort. Nuance.", "en": "Well no, I'm just saying you're not completely wrong. Big difference."},
+      {"who": "Nadia", "fr": "Bref. On se fait une toile samedi ? C'est moi qui invite.", "en": "Anyway. Wanna catch a movie Saturday? My treat."}
+    ]
+  },
+  "culture": "Debating is practically a national sport in France — disagreeing openly at the dinner table isn't rude, it's a sign you're engaged and taking the other person seriously. A heated argument about films or politics often ends with 'bon, on mange ?' and zero hard feelings.",
+  "scenario_hint": "Debate a hot take (streaming vs. cinema, city vs. countryside) with a French friend, agreeing, disagreeing, and hedging naturally."
+}

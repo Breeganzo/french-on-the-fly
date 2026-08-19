@@ -1,0 +1,59 @@
+{
+  "week": 4,
+  "month": 1,
+  "cefr": "A1",
+  "theme": "City & directions",
+  "title": "Finding your way (and surviving French numbers)",
+  "grammar": {
+    "title": "Aller (to go) + à/au/à la + numbers 70-100",
+    "explain": "Aller is irregular and essential: 'je vais, tu vas, on va, vous allez'. 'À' (to/at) contracts with 'le' to make 'au' ('au bureau' — to the office) and stays 'à la' with feminine nouns ('à la gare'). Numbers 70-99 are famously weird: 70 = soixante-dix (60+10), 80 = quatre-vingts (4×20), 90 = quatre-vingt-dix (4×20+10). Laugh at them, then drill them — prices and addresses depend on it.",
+    "examples": [
+      {"fr": "Je vais au bureau.", "en": "I'm going to the office."},
+      {"fr": "On va à la gare.", "en": "We're going to the station."},
+      {"fr": "Vous allez où ?", "en": "Where are you going?"},
+      {"fr": "C'est à quatre-vingt-dix euros.", "en": "It's 90 euros."},
+      {"fr": "Le bus soixante-douze arrive.", "en": "Bus 72 is coming."}
+    ]
+  },
+  "vocab": [
+    {"fr": "où", "en": "where"},
+    {"fr": "la gare", "en": "train station"},
+    {"fr": "le métro", "en": "the metro"},
+    {"fr": "l'arrêt de bus", "en": "bus stop"},
+    {"fr": "la rue", "en": "street"},
+    {"fr": "à gauche / à droite", "en": "left / right"},
+    {"fr": "tout droit", "en": "straight ahead"},
+    {"fr": "près de / loin de", "en": "near / far from"},
+    {"fr": "ici / là-bas", "en": "here / over there"},
+    {"fr": "la pharmacie", "en": "pharmacy"},
+    {"fr": "le supermarché", "en": "supermarket"},
+    {"fr": "un billet / un ticket", "en": "a (train) ticket / (metro) ticket"},
+    {"fr": "la sortie", "en": "exit"},
+    {"fr": "perdu(e)", "en": "lost"}
+  ],
+  "phrases": [
+    {"fr": "Excusez-moi, je cherche la gare.", "en": "Excuse me, I'm looking for the station."},
+    {"fr": "C'est loin d'ici ?", "en": "Is it far from here?"},
+    {"fr": "Vous pouvez me montrer sur la carte ?", "en": "Can you show me on the map?"},
+    {"fr": "C'est quelle direction ?", "en": "Which direction is it?"},
+    {"fr": "Je suis un peu perdu.", "en": "I'm a bit lost."},
+    {"fr": "Un ticket, s'il vous plaît.", "en": "One ticket, please."},
+    {"fr": "Ça prend combien de temps ?", "en": "How long does it take?"}
+  ],
+  "dialogue": {
+    "title": "Lost near the métro",
+    "lines": [
+      {"who": "Anthony", "fr": "Excusez-moi, madame. Je cherche la station Châtelet.", "en": "Excuse me, ma'am. I'm looking for Châtelet station."},
+      {"who": "Inès", "fr": "Châtelet ? C'est tout droit, puis à gauche après la pharmacie.", "en": "Châtelet? Straight ahead, then left after the pharmacy."},
+      {"who": "Anthony", "fr": "C'est loin d'ici ?", "en": "Is it far from here?"},
+      {"who": "Inès", "fr": "Non, non, cinq minutes à pied, c'est tout près.", "en": "No, no, five minutes on foot, it's really close."},
+      {"who": "Anthony", "fr": "Super. Et pour un ticket, je fais comment ?", "en": "Great. And how do I get a ticket?"},
+      {"who": "Inès", "fr": "Y'a des machines à l'entrée, elles parlent anglais aussi.", "en": "There are machines at the entrance, they speak English too."},
+      {"who": "Anthony", "fr": "Parfait. Merci beaucoup, madame !", "en": "Perfect. Thank you so much, ma'am!"},
+      {"who": "Inès", "fr": "De rien, bonne journée !", "en": "You're welcome, have a good day!"}
+    ]
+  },
+  "culture": "Parisians have a rushed reputation, but a polite 'Excusez-moi de vous déranger' (sorry to bother you) opens almost every door. In the métro, stand right on escalators — the left side is for walkers, and this rule is enforced by glares.",
+  "scenario_hint": "In Talk, do the Métro scenario: you're lost, ask directions, ask how far it is and where to buy a ticket.",
+  "checkpoint": "Month 1 checkpoint: greet, introduce yourself, order lunch and ask your way — four scenes back-to-back without switching to English."
+}

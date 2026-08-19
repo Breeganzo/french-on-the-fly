@@ -1,0 +1,11 @@
+# secrets — NEVER commit these
+.env
+.streamlit/secrets.toml
+
+# local data & caches
+data/
+__pycache__/
+*.pyc
+.venv/
+.hf_readme.md
+.claude/

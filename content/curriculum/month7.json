@@ -1,0 +1,1916 @@
+{
+ "month": 7,
+ "cefr": "B1",
+ "lessons": [
+  {
+   "week": 25,
+   "month": 7,
+   "cefr": "B1",
+   "theme": "Polite requests & advice",
+   "day": 145,
+   "id": "w25d1",
+   "title": "Would you, could you: the conditional — New ground I",
+   "kind": "new",
+   "grammar": {
+    "title": "Le conditionnel présent — politesse, conseils, hypothèses",
+    "explain": "The conditional is your politeness and advice machine. Build it from the future stem (usually the infinitive) plus the imparfait endings: 'je voudrais', 'tu devrais', 'on pourrait', 'ça serait'. Use 'je voudrais' instead of 'je veux' for any request to a stranger — it's the difference between 'I want' and 'I'd like'. Use 'tu devrais' to give advice, 'on pourrait' to suggest plans, and 'ça serait bien' to float ideas without pressure. It also softens refusals and daydreams: 'j'aurais bien aimé, mais...' (I would've loved to, but...).",
+    "examples": [
+     {
+      "fr": "Je voudrais un café, s'il vous plaît.",
+      "en": "I'd like a coffee, please."
+     },
+     {
+      "fr": "Tu devrais te reposer un peu.",
+      "en": "You should rest a bit."
+     },
+     {
+      "fr": "Ça serait bien qu'on parte tôt.",
+      "en": "It'd be good if we left early."
+     },
+     {
+      "fr": "On pourrait aller à la plage ce week-end.",
+      "en": "We could go to the beach this weekend."
+     },
+     {
+      "fr": "À ta place, je dirais oui.",
+      "en": "If I were you, I'd say yes."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "un conseil",
+     "en": "a piece of advice"
+    },
+    {
+     "fr": "une suggestion",
+     "en": "a suggestion"
+    },
+    {
+     "fr": "une demande",
+     "en": "a request"
+    },
+    {
+     "fr": "une hypothèse",
+     "en": "a hypothesis, a what-if"
+    },
+    {
+     "fr": "poli / polie",
+     "en": "polite"
+    },
+    {
+     "fr": "proposer",
+     "en": "to suggest, to offer"
+    },
+    {
+     "fr": "conseiller",
+     "en": "to advise"
+    }
+   ],
+   "mission": "Read the grammar point aloud, listen to every example, then add today's vocab to your flashcards. Say each word out loud 3 times."
+  },
+  {
+   "week": 25,
+   "month": 7,
+   "cefr": "B1",
+   "theme": "Polite requests & advice",
+   "day": 146,
+   "id": "w25d2",
+   "title": "Would you, could you: the conditional — New ground II",
+   "kind": "new",
+   "vocab": [
+    {
+     "fr": "déranger",
+     "en": "to bother, to disturb"
+    },
+    {
+     "fr": "oser",
+     "en": "to dare"
+    },
+    {
+     "fr": "rêver",
+     "en": "to dream"
+    },
+    {
+     "fr": "éventuellement",
+     "en": "possibly, potentially"
+    },
+    {
+     "fr": "volontiers",
+     "en": "gladly, with pleasure"
+    },
+    {
+     "fr": "au cas où",
+     "en": "just in case"
+    },
+    {
+     "fr": "à ta place",
+     "en": "if I were you, in your shoes"
+    }
+   ],
+   "phrases": [
+    {
+     "fr": "Je voudrais un renseignement, s'il vous plaît.",
+     "en": "I'd like some information, please."
+    },
+    {
+     "fr": "Tu pourrais me filer un coup de main ?",
+     "en": "Could you give me a hand? (informal)"
+    },
+    {
+     "fr": "Ça te dirait d'aller boire un verre ?",
+     "en": "How about going for a drink?"
+    },
+    {
+     "fr": "Tu devrais laisser tomber.",
+     "en": "You should let it go."
+    },
+    {
+     "fr": "Ça serait top !",
+     "en": "That'd be awesome!"
+    },
+    {
+     "fr": "J'aurais bien aimé, mais je peux pas.",
+     "en": "I would've loved to, but I can't."
+    },
+    {
+     "fr": "Ce serait pas de refus.",
+     "en": "I wouldn't say no to that."
+    }
+   ],
+   "mission": "Learn today's vocab, then the phrases — these are chunks to memorize whole. Listen and repeat each phrase until it flows."
+  },
+  {
+   "week": 25,
+   "month": 7,
+   "cefr": "B1",
+   "theme": "Polite requests & advice",
+   "day": 147,
+   "id": "w25d3",
+   "title": "Would you, could you: the conditional — Dialogue day",
+   "kind": "dialogue",
+   "dialogue": {
+    "title": "Asking for a raise (with backup)",
+    "lines": [
+     {
+      "who": "Antoine",
+      "fr": "Chloé, t'aurais deux minutes ? J'aurais besoin d'un conseil.",
+      "en": "Chloé, got two minutes? I could use some advice."
+     },
+     {
+      "who": "Chloé",
+      "fr": "Bah vas-y, je t'écoute.",
+      "en": "Sure, go ahead, I'm listening."
+     },
+     {
+      "who": "Antoine",
+      "fr": "Je voudrais demander une augmentation, mais j'ose pas trop.",
+      "en": "I'd like to ask for a raise, but I don't quite dare."
+     },
+     {
+      "who": "Chloé",
+      "fr": "Tu devrais foncer ! Ça fait deux ans que t'as rien eu.",
+      "en": "You should go for it! It's been two years since you got anything."
+     },
+     {
+      "who": "Antoine",
+      "fr": "Ouais... Et je dirais quoi, concrètement ?",
+      "en": "Yeah... And what would I actually say?"
+     },
+     {
+      "who": "Chloé",
+      "fr": "À ta place, je listerais tout ce que t'as fait cette année.",
+      "en": "If I were you, I'd list everything you've done this year."
+     },
+     {
+      "who": "Antoine",
+      "fr": "Pas bête. Et si elle dit non, je fais quoi ?",
+      "en": "Not a bad idea. And if she says no, what do I do?"
+     },
+     {
+      "who": "Chloé",
+      "fr": "Bah tu pourrais négocier du télétravail. Ce serait déjà pas mal, non ?",
+      "en": "Well, you could negotiate some remote days. That'd already be something, right?"
+     }
+    ]
+   },
+   "mission": "Listen to the full dialogue twice. Then SHADOW it: play each line and speak along, copying the rhythm. Finish by recording the longest line in the Pronunciation Studio."
+  },
+  {
+   "week": 25,
+   "month": 7,
+   "cefr": "B1",
+   "theme": "Polite requests & advice",
+   "day": 148,
+   "id": "w25d4",
+   "title": "Would you, could you: the conditional — Drill day",
+   "kind": "drill",
+   "grammar": {
+    "title": "Le conditionnel présent — politesse, conseils, hypothèses",
+    "explain": "The conditional is your politeness and advice machine. Build it from the future stem (usually the infinitive) plus the imparfait endings: 'je voudrais', 'tu devrais', 'on pourrait', 'ça serait'. Use 'je voudrais' instead of 'je veux' for any request to a stranger — it's the difference between 'I want' and 'I'd like'. Use 'tu devrais' to give advice, 'on pourrait' to suggest plans, and 'ça serait bien' to float ideas without pressure. It also softens refusals and daydreams: 'j'aurais bien aimé, mais...' (I would've loved to, but...).",
+    "examples": [
+     {
+      "fr": "Je voudrais un café, s'il vous plaît.",
+      "en": "I'd like a coffee, please."
+     },
+     {
+      "fr": "Tu devrais te reposer un peu.",
+      "en": "You should rest a bit."
+     },
+     {
+      "fr": "Ça serait bien qu'on parte tôt.",
+      "en": "It'd be good if we left early."
+     },
+     {
+      "fr": "On pourrait aller à la plage ce week-end.",
+      "en": "We could go to the beach this weekend."
+     },
+     {
+      "fr": "À ta place, je dirais oui.",
+      "en": "If I were you, I'd say yes."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "un conseil",
+     "en": "a piece of advice"
+    },
+    {
+     "fr": "une suggestion",
+     "en": "a suggestion"
+    },
+    {
+     "fr": "une demande",
+     "en": "a request"
+    },
+    {
+     "fr": "une hypothèse",
+     "en": "a hypothesis, a what-if"
+    },
+    {
+     "fr": "poli / polie",
+     "en": "polite"
+    },
+    {
+     "fr": "proposer",
+     "en": "to suggest, to offer"
+    },
+    {
+     "fr": "conseiller",
+     "en": "to advise"
+    },
+    {
+     "fr": "déranger",
+     "en": "to bother, to disturb"
+    },
+    {
+     "fr": "oser",
+     "en": "to dare"
+    },
+    {
+     "fr": "rêver",
+     "en": "to dream"
+    },
+    {
+     "fr": "éventuellement",
+     "en": "possibly, potentially"
+    },
+    {
+     "fr": "volontiers",
+     "en": "gladly, with pleasure"
+    },
+    {
+     "fr": "au cas où",
+     "en": "just in case"
+    },
+    {
+     "fr": "à ta place",
+     "en": "if I were you, in your shoes"
+    }
+   ],
+   "mission": "Heavy drill day: clear your flashcard queue, run a conjugation sprint, and do a listening drill. Short lesson, long practice."
+  },
+  {
+   "week": 25,
+   "month": 7,
+   "cefr": "B1",
+   "theme": "Polite requests & advice",
+   "day": 149,
+   "id": "w25d5",
+   "title": "Would you, could you: the conditional — Scenario day",
+   "kind": "scenario",
+   "phrases": [
+    {
+     "fr": "Je voudrais un renseignement, s'il vous plaît.",
+     "en": "I'd like some information, please."
+    },
+    {
+     "fr": "Tu pourrais me filer un coup de main ?",
+     "en": "Could you give me a hand? (informal)"
+    },
+    {
+     "fr": "Ça te dirait d'aller boire un verre ?",
+     "en": "How about going for a drink?"
+    },
+    {
+     "fr": "Tu devrais laisser tomber.",
+     "en": "You should let it go."
+    },
+    {
+     "fr": "Ça serait top !",
+     "en": "That'd be awesome!"
+    },
+    {
+     "fr": "J'aurais bien aimé, mais je peux pas.",
+     "en": "I would've loved to, but I can't."
+    },
+    {
+     "fr": "Ce serait pas de refus.",
+     "en": "I wouldn't say no to that."
+    }
+   ],
+   "scenario_hint": "Roleplay asking your boss for a raise, then politely ordering and requesting things around town, using the conditional throughout.",
+   "mission": "Roleplay asking your boss for a raise, then politely ordering and requesting things around town, using the conditional throughout."
+  },
+  {
+   "week": 25,
+   "month": 7,
+   "cefr": "B1",
+   "theme": "Polite requests & advice",
+   "day": 150,
+   "id": "w25d6",
+   "title": "Would you, could you: the conditional — Weekly review",
+   "kind": "review",
+   "vocab": [
+    {
+     "fr": "un conseil",
+     "en": "a piece of advice"
+    },
+    {
+     "fr": "une suggestion",
+     "en": "a suggestion"
+    },
+    {
+     "fr": "une demande",
+     "en": "a request"
+    },
+    {
+     "fr": "une hypothèse",
+     "en": "a hypothesis, a what-if"
+    },
+    {
+     "fr": "poli / polie",
+     "en": "polite"
+    },
+    {
+     "fr": "proposer",
+     "en": "to suggest, to offer"
+    },
+    {
+     "fr": "conseiller",
+     "en": "to advise"
+    },
+    {
+     "fr": "déranger",
+     "en": "to bother, to disturb"
+    },
+    {
+     "fr": "oser",
+     "en": "to dare"
+    },
+    {
+     "fr": "rêver",
+     "en": "to dream"
+    },
+    {
+     "fr": "éventuellement",
+     "en": "possibly, potentially"
+    },
+    {
+     "fr": "volontiers",
+     "en": "gladly, with pleasure"
+    },
+    {
+     "fr": "au cas où",
+     "en": "just in case"
+    },
+    {
+     "fr": "à ta place",
+     "en": "if I were you, in your shoes"
+    }
+   ],
+   "phrases": [
+    {
+     "fr": "Je voudrais un renseignement, s'il vous plaît.",
+     "en": "I'd like some information, please."
+    },
+    {
+     "fr": "Tu pourrais me filer un coup de main ?",
+     "en": "Could you give me a hand? (informal)"
+    },
+    {
+     "fr": "Ça te dirait d'aller boire un verre ?",
+     "en": "How about going for a drink?"
+    },
+    {
+     "fr": "Tu devrais laisser tomber.",
+     "en": "You should let it go."
+    },
+    {
+     "fr": "Ça serait top !",
+     "en": "That'd be awesome!"
+    },
+    {
+     "fr": "J'aurais bien aimé, mais je peux pas.",
+     "en": "I would've loved to, but I can't."
+    },
+    {
+     "fr": "Ce serait pas de refus.",
+     "en": "I wouldn't say no to that."
+    }
+   ],
+   "dialogue": {
+    "title": "Asking for a raise (with backup)",
+    "lines": [
+     {
+      "who": "Antoine",
+      "fr": "Chloé, t'aurais deux minutes ? J'aurais besoin d'un conseil.",
+      "en": "Chloé, got two minutes? I could use some advice."
+     },
+     {
+      "who": "Chloé",
+      "fr": "Bah vas-y, je t'écoute.",
+      "en": "Sure, go ahead, I'm listening."
+     },
+     {
+      "who": "Antoine",
+      "fr": "Je voudrais demander une augmentation, mais j'ose pas trop.",
+      "en": "I'd like to ask for a raise, but I don't quite dare."
+     },
+     {
+      "who": "Chloé",
+      "fr": "Tu devrais foncer ! Ça fait deux ans que t'as rien eu.",
+      "en": "You should go for it! It's been two years since you got anything."
+     },
+     {
+      "who": "Antoine",
+      "fr": "Ouais... Et je dirais quoi, concrètement ?",
+      "en": "Yeah... And what would I actually say?"
+     },
+     {
+      "who": "Chloé",
+      "fr": "À ta place, je listerais tout ce que t'as fait cette année.",
+      "en": "If I were you, I'd list everything you've done this year."
+     },
+     {
+      "who": "Antoine",
+      "fr": "Pas bête. Et si elle dit non, je fais quoi ?",
+      "en": "Not a bad idea. And if she says no, what do I do?"
+     },
+     {
+      "who": "Chloé",
+      "fr": "Bah tu pourrais négocier du télétravail. Ce serait déjà pas mal, non ?",
+      "en": "Well, you could negotiate some remote days. That'd already be something, right?"
+     }
+    ]
+   },
+   "culture": "In French shops and cafés, 'Bonjour' followed by 'je voudrais...' is the baseline of politeness — walking up and saying 'je veux un café' sounds abrupt, almost childish. The conditional is social lubricant: the more you soften, the smoother the interaction.",
+   "mission": "Review week: re-listen to the dialogue, clear your flashcards, then do a free Talk session using this week's theme. Read the culture note — it's your mingle fuel."
+  },
+  {
+   "week": 26,
+   "month": 7,
+   "cefr": "B1",
+   "theme": "What-ifs & plan B",
+   "day": 151,
+   "id": "w26d1",
+   "title": "What if? Si clauses and the art of plan B — New ground I",
+   "kind": "new",
+   "grammar": {
+    "title": "Les phrases avec si — si + présent / si + imparfait",
+    "explain": "Two patterns cover almost every what-if. For real, likely situations: 'si + present', then future, present or imperative — 'si t'es libre samedi, on va au marché'. For hypotheticals and daydreams: 'si + imparfait', then conditional — 'si j'avais plus de temps, je voyagerais'. Never put the future or conditional right after 'si'; French kids learn the rhyme 'les si n'aiment pas les rais'. Bonus move: 'et si on + imparfait ?' is the standard friendly way to float a suggestion — 'et si on partait un week-end à Lyon ?'.",
+    "examples": [
+     {
+      "fr": "Si t'es libre samedi, on va au marché.",
+      "en": "If you're free Saturday, we'll go to the market."
+     },
+     {
+      "fr": "S'il pleut, on annule le pique-nique.",
+      "en": "If it rains, we cancel the picnic."
+     },
+     {
+      "fr": "Si j'avais plus de temps, je voyagerais davantage.",
+      "en": "If I had more time, I'd travel more."
+     },
+     {
+      "fr": "Et si on partait un week-end à Lyon ?",
+      "en": "What if we went to Lyon for a weekend?"
+     },
+     {
+      "fr": "Si tu veux, je peux passer te prendre.",
+      "en": "If you want, I can come pick you up."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "une condition",
+     "en": "a condition"
+    },
+    {
+     "fr": "un plan B",
+     "en": "a backup plan"
+    },
+    {
+     "fr": "un compromis",
+     "en": "a compromise"
+    },
+    {
+     "fr": "une proposition",
+     "en": "an offer, a proposal"
+    },
+    {
+     "fr": "un imprévu",
+     "en": "a hitch, something unexpected"
+    },
+    {
+     "fr": "une solution",
+     "en": "a solution"
+    },
+    {
+     "fr": "négocier",
+     "en": "to negotiate"
+    }
+   ],
+   "mission": "Read the grammar point aloud, listen to every example, then add today's vocab to your flashcards. Say each word out loud 3 times."
+  },
+  {
+   "week": 26,
+   "month": 7,
+   "cefr": "B1",
+   "theme": "What-ifs & plan B",
+   "day": 152,
+   "id": "w26d2",
+   "title": "What if? Si clauses and the art of plan B — New ground II",
+   "kind": "new",
+   "vocab": [
+    {
+     "fr": "accepter",
+     "en": "to accept"
+    },
+    {
+     "fr": "refuser",
+     "en": "to refuse, to turn down"
+    },
+    {
+     "fr": "céder",
+     "en": "to give in"
+    },
+    {
+     "fr": "prévoir",
+     "en": "to plan, to anticipate"
+    },
+    {
+     "fr": "au pire",
+     "en": "worst case"
+    },
+    {
+     "fr": "au lieu de",
+     "en": "instead of"
+    },
+    {
+     "fr": "sinon",
+     "en": "otherwise, or else"
+    }
+   ],
+   "phrases": [
+    {
+     "fr": "Et si on faisait ça dimanche plutôt ?",
+     "en": "What if we did it on Sunday instead?"
+    },
+    {
+     "fr": "Si ça te va, on dit vingt heures.",
+     "en": "If that works for you, let's say 8 p.m."
+    },
+    {
+     "fr": "Au pire, on annule.",
+     "en": "Worst case, we cancel."
+    },
+    {
+     "fr": "Si j'étais toi, je dirais rien.",
+     "en": "If I were you, I wouldn't say anything."
+    },
+    {
+     "fr": "Ça marche, si tu ramènes le dessert !",
+     "en": "Deal — if you bring dessert!"
+    },
+    {
+     "fr": "Sinon, on fait comment ?",
+     "en": "Otherwise, how do we do this?"
+    },
+    {
+     "fr": "Si jamais, tiens-moi au courant.",
+     "en": "If anything comes up, keep me posted."
+    }
+   ],
+   "mission": "Learn today's vocab, then the phrases — these are chunks to memorize whole. Listen and repeat each phrase until it flows."
+  },
+  {
+   "week": 26,
+   "month": 7,
+   "cefr": "B1",
+   "theme": "What-ifs & plan B",
+   "day": 153,
+   "id": "w26d3",
+   "title": "What if? Si clauses and the art of plan B — Dialogue day",
+   "kind": "dialogue",
+   "dialogue": {
+    "title": "Negotiating the weekend getaway",
+    "lines": [
+     {
+      "who": "Julie",
+      "fr": "Bon, Mehdi, pour le week-end... Si on partait vendredi soir, ça t'irait ?",
+      "en": "Okay, Mehdi, about the weekend... If we left Friday night, would that work for you?"
+     },
+     {
+      "who": "Mehdi",
+      "fr": "Vendredi, c'est chaud, je finis tard. Et si on partait samedi matin, plutôt ?",
+      "en": "Friday's tricky, I finish late. What if we left Saturday morning instead?"
+     },
+     {
+      "who": "Julie",
+      "fr": "Mouais... Si on part samedi, on perd la moitié du séjour.",
+      "en": "Meh... If we leave Saturday, we lose half the trip."
+     },
+     {
+      "who": "Mehdi",
+      "fr": "Ok, ok. Si je pose mon vendredi aprèm, on peut partir à dix-sept heures.",
+      "en": "Okay, okay. If I take Friday afternoon off, we can leave at five."
+     },
+     {
+      "who": "Julie",
+      "fr": "Ça marche ! Par contre, ils annoncent de la pluie. Sinon, on fait quoi ?",
+      "en": "Deal! One thing though, they're forecasting rain. Otherwise, what do we do?"
+     },
+     {
+      "who": "Mehdi",
+      "fr": "Bah s'il pleut, on fait les musées. C'est notre plan B.",
+      "en": "Well, if it rains, we do the museums. That's our plan B."
+     },
+     {
+      "who": "Julie",
+      "fr": "Et si j'avais pas pensé à tout ça, hein ? Tu ferais quoi sans moi ?",
+      "en": "And what if I hadn't thought of all this, huh? What would you do without me?"
+     },
+     {
+      "who": "Mehdi",
+      "fr": "Honnêtement ? Si t'organisais pas tout, on partirait jamais nulle part.",
+      "en": "Honestly? If you didn't organize everything, we'd never go anywhere."
+     }
+    ]
+   },
+   "mission": "Listen to the full dialogue twice. Then SHADOW it: play each line and speak along, copying the rhythm. Finish by recording the longest line in the Pronunciation Studio."
+  },
+  {
+   "week": 26,
+   "month": 7,
+   "cefr": "B1",
+   "theme": "What-ifs & plan B",
+   "day": 154,
+   "id": "w26d4",
+   "title": "What if? Si clauses and the art of plan B — Drill day",
+   "kind": "drill",
+   "grammar": {
+    "title": "Les phrases avec si — si + présent / si + imparfait",
+    "explain": "Two patterns cover almost every what-if. For real, likely situations: 'si + present', then future, present or imperative — 'si t'es libre samedi, on va au marché'. For hypotheticals and daydreams: 'si + imparfait', then conditional — 'si j'avais plus de temps, je voyagerais'. Never put the future or conditional right after 'si'; French kids learn the rhyme 'les si n'aiment pas les rais'. Bonus move: 'et si on + imparfait ?' is the standard friendly way to float a suggestion — 'et si on partait un week-end à Lyon ?'.",
+    "examples": [
+     {
+      "fr": "Si t'es libre samedi, on va au marché.",
+      "en": "If you're free Saturday, we'll go to the market."
+     },
+     {
+      "fr": "S'il pleut, on annule le pique-nique.",
+      "en": "If it rains, we cancel the picnic."
+     },
+     {
+      "fr": "Si j'avais plus de temps, je voyagerais davantage.",
+      "en": "If I had more time, I'd travel more."
+     },
+     {
+      "fr": "Et si on partait un week-end à Lyon ?",
+      "en": "What if we went to Lyon for a weekend?"
+     },
+     {
+      "fr": "Si tu veux, je peux passer te prendre.",
+      "en": "If you want, I can come pick you up."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "une condition",
+     "en": "a condition"
+    },
+    {
+     "fr": "un plan B",
+     "en": "a backup plan"
+    },
+    {
+     "fr": "un compromis",
+     "en": "a compromise"
+    },
+    {
+     "fr": "une proposition",
+     "en": "an offer, a proposal"
+    },
+    {
+     "fr": "un imprévu",
+     "en": "a hitch, something unexpected"
+    },
+    {
+     "fr": "une solution",
+     "en": "a solution"
+    },
+    {
+     "fr": "négocier",
+     "en": "to negotiate"
+    },
+    {
+     "fr": "accepter",
+     "en": "to accept"
+    },
+    {
+     "fr": "refuser",
+     "en": "to refuse, to turn down"
+    },
+    {
+     "fr": "céder",
+     "en": "to give in"
+    },
+    {
+     "fr": "prévoir",
+     "en": "to plan, to anticipate"
+    },
+    {
+     "fr": "au pire",
+     "en": "worst case"
+    },
+    {
+     "fr": "au lieu de",
+     "en": "instead of"
+    },
+    {
+     "fr": "sinon",
+     "en": "otherwise, or else"
+    }
+   ],
+   "mission": "Heavy drill day: clear your flashcard queue, run a conjugation sprint, and do a listening drill. Short lesson, long practice."
+  },
+  {
+   "week": 26,
+   "month": 7,
+   "cefr": "B1",
+   "theme": "What-ifs & plan B",
+   "day": 155,
+   "id": "w26d5",
+   "title": "What if? Si clauses and the art of plan B — Scenario day",
+   "kind": "scenario",
+   "phrases": [
+    {
+     "fr": "Et si on faisait ça dimanche plutôt ?",
+     "en": "What if we did it on Sunday instead?"
+    },
+    {
+     "fr": "Si ça te va, on dit vingt heures.",
+     "en": "If that works for you, let's say 8 p.m."
+    },
+    {
+     "fr": "Au pire, on annule.",
+     "en": "Worst case, we cancel."
+    },
+    {
+     "fr": "Si j'étais toi, je dirais rien.",
+     "en": "If I were you, I wouldn't say anything."
+    },
+    {
+     "fr": "Ça marche, si tu ramènes le dessert !",
+     "en": "Deal — if you bring dessert!"
+    },
+    {
+     "fr": "Sinon, on fait comment ?",
+     "en": "Otherwise, how do we do this?"
+    },
+    {
+     "fr": "Si jamais, tiens-moi au courant.",
+     "en": "If anything comes up, keep me posted."
+    }
+   ],
+   "scenario_hint": "Negotiate a weekend trip with a friend: float ideas with 'et si on...', set conditions with 'si + present', and agree on a plan B.",
+   "mission": "Negotiate a weekend trip with a friend: float ideas with 'et si on...', set conditions with 'si + present', and agree on a plan B."
+  },
+  {
+   "week": 26,
+   "month": 7,
+   "cefr": "B1",
+   "theme": "What-ifs & plan B",
+   "day": 156,
+   "id": "w26d6",
+   "title": "What if? Si clauses and the art of plan B — Weekly review",
+   "kind": "review",
+   "vocab": [
+    {
+     "fr": "une condition",
+     "en": "a condition"
+    },
+    {
+     "fr": "un plan B",
+     "en": "a backup plan"
+    },
+    {
+     "fr": "un compromis",
+     "en": "a compromise"
+    },
+    {
+     "fr": "une proposition",
+     "en": "an offer, a proposal"
+    },
+    {
+     "fr": "un imprévu",
+     "en": "a hitch, something unexpected"
+    },
+    {
+     "fr": "une solution",
+     "en": "a solution"
+    },
+    {
+     "fr": "négocier",
+     "en": "to negotiate"
+    },
+    {
+     "fr": "accepter",
+     "en": "to accept"
+    },
+    {
+     "fr": "refuser",
+     "en": "to refuse, to turn down"
+    },
+    {
+     "fr": "céder",
+     "en": "to give in"
+    },
+    {
+     "fr": "prévoir",
+     "en": "to plan, to anticipate"
+    },
+    {
+     "fr": "au pire",
+     "en": "worst case"
+    },
+    {
+     "fr": "au lieu de",
+     "en": "instead of"
+    },
+    {
+     "fr": "sinon",
+     "en": "otherwise, or else"
+    }
+   ],
+   "phrases": [
+    {
+     "fr": "Et si on faisait ça dimanche plutôt ?",
+     "en": "What if we did it on Sunday instead?"
+    },
+    {
+     "fr": "Si ça te va, on dit vingt heures.",
+     "en": "If that works for you, let's say 8 p.m."
+    },
+    {
+     "fr": "Au pire, on annule.",
+     "en": "Worst case, we cancel."
+    },
+    {
+     "fr": "Si j'étais toi, je dirais rien.",
+     "en": "If I were you, I wouldn't say anything."
+    },
+    {
+     "fr": "Ça marche, si tu ramènes le dessert !",
+     "en": "Deal — if you bring dessert!"
+    },
+    {
+     "fr": "Sinon, on fait comment ?",
+     "en": "Otherwise, how do we do this?"
+    },
+    {
+     "fr": "Si jamais, tiens-moi au courant.",
+     "en": "If anything comes up, keep me posted."
+    }
+   ],
+   "dialogue": {
+    "title": "Negotiating the weekend getaway",
+    "lines": [
+     {
+      "who": "Julie",
+      "fr": "Bon, Mehdi, pour le week-end... Si on partait vendredi soir, ça t'irait ?",
+      "en": "Okay, Mehdi, about the weekend... If we left Friday night, would that work for you?"
+     },
+     {
+      "who": "Mehdi",
+      "fr": "Vendredi, c'est chaud, je finis tard. Et si on partait samedi matin, plutôt ?",
+      "en": "Friday's tricky, I finish late. What if we left Saturday morning instead?"
+     },
+     {
+      "who": "Julie",
+      "fr": "Mouais... Si on part samedi, on perd la moitié du séjour.",
+      "en": "Meh... If we leave Saturday, we lose half the trip."
+     },
+     {
+      "who": "Mehdi",
+      "fr": "Ok, ok. Si je pose mon vendredi aprèm, on peut partir à dix-sept heures.",
+      "en": "Okay, okay. If I take Friday afternoon off, we can leave at five."
+     },
+     {
+      "who": "Julie",
+      "fr": "Ça marche ! Par contre, ils annoncent de la pluie. Sinon, on fait quoi ?",
+      "en": "Deal! One thing though, they're forecasting rain. Otherwise, what do we do?"
+     },
+     {
+      "who": "Mehdi",
+      "fr": "Bah s'il pleut, on fait les musées. C'est notre plan B.",
+      "en": "Well, if it rains, we do the museums. That's our plan B."
+     },
+     {
+      "who": "Julie",
+      "fr": "Et si j'avais pas pensé à tout ça, hein ? Tu ferais quoi sans moi ?",
+      "en": "And what if I hadn't thought of all this, huh? What would you do without me?"
+     },
+     {
+      "who": "Mehdi",
+      "fr": "Honnêtement ? Si t'organisais pas tout, on partirait jamais nulle part.",
+      "en": "Honestly? If you didn't organize everything, we'd never go anywhere."
+     }
+    ]
+   },
+   "culture": "French plans are rarely booked on the first try: expect a friendly round of negotiation over dates, trains and restaurants before anything is settled. 'Et si on... ?' is the magic opener that turns a demand into an invitation.",
+   "mission": "Review week: re-listen to the dialogue, clear your flashcards, then do a free Talk session using this week's theme. Read the culture note — it's your mingle fuel."
+  },
+  {
+   "week": 27,
+   "month": 7,
+   "cefr": "B1",
+   "theme": "Describing richly",
+   "day": 157,
+   "id": "w27d1",
+   "title": "Qui, que, dont, où: painting pictures with words — New ground I",
+   "kind": "new",
+   "grammar": {
+    "title": "Les pronoms relatifs — qui, que, dont, où",
+    "explain": "Relative pronouns let you glue two ideas into one rich sentence instead of speaking in choppy bursts. Use 'qui' when the person or thing is the subject of what follows: 'le café qui fait les meilleurs croissants'. Use 'que' when it's the object: 'le film que j'ai vu'. 'Dont' replaces anything built with 'de' — 'la fille dont je t'ai parlé' (the girl I told you about, from 'parler de'). 'Où' covers places and, surprisingly, times: 'le village où j'ai grandi', 'le jour où on s'est rencontrés'.",
+    "examples": [
+     {
+      "fr": "C'est le café qui fait les meilleurs croissants du quartier.",
+      "en": "It's the café that makes the best croissants in the neighborhood."
+     },
+     {
+      "fr": "Le film que j'ai vu hier était génial.",
+      "en": "The movie I saw yesterday was great."
+     },
+     {
+      "fr": "C'est la fille dont je t'ai parlé.",
+      "en": "That's the girl I told you about."
+     },
+     {
+      "fr": "Le village où j'ai grandi est tout petit.",
+      "en": "The village where I grew up is tiny."
+     },
+     {
+      "fr": "Je me souviens du jour où on s'est rencontrés.",
+      "en": "I remember the day we met."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "un endroit",
+     "en": "a place, a spot"
+    },
+    {
+     "fr": "un quartier",
+     "en": "a neighborhood"
+    },
+    {
+     "fr": "une ambiance",
+     "en": "an atmosphere, a vibe"
+    },
+    {
+     "fr": "un souvenir",
+     "en": "a memory"
+    },
+    {
+     "fr": "un voisin / une voisine",
+     "en": "a neighbor"
+    },
+    {
+     "fr": "un inconnu / une inconnue",
+     "en": "a stranger"
+    },
+    {
+     "fr": "accueillant / accueillante",
+     "en": "welcoming"
+    }
+   ],
+   "mission": "Read the grammar point aloud, listen to every example, then add today's vocab to your flashcards. Say each word out loud 3 times."
+  },
+  {
+   "week": 27,
+   "month": 7,
+   "cefr": "B1",
+   "theme": "Describing richly",
+   "day": 158,
+   "id": "w27d2",
+   "title": "Qui, que, dont, où: painting pictures with words — New ground II",
+   "kind": "new",
+   "vocab": [
+    {
+     "fr": "chaleureux / chaleureuse",
+     "en": "warm (person, place)"
+    },
+    {
+     "fr": "animé / animée",
+     "en": "lively, bustling"
+    },
+    {
+     "fr": "paisible",
+     "en": "peaceful, quiet"
+    },
+    {
+     "fr": "bruyant / bruyante",
+     "en": "noisy"
+    },
+    {
+     "fr": "se souvenir de",
+     "en": "to remember"
+    },
+    {
+     "fr": "décrire",
+     "en": "to describe"
+    },
+    {
+     "fr": "ressembler à",
+     "en": "to look like, to resemble"
+    }
+   ],
+   "phrases": [
+    {
+     "fr": "C'est un endroit que j'adore.",
+     "en": "It's a place I love."
+    },
+    {
+     "fr": "C'est le genre de personne qui écoute vraiment.",
+     "en": "She's/he's the kind of person who really listens."
+    },
+    {
+     "fr": "Tu vois ce que je veux dire ?",
+     "en": "You know what I mean?"
+    },
+    {
+     "fr": "C'est exactement ce dont j'avais besoin.",
+     "en": "That's exactly what I needed."
+    },
+    {
+     "fr": "C'est là où on allait avant.",
+     "en": "That's where we used to go."
+    },
+    {
+     "fr": "Y'a un truc qui me chiffonne.",
+     "en": "There's something bugging me."
+    },
+    {
+     "fr": "C'est celui dont tout le monde parle.",
+     "en": "It's the one everyone's talking about."
+    }
+   ],
+   "mission": "Learn today's vocab, then the phrases — these are chunks to memorize whole. Listen and repeat each phrase until it flows."
+  },
+  {
+   "week": 27,
+   "month": 7,
+   "cefr": "B1",
+   "theme": "Describing richly",
+   "day": 159,
+   "id": "w27d3",
+   "title": "Qui, que, dont, où: painting pictures with words — Dialogue day",
+   "kind": "dialogue",
+   "dialogue": {
+    "title": "The dream apartment",
+    "lines": [
+     {
+      "who": "Élodie",
+      "fr": "Marc ! J'ai trouvé l'appart de mes rêves. Celui dont je te parlais !",
+      "en": "Marc! I found my dream apartment. The one I was telling you about!"
+     },
+     {
+      "who": "Marc",
+      "fr": "Celui qui donne sur le parc ? Sérieux ?",
+      "en": "The one overlooking the park? Seriously?"
+     },
+     {
+      "who": "Élodie",
+      "fr": "Ouais ! Y'a une cuisine qui est immense, et un balcon où tu peux manger dehors.",
+      "en": "Yeah! There's a kitchen that's huge, and a balcony where you can eat outside."
+     },
+     {
+      "who": "Marc",
+      "fr": "Et le quartier ? C'est pas celui que tu trouvais trop bruyant ?",
+      "en": "And the neighborhood? Isn't it the one you thought was too noisy?"
+     },
+     {
+      "who": "Élodie",
+      "fr": "Non, ça c'était l'autre. Là, c'est une rue où y'a que des petits commerces.",
+      "en": "No, that was the other one. This is a street with nothing but little shops."
+     },
+     {
+      "who": "Marc",
+      "fr": "Et le proprio, c'est quelqu'un de sérieux ?",
+      "en": "And the landlord, someone reliable?"
+     },
+     {
+      "who": "Élodie",
+      "fr": "C'est une dame adorable qui habite juste au-dessus. Le genre de proprio dont tout le monde rêve.",
+      "en": "She's a lovely lady who lives right upstairs. The kind of landlord everyone dreams of."
+     },
+     {
+      "who": "Marc",
+      "fr": "Bon bah, c'est quand, la crémaillère ? C'est tout ce qui m'intéresse, moi.",
+      "en": "Well then, when's the housewarming? That's all I care about."
+     }
+    ]
+   },
+   "mission": "Listen to the full dialogue twice. Then SHADOW it: play each line and speak along, copying the rhythm. Finish by recording the longest line in the Pronunciation Studio."
+  },
+  {
+   "week": 27,
+   "month": 7,
+   "cefr": "B1",
+   "theme": "Describing richly",
+   "day": 160,
+   "id": "w27d4",
+   "title": "Qui, que, dont, où: painting pictures with words — Drill day",
+   "kind": "drill",
+   "grammar": {
+    "title": "Les pronoms relatifs — qui, que, dont, où",
+    "explain": "Relative pronouns let you glue two ideas into one rich sentence instead of speaking in choppy bursts. Use 'qui' when the person or thing is the subject of what follows: 'le café qui fait les meilleurs croissants'. Use 'que' when it's the object: 'le film que j'ai vu'. 'Dont' replaces anything built with 'de' — 'la fille dont je t'ai parlé' (the girl I told you about, from 'parler de'). 'Où' covers places and, surprisingly, times: 'le village où j'ai grandi', 'le jour où on s'est rencontrés'.",
+    "examples": [
+     {
+      "fr": "C'est le café qui fait les meilleurs croissants du quartier.",
+      "en": "It's the café that makes the best croissants in the neighborhood."
+     },
+     {
+      "fr": "Le film que j'ai vu hier était génial.",
+      "en": "The movie I saw yesterday was great."
+     },
+     {
+      "fr": "C'est la fille dont je t'ai parlé.",
+      "en": "That's the girl I told you about."
+     },
+     {
+      "fr": "Le village où j'ai grandi est tout petit.",
+      "en": "The village where I grew up is tiny."
+     },
+     {
+      "fr": "Je me souviens du jour où on s'est rencontrés.",
+      "en": "I remember the day we met."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "un endroit",
+     "en": "a place, a spot"
+    },
+    {
+     "fr": "un quartier",
+     "en": "a neighborhood"
+    },
+    {
+     "fr": "une ambiance",
+     "en": "an atmosphere, a vibe"
+    },
+    {
+     "fr": "un souvenir",
+     "en": "a memory"
+    },
+    {
+     "fr": "un voisin / une voisine",
+     "en": "a neighbor"
+    },
+    {
+     "fr": "un inconnu / une inconnue",
+     "en": "a stranger"
+    },
+    {
+     "fr": "accueillant / accueillante",
+     "en": "welcoming"
+    },
+    {
+     "fr": "chaleureux / chaleureuse",
+     "en": "warm (person, place)"
+    },
+    {
+     "fr": "animé / animée",
+     "en": "lively, bustling"
+    },
+    {
+     "fr": "paisible",
+     "en": "peaceful, quiet"
+    },
+    {
+     "fr": "bruyant / bruyante",
+     "en": "noisy"
+    },
+    {
+     "fr": "se souvenir de",
+     "en": "to remember"
+    },
+    {
+     "fr": "décrire",
+     "en": "to describe"
+    },
+    {
+     "fr": "ressembler à",
+     "en": "to look like, to resemble"
+    }
+   ],
+   "mission": "Heavy drill day: clear your flashcard queue, run a conjugation sprint, and do a listening drill. Short lesson, long practice."
+  },
+  {
+   "week": 27,
+   "month": 7,
+   "cefr": "B1",
+   "theme": "Describing richly",
+   "day": 161,
+   "id": "w27d5",
+   "title": "Qui, que, dont, où: painting pictures with words — Scenario day",
+   "kind": "scenario",
+   "phrases": [
+    {
+     "fr": "C'est un endroit que j'adore.",
+     "en": "It's a place I love."
+    },
+    {
+     "fr": "C'est le genre de personne qui écoute vraiment.",
+     "en": "She's/he's the kind of person who really listens."
+    },
+    {
+     "fr": "Tu vois ce que je veux dire ?",
+     "en": "You know what I mean?"
+    },
+    {
+     "fr": "C'est exactement ce dont j'avais besoin.",
+     "en": "That's exactly what I needed."
+    },
+    {
+     "fr": "C'est là où on allait avant.",
+     "en": "That's where we used to go."
+    },
+    {
+     "fr": "Y'a un truc qui me chiffonne.",
+     "en": "There's something bugging me."
+    },
+    {
+     "fr": "C'est celui dont tout le monde parle.",
+     "en": "It's the one everyone's talking about."
+    }
+   ],
+   "scenario_hint": "Describe your dream apartment and neighborhood to a friend in rich detail, weaving in qui, que, dont and où.",
+   "mission": "Describe your dream apartment and neighborhood to a friend in rich detail, weaving in qui, que, dont and où."
+  },
+  {
+   "week": 27,
+   "month": 7,
+   "cefr": "B1",
+   "theme": "Describing richly",
+   "day": 162,
+   "id": "w27d6",
+   "title": "Qui, que, dont, où: painting pictures with words — Weekly review",
+   "kind": "review",
+   "vocab": [
+    {
+     "fr": "un endroit",
+     "en": "a place, a spot"
+    },
+    {
+     "fr": "un quartier",
+     "en": "a neighborhood"
+    },
+    {
+     "fr": "une ambiance",
+     "en": "an atmosphere, a vibe"
+    },
+    {
+     "fr": "un souvenir",
+     "en": "a memory"
+    },
+    {
+     "fr": "un voisin / une voisine",
+     "en": "a neighbor"
+    },
+    {
+     "fr": "un inconnu / une inconnue",
+     "en": "a stranger"
+    },
+    {
+     "fr": "accueillant / accueillante",
+     "en": "welcoming"
+    },
+    {
+     "fr": "chaleureux / chaleureuse",
+     "en": "warm (person, place)"
+    },
+    {
+     "fr": "animé / animée",
+     "en": "lively, bustling"
+    },
+    {
+     "fr": "paisible",
+     "en": "peaceful, quiet"
+    },
+    {
+     "fr": "bruyant / bruyante",
+     "en": "noisy"
+    },
+    {
+     "fr": "se souvenir de",
+     "en": "to remember"
+    },
+    {
+     "fr": "décrire",
+     "en": "to describe"
+    },
+    {
+     "fr": "ressembler à",
+     "en": "to look like, to resemble"
+    }
+   ],
+   "phrases": [
+    {
+     "fr": "C'est un endroit que j'adore.",
+     "en": "It's a place I love."
+    },
+    {
+     "fr": "C'est le genre de personne qui écoute vraiment.",
+     "en": "She's/he's the kind of person who really listens."
+    },
+    {
+     "fr": "Tu vois ce que je veux dire ?",
+     "en": "You know what I mean?"
+    },
+    {
+     "fr": "C'est exactement ce dont j'avais besoin.",
+     "en": "That's exactly what I needed."
+    },
+    {
+     "fr": "C'est là où on allait avant.",
+     "en": "That's where we used to go."
+    },
+    {
+     "fr": "Y'a un truc qui me chiffonne.",
+     "en": "There's something bugging me."
+    },
+    {
+     "fr": "C'est celui dont tout le monde parle.",
+     "en": "It's the one everyone's talking about."
+    }
+   ],
+   "dialogue": {
+    "title": "The dream apartment",
+    "lines": [
+     {
+      "who": "Élodie",
+      "fr": "Marc ! J'ai trouvé l'appart de mes rêves. Celui dont je te parlais !",
+      "en": "Marc! I found my dream apartment. The one I was telling you about!"
+     },
+     {
+      "who": "Marc",
+      "fr": "Celui qui donne sur le parc ? Sérieux ?",
+      "en": "The one overlooking the park? Seriously?"
+     },
+     {
+      "who": "Élodie",
+      "fr": "Ouais ! Y'a une cuisine qui est immense, et un balcon où tu peux manger dehors.",
+      "en": "Yeah! There's a kitchen that's huge, and a balcony where you can eat outside."
+     },
+     {
+      "who": "Marc",
+      "fr": "Et le quartier ? C'est pas celui que tu trouvais trop bruyant ?",
+      "en": "And the neighborhood? Isn't it the one you thought was too noisy?"
+     },
+     {
+      "who": "Élodie",
+      "fr": "Non, ça c'était l'autre. Là, c'est une rue où y'a que des petits commerces.",
+      "en": "No, that was the other one. This is a street with nothing but little shops."
+     },
+     {
+      "who": "Marc",
+      "fr": "Et le proprio, c'est quelqu'un de sérieux ?",
+      "en": "And the landlord, someone reliable?"
+     },
+     {
+      "who": "Élodie",
+      "fr": "C'est une dame adorable qui habite juste au-dessus. Le genre de proprio dont tout le monde rêve.",
+      "en": "She's a lovely lady who lives right upstairs. The kind of landlord everyone dreams of."
+     },
+     {
+      "who": "Marc",
+      "fr": "Bon bah, c'est quand, la crémaillère ? C'est tout ce qui m'intéresse, moi.",
+      "en": "Well then, when's the housewarming? That's all I care about."
+     }
+    ]
+   },
+   "culture": "The French are deeply attached to their 'quartier' — the bakery, the market, the corner café — and describing where you live often says as much about you as your job does. When you move in, you 'pendez la crémaillère': the housewarming party, named after the pot hook of old fireplaces.",
+   "mission": "Review week: re-listen to the dialogue, clear your flashcards, then do a free Talk session using this week's theme. Read the culture note — it's your mingle fuel."
+  },
+  {
+   "week": 28,
+   "month": 7,
+   "cefr": "B1",
+   "theme": "Retelling & gossip",
+   "day": 163,
+   "id": "w28d1",
+   "title": "He said, she said: the art of retelling — New ground I",
+   "kind": "new",
+   "grammar": {
+    "title": "Le discours indirect — il m'a dit que, elle m'a demandé si",
+    "explain": "To retell what someone said, use 'il/elle m'a dit que' and shift the tense back one step: present becomes imparfait ('il m'a dit qu'il était fatigué'), passé composé becomes plus-que-parfait, and future becomes conditional ('il a dit qu'il viendrait'). For reported questions, use 'demander si' for yes/no questions and 'demander de + infinitive' for requests: 'elle m'a demandé de la rappeler'. To pass on unverified news — the heart of good gossip — open with 'il paraît que' (apparently) or 'soi-disant' (supposedly), which politely signal you're not vouching for it. Master this and you can retell any conversation, which is half of what French small talk is made of.",
+    "examples": [
+     {
+      "fr": "Il m'a dit qu'il était fatigué.",
+      "en": "He told me he was tired."
+     },
+     {
+      "fr": "Elle m'a demandé si j'étais libre samedi.",
+      "en": "She asked me if I was free on Saturday."
+     },
+     {
+      "fr": "Il a dit qu'il viendrait vers vingt heures.",
+      "en": "He said he'd come around 8 p.m."
+     },
+     {
+      "fr": "Elle m'a demandé de la rappeler.",
+      "en": "She asked me to call her back."
+     },
+     {
+      "fr": "Il paraît qu'ils ont rompu.",
+      "en": "Apparently they broke up."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "un ragot",
+     "en": "a piece of gossip (informal)"
+    },
+    {
+     "fr": "une rumeur",
+     "en": "a rumor"
+    },
+    {
+     "fr": "un secret",
+     "en": "a secret"
+    },
+    {
+     "fr": "une confidence",
+     "en": "a secret shared in confidence"
+    },
+    {
+     "fr": "raconter",
+     "en": "to tell (a story), to recount"
+    },
+    {
+     "fr": "avouer",
+     "en": "to admit, to confess"
+    },
+    {
+     "fr": "jurer",
+     "en": "to swear"
+    }
+   ],
+   "mission": "Read the grammar point aloud, listen to every example, then add today's vocab to your flashcards. Say each word out loud 3 times."
+  },
+  {
+   "week": 28,
+   "month": 7,
+   "cefr": "B1",
+   "theme": "Retelling & gossip",
+   "day": 164,
+   "id": "w28d2",
+   "title": "He said, she said: the art of retelling — New ground II",
+   "kind": "new",
+   "vocab": [
+    {
+     "fr": "répéter",
+     "en": "to repeat, to pass on"
+    },
+    {
+     "fr": "mentir",
+     "en": "to lie"
+    },
+    {
+     "fr": "promettre",
+     "en": "to promise"
+    },
+    {
+     "fr": "prévenir",
+     "en": "to warn, to let someone know"
+    },
+    {
+     "fr": "soi-disant",
+     "en": "supposedly, so-called"
+    },
+    {
+     "fr": "il paraît que",
+     "en": "apparently, word is"
+    },
+    {
+     "fr": "au courant",
+     "en": "in the know, informed"
+    }
+   ],
+   "phrases": [
+    {
+     "fr": "Tu sais pas la dernière ?",
+     "en": "Have you heard the latest?"
+    },
+    {
+     "fr": "Il paraît que c'est du sérieux.",
+     "en": "Apparently it's serious."
+    },
+    {
+     "fr": "Il m'a dit de pas le répéter.",
+     "en": "He told me not to repeat it."
+    },
+    {
+     "fr": "Elle m'a juré que c'était vrai.",
+     "en": "She swore to me it was true."
+    },
+    {
+     "fr": "Je te dis ça, je te dis rien.",
+     "en": "I'm just saying... you didn't hear it from me."
+    },
+    {
+     "fr": "On m'a dit que t'étais au courant.",
+     "en": "I was told you knew."
+    },
+    {
+     "fr": "Motus et bouche cousue.",
+     "en": "My lips are sealed."
+    }
+   ],
+   "mission": "Learn today's vocab, then the phrases — these are chunks to memorize whole. Listen and repeat each phrase until it flows."
+  },
+  {
+   "week": 28,
+   "month": 7,
+   "cefr": "B1",
+   "theme": "Retelling & gossip",
+   "day": 165,
+   "id": "w28d3",
+   "title": "He said, she said: the art of retelling — Dialogue day",
+   "kind": "dialogue",
+   "dialogue": {
+    "title": "Coffee-machine confidential",
+    "lines": [
+     {
+      "who": "Amélie",
+      "fr": "Romain, tu sais pas la dernière ?",
+      "en": "Romain, have you heard the latest?"
+     },
+     {
+      "who": "Romain",
+      "fr": "Non, vas-y, raconte.",
+      "en": "No, go on, spill."
+     },
+     {
+      "who": "Amélie",
+      "fr": "Il paraît que Julien quitte la boîte. Sophie m'a dit qu'il avait trouvé un poste à Bordeaux.",
+      "en": "Word is Julien's leaving the company. Sophie told me he'd found a job in Bordeaux."
+     },
+     {
+      "who": "Romain",
+      "fr": "Non ?! Mais il m'a dit la semaine dernière qu'il resterait encore un an !",
+      "en": "No way?! But last week he told me he'd stay another year!"
+     },
+     {
+      "who": "Amélie",
+      "fr": "Bah apparemment, il a changé d'avis. Elle m'a demandé si t'étais au courant, d'ailleurs.",
+      "en": "Well, apparently he changed his mind. She asked me if you knew, by the way."
+     },
+     {
+      "who": "Romain",
+      "fr": "Pas du tout. Et il part quand, soi-disant ?",
+      "en": "No idea at all. And when's he supposedly leaving?"
+     },
+     {
+      "who": "Amélie",
+      "fr": "Fin du mois. Mais elle m'a dit de rien répéter, donc motus, hein.",
+      "en": "End of the month. But she told me not to say anything, so lips sealed, okay?"
+     },
+     {
+      "who": "Romain",
+      "fr": "Promis. Enfin... je peux quand même lui demander s'il prévoit un pot de départ ?",
+      "en": "Promise. Although... can I at least ask him if he's planning a leaving do?"
+     }
+    ]
+   },
+   "mission": "Listen to the full dialogue twice. Then SHADOW it: play each line and speak along, copying the rhythm. Finish by recording the longest line in the Pronunciation Studio."
+  },
+  {
+   "week": 28,
+   "month": 7,
+   "cefr": "B1",
+   "theme": "Retelling & gossip",
+   "day": 166,
+   "id": "w28d4",
+   "title": "He said, she said: the art of retelling — Drill day",
+   "kind": "drill",
+   "grammar": {
+    "title": "Le discours indirect — il m'a dit que, elle m'a demandé si",
+    "explain": "To retell what someone said, use 'il/elle m'a dit que' and shift the tense back one step: present becomes imparfait ('il m'a dit qu'il était fatigué'), passé composé becomes plus-que-parfait, and future becomes conditional ('il a dit qu'il viendrait'). For reported questions, use 'demander si' for yes/no questions and 'demander de + infinitive' for requests: 'elle m'a demandé de la rappeler'. To pass on unverified news — the heart of good gossip — open with 'il paraît que' (apparently) or 'soi-disant' (supposedly), which politely signal you're not vouching for it. Master this and you can retell any conversation, which is half of what French small talk is made of.",
+    "examples": [
+     {
+      "fr": "Il m'a dit qu'il était fatigué.",
+      "en": "He told me he was tired."
+     },
+     {
+      "fr": "Elle m'a demandé si j'étais libre samedi.",
+      "en": "She asked me if I was free on Saturday."
+     },
+     {
+      "fr": "Il a dit qu'il viendrait vers vingt heures.",
+      "en": "He said he'd come around 8 p.m."
+     },
+     {
+      "fr": "Elle m'a demandé de la rappeler.",
+      "en": "She asked me to call her back."
+     },
+     {
+      "fr": "Il paraît qu'ils ont rompu.",
+      "en": "Apparently they broke up."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "un ragot",
+     "en": "a piece of gossip (informal)"
+    },
+    {
+     "fr": "une rumeur",
+     "en": "a rumor"
+    },
+    {
+     "fr": "un secret",
+     "en": "a secret"
+    },
+    {
+     "fr": "une confidence",
+     "en": "a secret shared in confidence"
+    },
+    {
+     "fr": "raconter",
+     "en": "to tell (a story), to recount"
+    },
+    {
+     "fr": "avouer",
+     "en": "to admit, to confess"
+    },
+    {
+     "fr": "jurer",
+     "en": "to swear"
+    },
+    {
+     "fr": "répéter",
+     "en": "to repeat, to pass on"
+    },
+    {
+     "fr": "mentir",
+     "en": "to lie"
+    },
+    {
+     "fr": "promettre",
+     "en": "to promise"
+    },
+    {
+     "fr": "prévenir",
+     "en": "to warn, to let someone know"
+    },
+    {
+     "fr": "soi-disant",
+     "en": "supposedly, so-called"
+    },
+    {
+     "fr": "il paraît que",
+     "en": "apparently, word is"
+    },
+    {
+     "fr": "au courant",
+     "en": "in the know, informed"
+    }
+   ],
+   "mission": "Heavy drill day: clear your flashcard queue, run a conjugation sprint, and do a listening drill. Short lesson, long practice."
+  },
+  {
+   "week": 28,
+   "month": 7,
+   "cefr": "B1",
+   "theme": "Retelling & gossip",
+   "day": 167,
+   "id": "w28d5",
+   "title": "He said, she said: the art of retelling — Scenario day",
+   "kind": "scenario",
+   "phrases": [
+    {
+     "fr": "Tu sais pas la dernière ?",
+     "en": "Have you heard the latest?"
+    },
+    {
+     "fr": "Il paraît que c'est du sérieux.",
+     "en": "Apparently it's serious."
+    },
+    {
+     "fr": "Il m'a dit de pas le répéter.",
+     "en": "He told me not to repeat it."
+    },
+    {
+     "fr": "Elle m'a juré que c'était vrai.",
+     "en": "She swore to me it was true."
+    },
+    {
+     "fr": "Je te dis ça, je te dis rien.",
+     "en": "I'm just saying... you didn't hear it from me."
+    },
+    {
+     "fr": "On m'a dit que t'étais au courant.",
+     "en": "I was told you knew."
+    },
+    {
+     "fr": "Motus et bouche cousue.",
+     "en": "My lips are sealed."
+    }
+   ],
+   "scenario_hint": "Share office gossip at the coffee machine, reporting what everyone said with 'il m'a dit que...' and 'elle m'a demandé si...'.",
+   "mission": "Share office gossip at the coffee machine, reporting what everyone said with 'il m'a dit que...' and 'elle m'a demandé si...'."
+  },
+  {
+   "week": 28,
+   "month": 7,
+   "cefr": "B1",
+   "theme": "Retelling & gossip",
+   "day": 168,
+   "id": "w28d6",
+   "title": "He said, she said: the art of retelling — Weekly review",
+   "kind": "review",
+   "vocab": [
+    {
+     "fr": "un ragot",
+     "en": "a piece of gossip (informal)"
+    },
+    {
+     "fr": "une rumeur",
+     "en": "a rumor"
+    },
+    {
+     "fr": "un secret",
+     "en": "a secret"
+    },
+    {
+     "fr": "une confidence",
+     "en": "a secret shared in confidence"
+    },
+    {
+     "fr": "raconter",
+     "en": "to tell (a story), to recount"
+    },
+    {
+     "fr": "avouer",
+     "en": "to admit, to confess"
+    },
+    {
+     "fr": "jurer",
+     "en": "to swear"
+    },
+    {
+     "fr": "répéter",
+     "en": "to repeat, to pass on"
+    },
+    {
+     "fr": "mentir",
+     "en": "to lie"
+    },
+    {
+     "fr": "promettre",
+     "en": "to promise"
+    },
+    {
+     "fr": "prévenir",
+     "en": "to warn, to let someone know"
+    },
+    {
+     "fr": "soi-disant",
+     "en": "supposedly, so-called"
+    },
+    {
+     "fr": "il paraît que",
+     "en": "apparently, word is"
+    },
+    {
+     "fr": "au courant",
+     "en": "in the know, informed"
+    }
+   ],
+   "phrases": [
+    {
+     "fr": "Tu sais pas la dernière ?",
+     "en": "Have you heard the latest?"
+    },
+    {
+     "fr": "Il paraît que c'est du sérieux.",
+     "en": "Apparently it's serious."
+    },
+    {
+     "fr": "Il m'a dit de pas le répéter.",
+     "en": "He told me not to repeat it."
+    },
+    {
+     "fr": "Elle m'a juré que c'était vrai.",
+     "en": "She swore to me it was true."
+    },
+    {
+     "fr": "Je te dis ça, je te dis rien.",
+     "en": "I'm just saying... you didn't hear it from me."
+    },
+    {
+     "fr": "On m'a dit que t'étais au courant.",
+     "en": "I was told you knew."
+    },
+    {
+     "fr": "Motus et bouche cousue.",
+     "en": "My lips are sealed."
+    }
+   ],
+   "dialogue": {
+    "title": "Coffee-machine confidential",
+    "lines": [
+     {
+      "who": "Amélie",
+      "fr": "Romain, tu sais pas la dernière ?",
+      "en": "Romain, have you heard the latest?"
+     },
+     {
+      "who": "Romain",
+      "fr": "Non, vas-y, raconte.",
+      "en": "No, go on, spill."
+     },
+     {
+      "who": "Amélie",
+      "fr": "Il paraît que Julien quitte la boîte. Sophie m'a dit qu'il avait trouvé un poste à Bordeaux.",
+      "en": "Word is Julien's leaving the company. Sophie told me he'd found a job in Bordeaux."
+     },
+     {
+      "who": "Romain",
+      "fr": "Non ?! Mais il m'a dit la semaine dernière qu'il resterait encore un an !",
+      "en": "No way?! But last week he told me he'd stay another year!"
+     },
+     {
+      "who": "Amélie",
+      "fr": "Bah apparemment, il a changé d'avis. Elle m'a demandé si t'étais au courant, d'ailleurs.",
+      "en": "Well, apparently he changed his mind. She asked me if you knew, by the way."
+     },
+     {
+      "who": "Romain",
+      "fr": "Pas du tout. Et il part quand, soi-disant ?",
+      "en": "No idea at all. And when's he supposedly leaving?"
+     },
+     {
+      "who": "Amélie",
+      "fr": "Fin du mois. Mais elle m'a dit de rien répéter, donc motus, hein.",
+      "en": "End of the month. But she told me not to say anything, so lips sealed, okay?"
+     },
+     {
+      "who": "Romain",
+      "fr": "Promis. Enfin... je peux quand même lui demander s'il prévoit un pot de départ ?",
+      "en": "Promise. Although... can I at least ask him if he's planning a leaving do?"
+     }
+    ]
+   },
+   "culture": "In French offices, news travels via 'la machine à café' — the coffee machine is the unofficial newsroom, and a departing colleague is expected to throw a 'pot de départ' (farewell drinks). 'Il paraît que' is the essential hedge: it lets you share juicy news without ever vouching for it.",
+   "mission": "Review week: re-listen to the dialogue, clear your flashcards, then do a free Talk session using this week's theme. Read the culture note — it's your mingle fuel."
+  }
+ ],
+ "themes": [
+  "Polite requests & advice",
+  "What-ifs & plan B",
+  "Describing richly",
+  "Retelling & gossip"
+ ]
+}

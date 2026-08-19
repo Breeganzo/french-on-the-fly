@@ -1,0 +1,58 @@
+{
+  "week": 11,
+  "month": 3,
+  "cefr": "A1-A2",
+  "theme": "Near future (aller + infinitive) — making plans",
+  "title": "Big Plans: What You're Going to Do",
+  "grammar": {
+    "title": "Le futur proche : aller + infinitif",
+    "explain": "To talk about plans, French speakers overwhelmingly use aller in the present plus an infinitive: je vais manger, tu vas voir, on va partir — just like English « going to ». It works for tonight, next week, or even next year, as long as the plan feels real or decided. For the negative, wrap ne...pas around aller: je ne vais pas venir (in casual speech, simply je vais pas venir). Master this one structure and you can already talk about the entire future without learning any new conjugations.",
+    "examples": [
+      {"fr": "Je vais appeler ma mère ce soir.", "en": "I'm going to call my mom tonight."},
+      {"fr": "Tu vas faire quoi ce week-end ?", "en": "What are you going to do this weekend?"},
+      {"fr": "On va prendre un verre après le travail.", "en": "We're going to grab a drink after work."},
+      {"fr": "Il va pleuvoir demain.", "en": "It's going to rain tomorrow."},
+      {"fr": "Ils ne vont pas venir, finalement.", "en": "They're not going to come after all."}
+    ]
+  },
+  "vocab": [
+    {"fr": "demain", "en": "tomorrow"},
+    {"fr": "ce soir", "en": "tonight"},
+    {"fr": "la semaine prochaine", "en": "next week"},
+    {"fr": "le week-end prochain", "en": "next weekend"},
+    {"fr": "bientôt", "en": "soon"},
+    {"fr": "un projet", "en": "a plan, a project"},
+    {"fr": "un rendez-vous", "en": "an appointment, a date"},
+    {"fr": "une fête", "en": "a party"},
+    {"fr": "un anniversaire", "en": "a birthday"},
+    {"fr": "les vacances", "en": "vacation, the holidays"},
+    {"fr": "inviter", "en": "to invite"},
+    {"fr": "organiser", "en": "to organize"},
+    {"fr": "réserver", "en": "to book"},
+    {"fr": "ensemble", "en": "together"}
+  ],
+  "phrases": [
+    {"fr": "Tu vas faire quoi ce week-end ?", "en": "What are you up to this weekend?"},
+    {"fr": "On va où ce soir ?", "en": "Where are we going tonight?"},
+    {"fr": "Je vais y réfléchir.", "en": "I'll think about it."},
+    {"fr": "Ça va être génial !", "en": "It's going to be great!"},
+    {"fr": "On se voit demain ?", "en": "See you tomorrow?"},
+    {"fr": "Je vais pas pouvoir venir.", "en": "I'm not going to be able to make it."},
+    {"fr": "On va bien s'amuser.", "en": "We're going to have a great time."}
+  ],
+  "dialogue": {
+    "title": "Planning a surprise party",
+    "lines": [
+      {"who": "Manon", "fr": "Théo, c'est l'anniversaire de Sarah samedi. On va organiser quelque chose ?", "en": "Théo, it's Sarah's birthday on Saturday. Should we organize something?"},
+      {"who": "Théo", "fr": "Bonne idée ! On va faire une fête surprise chez moi.", "en": "Good idea! We'll throw a surprise party at my place."},
+      {"who": "Manon", "fr": "Parfait. Je vais m'occuper du gâteau, et toi, tu vas inviter les autres.", "en": "Perfect. I'll take care of the cake, and you'll invite the others."},
+      {"who": "Théo", "fr": "Euh... les autres ? C'est pas toi qui vas envoyer les invitations ?", "en": "Uh... the others? Aren't you the one sending the invites?"},
+      {"who": "Manon", "fr": "Non ! Toi, tu connais tout le monde. Moi, je vais acheter les décorations.", "en": "No! You know everyone. I'm going to buy the decorations."},
+      {"who": "Théo", "fr": "Bon, d'accord. Mais attention : on va rien dire à Sarah.", "en": "OK, fine. But careful: we're not telling Sarah anything."},
+      {"who": "Manon", "fr": "Évidemment ! ... Ah. Petit problème. Je vais déjeuner avec elle demain.", "en": "Obviously! ... Ah. Small problem. I'm having lunch with her tomorrow."},
+      {"who": "Théo", "fr": "Manon... tu vas garder le secret, hein ?", "en": "Manon... you ARE going to keep the secret, right?"}
+    ]
+  },
+  "culture": "In France, the birthday person often treats everyone else — at the office, turning a year older means YOU bring the croissants or the cake for your colleagues, not the other way around.",
+  "scenario_hint": "Make weekend plans with a friend: propose an activity, a day and a time, and react to their counter-proposals."
+}

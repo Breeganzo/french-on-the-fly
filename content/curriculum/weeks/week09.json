@@ -1,0 +1,58 @@
+{
+  "week": 9,
+  "month": 3,
+  "cefr": "A1-A2",
+  "theme": "Passé composé with avoir — talking about yesterday",
+  "title": "Yesterday's News: Talking About the Past",
+  "grammar": {
+    "title": "Le passé composé avec avoir",
+    "explain": "To say what you did, use the present of avoir plus a past participle: j'ai mangé, tu as fini, il a vu. Regular participles are easy: -er verbs end in -é (mangé), -ir verbs in -i (fini), -re verbs in -u (vendu). A handful of very common verbs are irregular and worth memorizing right away: fait (faire), pris (prendre), vu (voir), eu (avoir), été (être). In spoken French this is THE past tense — you'll use it every single day, so drill those participles until they're automatic.",
+    "examples": [
+      {"fr": "J'ai mangé une pizza hier soir.", "en": "I ate a pizza last night."},
+      {"fr": "Tu as vu le match ?", "en": "Did you see the game?"},
+      {"fr": "Elle a fini son travail à dix-huit heures.", "en": "She finished work at 6 p.m."},
+      {"fr": "Nous avons pris le métro.", "en": "We took the metro."},
+      {"fr": "Ils ont fait les courses ce matin.", "en": "They did the shopping this morning."}
+    ]
+  },
+  "vocab": [
+    {"fr": "hier", "en": "yesterday"},
+    {"fr": "hier soir", "en": "last night"},
+    {"fr": "ce matin", "en": "this morning"},
+    {"fr": "la semaine dernière", "en": "last week"},
+    {"fr": "le week-end", "en": "the weekend"},
+    {"fr": "faire les courses", "en": "to do the grocery shopping"},
+    {"fr": "regarder", "en": "to watch"},
+    {"fr": "manger", "en": "to eat"},
+    {"fr": "travailler", "en": "to work"},
+    {"fr": "dormir", "en": "to sleep"},
+    {"fr": "prendre", "en": "to take"},
+    {"fr": "voir", "en": "to see"},
+    {"fr": "finir", "en": "to finish"},
+    {"fr": "déjà", "en": "already"}
+  ],
+  "phrases": [
+    {"fr": "Qu'est-ce que t'as fait hier ?", "en": "What did you do yesterday?"},
+    {"fr": "J'ai passé une super journée.", "en": "I had a great day."},
+    {"fr": "J'ai rien fait de spécial.", "en": "I didn't do anything special."},
+    {"fr": "On a mangé au resto.", "en": "We ate out."},
+    {"fr": "J'ai trop dormi ce matin.", "en": "I overslept this morning."},
+    {"fr": "T'as passé un bon week-end ?", "en": "Did you have a good weekend?"},
+    {"fr": "J'ai complètement oublié !", "en": "I completely forgot!"}
+  ],
+  "dialogue": {
+    "title": "Coffee break catch-up",
+    "lines": [
+      {"who": "Léa", "fr": "Salut Hugo ! T'as passé un bon week-end ?", "en": "Hi Hugo! Did you have a good weekend?"},
+      {"who": "Hugo", "fr": "Oui, super. Samedi, j'ai fait les courses et j'ai rangé l'appart.", "en": "Yeah, great. On Saturday I did the shopping and tidied up the apartment."},
+      {"who": "Léa", "fr": "Sérieux ? C'est tout ?", "en": "Seriously? That's it?"},
+      {"who": "Hugo", "fr": "Non... j'ai aussi regardé une série. Toute la série, en fait.", "en": "No... I also watched a series. The whole series, actually."},
+      {"who": "Léa", "fr": "Toute la série ? En un week-end ?", "en": "The whole series? In one weekend?"},
+      {"who": "Hugo", "fr": "Oui, dix épisodes. J'ai même oublié de manger dimanche midi.", "en": "Yep, ten episodes. I even forgot to eat lunch on Sunday."},
+      {"who": "Léa", "fr": "Ha ! Et moi, j'ai vu personne, j'ai dormi douze heures.", "en": "Ha! As for me, I didn't see a soul and slept twelve hours."},
+      {"who": "Hugo", "fr": "Bon, on a bien mérité notre café, alors.", "en": "Well then, we've definitely earned our coffee."}
+    ]
+  },
+  "culture": "Asking « T'as passé un bon week-end ? » is the standard Monday-morning ritual in France — colleagues expect a short but genuine answer, not just a polite « fine ».",
+  "scenario_hint": "Tell a friend everything you did yesterday, using at least five different verbs in the passé composé."
+}

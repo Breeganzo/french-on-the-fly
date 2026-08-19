@@ -1,0 +1,58 @@
+{
+  "week": 30,
+  "month": 8,
+  "cefr": "B1-B2",
+  "theme": "Disagreement & negotiation",
+  "title": "Pushing back without burning bridges",
+  "grammar": {
+    "title": "The diplomatic conditional — softening what you say",
+    "explain": "To disagree in French without sounding aggressive, swap the present for the conditional: 'il faut' becomes 'il faudrait' (we should probably), 'je vois' becomes 'je verrais plutôt' (I'd rather see). Pair it with hedges like 'peut-être' and 'plutôt' and your objection lands as a suggestion. Another key move: 'je ne suis pas sûr que' triggers the subjunctive ('que ce soit') and is far more diplomatic than a flat 'non'. Finally, 'à ta place, je...' plus the conditional lets you give strong advice while pretending it's just a thought experiment.",
+    "examples": [
+      {"fr": "Je verrais plutôt les choses autrement.", "en": "I'd see things a bit differently."},
+      {"fr": "Il faudrait peut-être revoir le planning.", "en": "We should maybe rethink the schedule."},
+      {"fr": "Je ne suis pas sûr que ce soit la bonne approche.", "en": "I'm not sure that's the right approach."},
+      {"fr": "On pourrait couper la poire en deux, non ?", "en": "We could meet halfway, couldn't we?"},
+      {"fr": "À ta place, j'attendrais le retour du client.", "en": "If I were you, I'd wait for the client's feedback."}
+    ]
+  },
+  "vocab": [
+    {"fr": "un désaccord", "en": "a disagreement"},
+    {"fr": "un compromis", "en": "a compromise"},
+    {"fr": "une concession", "en": "a concession"},
+    {"fr": "céder", "en": "to give in"},
+    {"fr": "négocier", "en": "to negotiate"},
+    {"fr": "un point de blocage", "en": "a sticking point"},
+    {"fr": "une contrepartie", "en": "something in return, a trade-off"},
+    {"fr": "faire une croix sur", "en": "to give up on, to write off"},
+    {"fr": "revoir à la baisse", "en": "to scale down, to lower (expectations, a target)"},
+    {"fr": "un terrain d'entente", "en": "common ground"},
+    {"fr": "nuancer", "en": "to qualify, to add nuance"},
+    {"fr": "s'aligner", "en": "to get on the same page"},
+    {"fr": "une marge de manœuvre", "en": "room for maneuver, wiggle room"},
+    {"fr": "assouplir", "en": "to soften, to relax (a position, a rule)"}
+  ],
+  "phrases": [
+    {"fr": "Je vois ce que tu veux dire, mais...", "en": "I see what you mean, but..."},
+    {"fr": "On n'est pas obligés de trancher aujourd'hui.", "en": "We don't have to decide today."},
+    {"fr": "Coupons la poire en deux.", "en": "Let's split the difference."},
+    {"fr": "En l'état, ça me semble compliqué.", "en": "As it stands, that seems tricky to me."},
+    {"fr": "Qu'est-ce que tu proposes, concrètement ?", "en": "What do you suggest, concretely?"},
+    {"fr": "Là-dessus, je te rejoins.", "en": "On that point, I'm with you."},
+    {"fr": "OK, mais en contrepartie, on décale la deadline.", "en": "OK, but in exchange, we push the deadline."}
+  ],
+  "dialogue": {
+    "title": "The impossible deadline",
+    "lines": [
+      {"who": "Sophie", "fr": "Bon, le client veut tout pour vendredi. Je sais, je sais...", "en": "So, the client wants everything by Friday. I know, I know..."},
+      {"who": "Julien", "fr": "Vendredi ? Franchement, c'est pas jouable. On a trois jours de tests rien que sur le paiement.", "en": "Friday? Honestly, that's not doable. We've got three days of testing just on the payment module."},
+      {"who": "Sophie", "fr": "Je vois ce que tu veux dire, mais on peut pas se permettre de le braquer.", "en": "I see what you mean, but we can't afford to get his back up."},
+      {"who": "Julien", "fr": "Et moi je suis pas sûr que livrer un truc bancal, ce soit mieux, hein.", "en": "And I'm not sure shipping something shaky is any better, you know."},
+      {"who": "Sophie", "fr": "OK. Et si on livrait l'essentiel vendredi, et le paiement mardi ?", "en": "OK. What if we delivered the core on Friday, and payments on Tuesday?"},
+      {"who": "Julien", "fr": "Ça, ça me semble jouable. Mais en contrepartie, personne me rajoute de tickets d'ici là.", "en": "Now that seems doable. But in exchange, nobody piles more tickets on my plate before then."},
+      {"who": "Sophie", "fr": "Marché conclu. Je gèle le périmètre, promis.", "en": "Deal. I'll freeze the scope, promise."},
+      {"who": "Julien", "fr": "Bah tu vois, quand tu veux ! On l'a trouvé, notre terrain d'entente.", "en": "See, you can do it when you try! We found our common ground."}
+    ]
+  },
+  "culture": "In French work culture, open disagreement is not a crisis — a firm 'non' is often the opening move of a negotiation, not the end of it. What matters is form: wrap your pushback in conditionals and 'oui, mais...' and you'll be seen as rigorous rather than difficult.",
+  "scenario_hint": "Roleplay negotiating a deadline with a project manager: push back diplomatically, then propose a compromise with a 'contrepartie'."
+}

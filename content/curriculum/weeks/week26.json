@@ -1,0 +1,58 @@
+{
+  "week": 26,
+  "month": 7,
+  "cefr": "B1",
+  "theme": "What-ifs & plan B",
+  "title": "What if? Si clauses and the art of plan B",
+  "grammar": {
+    "title": "Les phrases avec si — si + présent / si + imparfait",
+    "explain": "Two patterns cover almost every what-if. For real, likely situations: 'si + present', then future, present or imperative — 'si t'es libre samedi, on va au marché'. For hypotheticals and daydreams: 'si + imparfait', then conditional — 'si j'avais plus de temps, je voyagerais'. Never put the future or conditional right after 'si'; French kids learn the rhyme 'les si n'aiment pas les rais'. Bonus move: 'et si on + imparfait ?' is the standard friendly way to float a suggestion — 'et si on partait un week-end à Lyon ?'.",
+    "examples": [
+      {"fr": "Si t'es libre samedi, on va au marché.", "en": "If you're free Saturday, we'll go to the market."},
+      {"fr": "S'il pleut, on annule le pique-nique.", "en": "If it rains, we cancel the picnic."},
+      {"fr": "Si j'avais plus de temps, je voyagerais davantage.", "en": "If I had more time, I'd travel more."},
+      {"fr": "Et si on partait un week-end à Lyon ?", "en": "What if we went to Lyon for a weekend?"},
+      {"fr": "Si tu veux, je peux passer te prendre.", "en": "If you want, I can come pick you up."}
+    ]
+  },
+  "vocab": [
+    {"fr": "une condition", "en": "a condition"},
+    {"fr": "un plan B", "en": "a backup plan"},
+    {"fr": "un compromis", "en": "a compromise"},
+    {"fr": "une proposition", "en": "an offer, a proposal"},
+    {"fr": "un imprévu", "en": "a hitch, something unexpected"},
+    {"fr": "une solution", "en": "a solution"},
+    {"fr": "négocier", "en": "to negotiate"},
+    {"fr": "accepter", "en": "to accept"},
+    {"fr": "refuser", "en": "to refuse, to turn down"},
+    {"fr": "céder", "en": "to give in"},
+    {"fr": "prévoir", "en": "to plan, to anticipate"},
+    {"fr": "au pire", "en": "worst case"},
+    {"fr": "au lieu de", "en": "instead of"},
+    {"fr": "sinon", "en": "otherwise, or else"}
+  ],
+  "phrases": [
+    {"fr": "Et si on faisait ça dimanche plutôt ?", "en": "What if we did it on Sunday instead?"},
+    {"fr": "Si ça te va, on dit vingt heures.", "en": "If that works for you, let's say 8 p.m."},
+    {"fr": "Au pire, on annule.", "en": "Worst case, we cancel."},
+    {"fr": "Si j'étais toi, je dirais rien.", "en": "If I were you, I wouldn't say anything."},
+    {"fr": "Ça marche, si tu ramènes le dessert !", "en": "Deal — if you bring dessert!"},
+    {"fr": "Sinon, on fait comment ?", "en": "Otherwise, how do we do this?"},
+    {"fr": "Si jamais, tiens-moi au courant.", "en": "If anything comes up, keep me posted."}
+  ],
+  "dialogue": {
+    "title": "Negotiating the weekend getaway",
+    "lines": [
+      {"who": "Julie", "fr": "Bon, Mehdi, pour le week-end... Si on partait vendredi soir, ça t'irait ?", "en": "Okay, Mehdi, about the weekend... If we left Friday night, would that work for you?"},
+      {"who": "Mehdi", "fr": "Vendredi, c'est chaud, je finis tard. Et si on partait samedi matin, plutôt ?", "en": "Friday's tricky, I finish late. What if we left Saturday morning instead?"},
+      {"who": "Julie", "fr": "Mouais... Si on part samedi, on perd la moitié du séjour.", "en": "Meh... If we leave Saturday, we lose half the trip."},
+      {"who": "Mehdi", "fr": "Ok, ok. Si je pose mon vendredi aprèm, on peut partir à dix-sept heures.", "en": "Okay, okay. If I take Friday afternoon off, we can leave at five."},
+      {"who": "Julie", "fr": "Ça marche ! Par contre, ils annoncent de la pluie. Sinon, on fait quoi ?", "en": "Deal! One thing though, they're forecasting rain. Otherwise, what do we do?"},
+      {"who": "Mehdi", "fr": "Bah s'il pleut, on fait les musées. C'est notre plan B.", "en": "Well, if it rains, we do the museums. That's our plan B."},
+      {"who": "Julie", "fr": "Et si j'avais pas pensé à tout ça, hein ? Tu ferais quoi sans moi ?", "en": "And what if I hadn't thought of all this, huh? What would you do without me?"},
+      {"who": "Mehdi", "fr": "Honnêtement ? Si t'organisais pas tout, on partirait jamais nulle part.", "en": "Honestly? If you didn't organize everything, we'd never go anywhere."}
+    ]
+  },
+  "culture": "French plans are rarely booked on the first try: expect a friendly round of negotiation over dates, trains and restaurants before anything is settled. 'Et si on... ?' is the magic opener that turns a demand into an invitation.",
+  "scenario_hint": "Negotiate a weekend trip with a friend: float ideas with 'et si on...', set conditions with 'si + present', and agree on a plan B."
+}

@@ -1,0 +1,58 @@
+{
+  "week": 3,
+  "month": 1,
+  "cefr": "A1",
+  "theme": "Café & food",
+  "title": "Ordering like a local",
+  "grammar": {
+    "title": "Articles: un/une/des, le/la/les + 'je voudrais'",
+    "explain": "Every French noun has a gender, and articles carry it: 'un café' (a coffee, m.), 'une bière' (a beer, f.), 'des croissants' (some croissants). 'Le/la/les' means 'the'. Don't memorize rules — learn each noun WITH its article as one sound. To order politely, 'je voudrais...' (I would like) or the very common 'je vais prendre...' (I'll have) work everywhere.",
+    "examples": [
+      {"fr": "Je voudrais un café, s'il vous plaît.", "en": "I'd like a coffee, please."},
+      {"fr": "Je vais prendre le menu du jour.", "en": "I'll have the daily set menu."},
+      {"fr": "Une carafe d'eau, s'il vous plaît.", "en": "A jug of (free) tap water, please."},
+      {"fr": "L'addition, s'il vous plaît !", "en": "The bill, please!"},
+      {"fr": "C'est pour emporter.", "en": "It's to take away."}
+    ]
+  },
+  "vocab": [
+    {"fr": "un café / un crème", "en": "an espresso / a coffee with milk"},
+    {"fr": "un thé", "en": "a tea"},
+    {"fr": "une bière", "en": "a beer"},
+    {"fr": "un verre de vin", "en": "a glass of wine"},
+    {"fr": "l'eau (une carafe d'eau)", "en": "water (jug of tap water)"},
+    {"fr": "un croissant", "en": "a croissant"},
+    {"fr": "une baguette", "en": "a baguette"},
+    {"fr": "le pain", "en": "bread"},
+    {"fr": "le fromage", "en": "cheese"},
+    {"fr": "le poulet", "en": "chicken"},
+    {"fr": "végétarien(ne)", "en": "vegetarian"},
+    {"fr": "l'addition", "en": "the bill"},
+    {"fr": "la carte", "en": "the menu (card)"},
+    {"fr": "délicieux / délicieuse", "en": "delicious"}
+  ],
+  "phrases": [
+    {"fr": "Je vais prendre un café, s'il vous plaît.", "en": "I'll have a coffee, please."},
+    {"fr": "Qu'est-ce que vous me conseillez ?", "en": "What do you recommend?"},
+    {"fr": "C'est quoi, le plat du jour ?", "en": "What's the dish of the day?"},
+    {"fr": "Je suis végétarien.", "en": "I'm vegetarian."},
+    {"fr": "C'était délicieux !", "en": "It was delicious!"},
+    {"fr": "L'addition, s'il vous plaît.", "en": "The bill, please."},
+    {"fr": "On peut payer par carte ?", "en": "Can we pay by card?"}
+  ],
+  "dialogue": {
+    "title": "Lunch at the café-brasserie",
+    "lines": [
+      {"who": "Serveur", "fr": "Bonjour ! Vous avez choisi ?", "en": "Hello! Have you decided?"},
+      {"who": "Anthony", "fr": "Bonjour ! C'est quoi, le plat du jour ?", "en": "Hello! What's today's special?"},
+      {"who": "Serveur", "fr": "Poulet rôti avec des frites. Il est très bon !", "en": "Roast chicken with fries. It's very good!"},
+      {"who": "Anthony", "fr": "Parfait, je vais prendre ça. Et une carafe d'eau, s'il vous plaît.", "en": "Perfect, I'll have that. And a jug of water, please."},
+      {"who": "Serveur", "fr": "Très bien. Et comme boisson ?", "en": "Very well. And to drink?"},
+      {"who": "Anthony", "fr": "Un café après le repas, s'il vous plaît.", "en": "A coffee after the meal, please."},
+      {"who": "Serveur", "fr": "Ça marche ! Je vous apporte ça.", "en": "You got it! I'll bring that right over."},
+      {"who": "Anthony", "fr": "Merci beaucoup !", "en": "Thank you very much!"}
+    ]
+  },
+  "culture": "In France a 'carafe d'eau' (tap water) and bread are free with a meal — just ask. Coffee comes AFTER dessert, never with it, and lunch at noon is sacred: many offices genuinely stop for it.",
+  "scenario_hint": "In Talk, do the Café scenario: ask about the menu, order a main and a drink, ask for the bill and pay by card."
+}
