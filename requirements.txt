@@ -4,6 +4,7 @@ audioop-lts>=0.2.2; python_version >= "3.13"
 groq>=0.13
 edge-tts>=6.1
 huggingface_hub>=0.27
+libsql>=0.1.11
 numpy>=1.26
 pandas>=2.2
 plotly>=5.24

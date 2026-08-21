@@ -9,10 +9,12 @@ import json
 import os
 import secrets
 import sqlite3
+import threading
 import time
 from contextlib import contextmanager
 from datetime import date, datetime, timedelta
 
+from core import config
 from core.config import DB_PATH
 
 PBKDF2_ITERATIONS = 200_000
@@ -111,8 +113,162 @@ CREATE TABLE IF NOT EXISTS assessments (
 """
 
 
+# --------------------------------------------------------------------------
+# Turso (libSQL) compatibility shim
+#
+# libsql 0.1.11 is NOT a drop-in for sqlite3, and the differences are silent:
+#   * rows come back as plain tuples -> row["email"] raises TypeError
+#   * cursors are not iterable      -> `for r in c.execute(...)` raises
+#   * there is no row_factory
+#   * failures raise ValueError, not sqlite3.IntegrityError, so the duplicate
+#     -account guards in create_user() would let a second signup through
+# This wrapper restores the sqlite3 behaviour the rest of this module assumes,
+# so every query below works unchanged against either backend.
+# --------------------------------------------------------------------------
+
+class _Row:
+    """Mimics sqlite3.Row: index or column-name access, and dict(row) works."""
+
+    __slots__ = ("_keys", "_vals")
+
+    def __init__(self, keys: tuple, vals: tuple):
+        self._keys, self._vals = keys, tuple(vals)
+
+    def keys(self):                      # dict(row) relies on keys() + __getitem__
+        return list(self._keys)
+
+    def __getitem__(self, key):
+        if isinstance(key, (int, slice)):
+            return self._vals[key]
+        try:
+            return self._vals[self._keys.index(key)]
+        except ValueError:
+            raise KeyError(key) from None
+
+    def __iter__(self):                  # sqlite3.Row iterates over values
+        return iter(self._vals)
+
+    def __len__(self):
+        return len(self._vals)
+
+    def __contains__(self, key):
+        return key in self._keys
+
+    def __repr__(self):
+        return f"_Row({dict(zip(self._keys, self._vals))!r})"
+
+
+def _translate(exc: Exception) -> Exception:
+    """Map a libsql error onto the sqlite3 exception the callers catch."""
+    msg = str(exc)
+    low = msg.lower()
+    if "unique constraint" in low or "constraint failed" in low:
+        return sqlite3.IntegrityError(msg)
+    return sqlite3.OperationalError(msg)
+
+
+class _Cursor:
+    def __init__(self, cur):
+        self._cur = cur
+
+    @property
+    def _colnames(self) -> tuple:
+        desc = self._cur.description
+        return tuple(d[0] for d in desc) if desc else ()
+
+    @property
+    def description(self):
+        return self._cur.description
+
+    @property
+    def lastrowid(self):
+        return self._cur.lastrowid
+
+    @property
+    def rowcount(self):
+        return self._cur.rowcount
+
+    def fetchone(self):
+        row = self._cur.fetchone()
+        return None if row is None else _Row(self._colnames, row)
+
+    def fetchall(self):
+        keys = self._colnames
+        return [_Row(keys, r) for r in self._cur.fetchall()]
+
+    def __iter__(self):
+        return iter(self.fetchall())
+
+
+class _TursoConn:
+    """Just enough of the sqlite3 Connection surface for this module."""
+
+    def __init__(self, raw):
+        self._raw = raw
+
+    def execute(self, sql, params=()):
+        try:
+            return _Cursor(self._raw.execute(sql, tuple(params)))
+        except Exception as e:
+            raise _translate(e) from e
+
+    def executescript(self, script):
+        try:
+            return _Cursor(self._raw.executescript(script))
+        except Exception as e:
+            raise _translate(e) from e
+
+    def commit(self):
+        try:
+            self._raw.commit()
+        except Exception:
+            pass          # remote connections auto-commit; nothing to flush
+
+    def close(self):
+        pass              # the pooled connection is reused, see _turso_conn()
+
+
+_turso_lock = threading.Lock()
+_turso_singleton = None
+
+
+def _turso_conn(url: str, token: str):
+    """One shared remote connection — a fresh TLS handshake per query would
+    make every page load crawl.
+
+    Deliberately no fallback to local SQLite: on Streamlit Cloud that file is
+    deleted on the next restart, so a silent fallback would look like it was
+    working while quietly throwing away every account and payment.
+    """
+    global _turso_singleton
+    if _turso_singleton is None:
+        try:
+            import libsql
+        except ImportError as e:      # pragma: no cover - deploy misconfiguration
+            raise RuntimeError(
+                "TURSO_DATABASE_URL is set but the 'libsql' package is missing. "
+                "Add `libsql>=0.1.11` to requirements.txt and redeploy."
+            ) from e
+        try:
+            _turso_singleton = _TursoConn(libsql.connect(url, auth_token=token))
+        except Exception as e:
+            raise RuntimeError(
+                f"Could not reach the Turso database at {url}: {e}. "
+                "Check TURSO_DATABASE_URL / TURSO_AUTH_TOKEN in the app secrets."
+            ) from e
+    return _turso_singleton
+
+
 @contextmanager
 def conn():
+    url, token = config.turso_creds()
+    if url:
+        # Serialised: one connection shared by every Streamlit session thread.
+        with _turso_lock:
+            c = _turso_conn(url, token)
+            yield c
+            c.commit()
+        return
     c = sqlite3.connect(DB_PATH, timeout=15)
     c.row_factory = sqlite3.Row
     try:
@@ -149,6 +305,10 @@ def init_db():
     try:
         _init_schema()
     except sqlite3.Error:
+        # Remote databases have no local file to quarantine, and silently
+        # recreating the schema there would hide a real outage.
+        if config.turso_creds()[0]:
+            raise
         # A locked/corrupt DB (e.g. left by a crashed deploy) — move it aside
         # together with its journal files and start fresh.
         import os as _os

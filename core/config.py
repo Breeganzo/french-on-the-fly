@@ -1,6 +1,7 @@
 """Central configuration for French on the Fly."""
 import os
 import tempfile
+from functools import lru_cache
 from pathlib import Path
 
 APP_NAME = "French on the Fly"
@@ -73,15 +74,43 @@ UPI_PAYEE_NAME = "Anthony Breeganzo T"
 UPI_NOTE = "French on the Fly lifetime"
 
 
-def get_admin_email() -> str:
-    """The account that sees the Admin panel (payments, unlock codes, users)."""
-    mail = os.environ.get("FOF_ADMIN")
-    if not mail:
+def secret(name: str, default: str = "") -> str:
+    """Read a setting from the environment first, then Streamlit secrets.
+
+    Env wins so a local `.env` can override whatever Cloud has configured.
+    Reading `st.secrets` throws when no secrets file exists, hence the guard.
+    """
+    val = os.environ.get(name)
+    if not val:
         try:
             import streamlit as st
-            mail = st.secrets.get("FOF_ADMIN")
+            val = st.secrets.get(name)
         except Exception:
             pass
+    return (val or default).strip()
+
+
+@lru_cache(maxsize=1)
+def turso_creds() -> tuple[str, str]:
+    """(database_url, auth_token) for Turso, or ("", "") to use local SQLite.
+
+    Streamlit Community Cloud has an ephemeral filesystem: the container is
+    rebuilt on every redeploy/sleep and any local SQLite file is destroyed with
+    it, taking every account, streak and payment along. Turso keeps the data
+    off-box so a restart is harmless.
+
+    Cached because this is consulted on every single query.
+    """
+    url = secret("TURSO_DATABASE_URL")
+    token = secret("TURSO_AUTH_TOKEN")
+    if url.startswith("https://"):          # accept either scheme from the CLI
+        url = "libsql://" + url[len("https://"):]
+    return (url, token) if url and token else ("", "")
+
+
+def get_admin_email() -> str:
+    """The account that sees the Admin panel (payments, unlock codes, users)."""
+    mail = secret("FOF_ADMIN")
     return (mail or "anthonybreeganzo02@gmail.com").strip().lower()
 
 
