@@ -42,6 +42,17 @@ _HEAD_JS = """
     return el;
   }
 
+  // Streamlit Cloud paints a "Manage app" button over the bottom-right corner.
+  // Clicking it only ever grants the owner anything, but it still invites
+  // learners to poke at the hosting console, so take the invitation away.
+  // This has to be a stylesheet rule rather than `node.style.display`: Cloud's
+  // React shell re-creates the button on reconnects and would undo an inline
+  // style. `data-testid` is used because the class name is a build-time hash.
+  var hide = doc.createElement('style');
+  hide.id = 'fof-hide-cloud-chrome';
+  hide.textContent = '[data-testid="manage-app-button"]{display:none !important}';
+  doc.head.appendChild(hide);
+
   // Streamlit Cloud ships its own manifest ("Streamlit", white, its logo). A
   // second <link rel=manifest> is ignored, so the existing one must go first
   // or the installed icon is Streamlit's instead of ours.

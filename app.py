@@ -13,7 +13,6 @@ st.set_page_config(
 
 db.hf_restore()   # restore DB from HF dataset backup if fresh container
 db.init_db()
-print(f"[fof] storage backend: {db.backend_label()}", flush=True)
 db.purge_expired_accounts()   # hard-delete accounts past the 7-day retention
 ui.inject_css()
 pwa.inject_head()   # manifest + icons, so phones can install this to the home screen

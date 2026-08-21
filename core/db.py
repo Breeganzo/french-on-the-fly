@@ -314,25 +314,46 @@ def _init_schema():
                   " ON users(email) WHERE email IS NOT NULL")
 
 
+_schema_ready = False
+_schema_lock = threading.Lock()
+
+
 def init_db():
-    try:
-        _init_schema()
-    except sqlite3.Error:
-        # Remote databases have no local file to quarantine, and silently
-        # recreating the schema there would hide a real outage.
-        if config.turso_creds()[0]:
-            raise
-        # A locked/corrupt DB (e.g. left by a crashed deploy) — move it aside
-        # together with its journal files and start fresh.
-        import os as _os
-        for suffix in ("", "-journal", "-wal", "-shm"):
-            p = DB_PATH.parent / (DB_PATH.name + suffix)
-            if p.exists():
-                try:
-                    _os.replace(p, p.with_name(p.name + ".broken"))
-                except OSError:
-                    p.unlink(missing_ok=True)
-        _init_schema()
+    """Create/migrate the schema once per process.
+
+    Streamlit re-runs the entrypoint on every interaction, so this is called
+    constantly. Against local SQLite replaying the schema was free; against
+    Turso it is ~15 network round trips, which showed up as a 2.5s delay on
+    every click. The schema cannot change under a running process, so doing it
+    once is safe — and the double-check keeps two session threads racing at
+    startup from both running the migration.
+    """
+    global _schema_ready
+    if _schema_ready:
+        return
+    with _schema_lock:
+        if _schema_ready:
+            return
+        try:
+            _init_schema()
+        except sqlite3.Error:
+            # Remote databases have no local file to quarantine, and silently
+            # recreating the schema there would hide a real outage.
+            if config.turso_creds()[0]:
+                raise
+            # A locked/corrupt DB (e.g. left by a crashed deploy) — move it aside
+            # together with its journal files and start fresh.
+            import os as _os
+            for suffix in ("", "-journal", "-wal", "-shm"):
+                p = DB_PATH.parent / (DB_PATH.name + suffix)
+                if p.exists():
+                    try:
+                        _os.replace(p, p.with_name(p.name + ".broken"))
+                    except OSError:
+                        p.unlink(missing_ok=True)
+            _init_schema()
+        _schema_ready = True
+        print(f"[fof] storage backend: {backend_label()}", flush=True)
 
 
 # ---------------- auth ----------------
