@@ -228,6 +228,19 @@ class _TursoConn:
         pass              # the pooled connection is reused, see _turso_conn()
 
 
+def backend_label() -> str:
+    """Which store is live — surfaced at startup and in the admin panel.
+
+    Worth being loud about: if Turso credentials silently fail to resolve the
+    app still works, but every account lives on a disk Streamlit Cloud deletes
+    on the next restart.
+    """
+    url = config.turso_creds()[0]
+    if url:
+        return f"Turso (durable) — {url.split('//')[-1]}"
+    return f"local SQLite (EPHEMERAL on Streamlit Cloud) — {DB_PATH}"
+
+
 _turso_lock = threading.Lock()
 _turso_singleton = None
 

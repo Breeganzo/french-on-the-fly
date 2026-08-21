@@ -105,6 +105,9 @@ def turso_creds() -> tuple[str, str]:
     token = secret("TURSO_AUTH_TOKEN")
     if url.startswith("https://"):          # accept either scheme from the CLI
         url = "libsql://" + url[len("https://"):]
+    if not (url and token):
+        print(f"[fof] Turso NOT configured — url={'found' if url else 'MISSING'}, "
+              f"token={'found' if token else 'MISSING'}", flush=True)
     return (url, token) if url and token else ("", "")
 
 
