@@ -2,7 +2,9 @@
 
 **Your daily French partner — from zero to real conversations.**
 
-A free, beautiful French-learning companion built for people who want to *speak* French like they speak English — not recite textbook lines. Voice in, voice out: talk to your AI partner, get your pronunciation coached word by word, and follow a 9-month curriculum that goes from "Bonjour" to running a work meeting in Paris.
+A French-learning companion built for people who want to *speak* French like they speak English — not recite textbook lines. Voice in, voice out: talk to your AI partner, get your pronunciation coached word by word, and follow a 9-month curriculum that goes from "Bonjour" to running a work meeting in Paris. Foundations and days 1-19 are free; a ₹199 pass unlocks the complete curriculum for 30 days.
+
+**Live app:** [french-on-the-fly.onrender.com](https://french-on-the-fly.onrender.com/)
 
 ## ✨ What's inside
 
