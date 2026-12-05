@@ -18,14 +18,15 @@ A free, beautiful French-learning companion built for people who want to *speak*
 | 🎟️ **Lifetime unlock** | Days 1-19 are free; one payment opens the full 9-month curriculum forever |
 | 🌙 **Dark mode** | Deep-navy night theme, toggle in Settings |
 
-## 🆓 100% free stack
+## 🧱 Stack
 
 - **UI**: Streamlit
-- **AI brain**: Groq free tier (Llama 3.3 70B) — conversation, corrections, coaching
+- **AI brain**: Groq-hosted open models — conversation, corrections, coaching
 - **Ears**: Groq Whisper (free) — transcribes your French
 - **Voices**: Microsoft Edge neural voices via edge-tts (free, no key) — 2 male + 2 female French voices
-- **Database**: SQLite (accounts, progress, flashcards)
-- **Hosting**: Hugging Face Spaces free tier — use it from your phone
+- **Database**: Turso/libSQL in production; SQLite for local development
+- **Email**: Brevo HTTPS API in production, with Gmail SMTP fallback
+- **Hosting**: Streamlit Community Cloud
 
 ## 🚀 Run locally
 
@@ -38,13 +39,11 @@ export GROQ_API_KEY=gsk_...   # free key from console.groq.com
 
 Voices and lessons work with **no key at all**; the Groq key (free) unlocks conversation, transcription and coaching.
 
-## ☁️ Deploy to Hugging Face Spaces (no GitHub)
+## ☁️ Deploy
 
-```bash
-.venv/bin/python scripts/deploy_hf.py --token hf_xxx --space yourname/french-on-the-fly
-```
-
-Then add `GROQ_API_KEY` as a secret in the Space settings. Full guide: [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md).
+Streamlit Community Cloud deploys the `main` branch automatically. The app must
+be marked **Public** in Streamlit settings, and production secrets belong in the
+Streamlit secrets panel, never in Git. Full guide: [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md).
 
 ## 📚 Docs
 
@@ -56,7 +55,7 @@ Then add `GROQ_API_KEY` as a secret in the Space settings. Full guide: [docs/DEP
 ## ⚖️ Honest limits
 
 - Pronunciation analysis is Whisper-based: superb directional coaching, not a phonetics lab.
-- The free Space sleeps after ~48h idle (first visit wakes it in ~1 min).
+- The free Streamlit app sleeps when idle; the first visit may need to wake it.
 - Groq's free tier has daily limits — plenty for a few daily learners; heavy users add their own free key in Settings.
 
 Bon courage — et surtout, parle tous les jours ! 🥐

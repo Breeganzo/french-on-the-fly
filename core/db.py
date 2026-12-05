@@ -241,6 +241,11 @@ def backend_label() -> str:
     return f"local SQLite (EPHEMERAL on Streamlit Cloud) — {DB_PATH}"
 
 
+def uses_turso() -> bool:
+    """Whether the durable production database is configured."""
+    return bool(config.turso_creds()[0])
+
+
 _turso_lock = threading.Lock()
 _turso_singleton = None
 

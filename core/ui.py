@@ -66,6 +66,8 @@ def help_dialog(user: dict):
                 st.success("Sent ! We'll get back to you by email. Merci !")
             else:
                 st.error("Email isn't reachable right now — please try again in a moment.")
+                if emailer.last_error():
+                    st.caption(f"Reason: {emailer.last_error()}")
 
 
 def profile_menu(user: dict, key: str = "profile_menu"):

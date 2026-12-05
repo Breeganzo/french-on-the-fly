@@ -1,13 +1,23 @@
-"""Outgoing email via Gmail SMTP (free) — used for login OTP codes.
+"""Outgoing transactional email used for login OTP codes and support.
 
-Configure with secrets/env:
+Hosted deployments should use Brevo's HTTPS API because cloud providers often
+block outbound SMTP ports. Gmail SMTP remains a local/fallback option.
+
+Configure one provider with secrets/env:
+    BREVO_API_KEY     = Brevo transactional-email API key
+    EMAIL_FROM        = verified sender address (falls back to SMTP_EMAIL)
+
+or:
   SMTP_EMAIL        = the Gmail address that sends the codes
   SMTP_APP_PASSWORD = a Google App Password (myaccount.google.com/apppasswords)
 If not configured, is_configured() is False and the app skips OTP gracefully.
 """
+import json
 import os
 import smtplib
 from email.mime.text import MIMEText
+from urllib.error import HTTPError, URLError
+from urllib.request import Request, urlopen
 
 # Sending used to fail silently, which made "the code never arrived" impossible to
 # diagnose. Keep the last failure so the UI can say what actually went wrong.
@@ -18,49 +28,118 @@ def last_error() -> str:
     return _LAST_ERROR
 
 
-def _cfg():
-    email, pw = os.environ.get("SMTP_EMAIL"), os.environ.get("SMTP_APP_PASSWORD")
-    if not (email and pw):
+def _secret(name: str) -> str:
+    value = os.environ.get(name)
+    if not value:
         try:
             import streamlit as st
-            email = email or st.secrets.get("SMTP_EMAIL")
-            pw = pw or st.secrets.get("SMTP_APP_PASSWORD")
+            value = st.secrets.get(name)
         except Exception:
             pass
-    return email, pw
+    return (value or "").strip()
+
+
+def _cfg():
+    return _secret("SMTP_EMAIL"), _secret("SMTP_APP_PASSWORD")
+
+
+def _api_cfg():
+    return _secret("BREVO_API_KEY"), (_secret("EMAIL_FROM") or _secret("SMTP_EMAIL"))
 
 
 def is_configured() -> bool:
     email, pw = _cfg()
-    return bool(email and pw)
+    api_key, sender = _api_cfg()
+    return bool((api_key and sender) or (email and pw))
+
+
+def provider_status() -> dict:
+    """Non-secret delivery configuration for the owner dashboard."""
+    api_key, sender = _api_cfg()
+    email, pw = _cfg()
+    if api_key and sender:
+        return {"ok": True, "provider": "Brevo HTTPS API", "detail": f"sender {sender}"}
+    if email and pw:
+        return {"ok": True, "provider": "Gmail SMTP fallback", "detail": f"sender {email}"}
+    missing = []
+    if not api_key:
+        missing.append("BREVO_API_KEY")
+    if not sender:
+        missing.append("EMAIL_FROM")
+    return {"ok": False, "provider": "none", "detail": f"missing {' and '.join(missing)}"}
+
+
+def _send_brevo(to: str, subject: str, body: str, api_key: str, sender: str) -> None:
+    payload = json.dumps({
+        "sender": {"name": "French on the Fly", "email": sender},
+        "to": [{"email": to}],
+        "subject": subject,
+        "textContent": body,
+    }).encode("utf-8")
+    request = Request(
+        "https://api.brevo.com/v3/smtp/email",
+        data=payload,
+        method="POST",
+        headers={"accept": "application/json", "api-key": api_key,
+                 "content-type": "application/json"},
+    )
+    with urlopen(request, timeout=8) as response:
+        if response.status not in (200, 201, 202):
+            raise RuntimeError(f"Brevo returned HTTP {response.status}")
+
+
+def _send_smtp(to: str, message: MIMEText, email: str, pw: str) -> None:
+    """Try Gmail SSL first, then STARTTLS for hosts that block port 465."""
+    try:
+        with smtplib.SMTP_SSL("smtp.gmail.com", 465, timeout=6) as server:
+            server.login(email, pw)
+            server.sendmail(email, [to], message.as_string())
+            return
+    except (OSError, smtplib.SMTPConnectError):
+        pass
+    with smtplib.SMTP("smtp.gmail.com", 587, timeout=6) as server:
+        server.ehlo()
+        server.starttls()
+        server.ehlo()
+        server.login(email, pw)
+        server.sendmail(email, [to], message.as_string())
 
 
 def send(to: str, subject: str, body: str) -> bool:
     global _LAST_ERROR
     email, pw = _cfg()
-    if not (email and pw):
-        _LAST_ERROR = "SMTP_EMAIL / SMTP_APP_PASSWORD are not set on this server."
+    api_key, sender = _api_cfg()
+    if not ((api_key and sender) or (email and pw)):
+        _LAST_ERROR = ("Email delivery is not configured. Set BREVO_API_KEY + EMAIL_FROM "
+                       "(recommended) or SMTP_EMAIL + SMTP_APP_PASSWORD.")
         return False
     if not to:
         _LAST_ERROR = "No recipient address."
         return False
     try:
+        if api_key and sender:
+            _send_brevo(to, subject, body, api_key, sender)
+            _LAST_ERROR = ""
+            return True
         msg = MIMEText(body)
         msg["Subject"] = subject
         msg["From"] = f"French on the Fly <{email}>"
         msg["To"] = to
-        with smtplib.SMTP_SSL("smtp.gmail.com", 465, timeout=20) as s:
-            s.login(email, pw)
-            s.sendmail(email, [to], msg.as_string())
+        _send_smtp(to, msg, email, pw)
         _LAST_ERROR = ""
         return True
+    except HTTPError as e:
+        detail = e.read().decode("utf-8", errors="replace")[:300]
+        _LAST_ERROR = f"Brevo rejected the request (HTTP {e.code}): {detail}"
+    except URLError as e:
+        _LAST_ERROR = f"Could not reach Brevo's HTTPS API: {e.reason}"
     except smtplib.SMTPAuthenticationError:
         _LAST_ERROR = ("Gmail rejected the login. The app password is wrong or was "
                        "revoked — generate a new one and update SMTP_APP_PASSWORD.")
     except smtplib.SMTPException as e:
         _LAST_ERROR = f"SMTP error: {type(e).__name__}: {e}"
     except OSError as e:
-        _LAST_ERROR = f"Could not reach smtp.gmail.com: {e}"
+        _LAST_ERROR = f"Could not reach Gmail SMTP on ports 465 or 587: {e}"
     return False
 
 
@@ -115,26 +194,14 @@ def send_owner_payment_alert(user: dict, txn_ref: str, amount: int) -> bool:
 def send_help_request(user: dict, subject: str, message: str) -> bool:
     """Support form from the profile menu. Reply-To is the learner so the owner can
     just hit reply."""
-    email, pw = _cfg()
     to = _owner()
-    if not (email and pw and to):
+    if not to:
         return False
-    try:
-        msg = MIMEText(
-            f"From : {user.get('display_name') or user.get('username')}\n"
-            f"User : {user.get('username')}\n"
-            f"Email: {user.get('email')}\n"
-            f"Day  : {user.get('curriculum_day')}   Premium: {bool(user.get('premium'))}\n\n"
-            f"{message}\n"
-        )
-        msg["Subject"] = f"🆘 Help request — {subject}"
-        msg["From"] = f"French on the Fly <{email}>"
-        msg["To"] = to
-        if user.get("email"):
-            msg["Reply-To"] = user["email"]
-        with smtplib.SMTP_SSL("smtp.gmail.com", 465, timeout=20) as s:
-            s.login(email, pw)
-            s.sendmail(email, [to], msg.as_string())
-        return True
-    except Exception:
-        return False
+    body = (
+        f"From : {user.get('display_name') or user.get('username')}\n"
+        f"User : {user.get('username')}\n"
+        f"Email: {user.get('email')}\n"
+        f"Day  : {user.get('curriculum_day')}   Premium: {bool(user.get('premium'))}\n\n"
+        f"{message}\n"
+    )
+    return send(to, f"Help request - {subject}", body)

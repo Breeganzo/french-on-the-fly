@@ -164,6 +164,14 @@ if is_admin:
                 else:
                     st.error(db.hf_status()["detail"])
 
+        mail = emailer.provider_status()
+        if mail["ok"]:
+            st.success(f"✉️ Email healthy — {mail['provider']} · {mail['detail']}")
+        else:
+            st.error(f"✉️ Email NOT configured — {mail['detail']}")
+        if emailer.last_error():
+            st.caption(f"Last delivery error: {emailer.last_error()}")
+
         st.markdown("#### 💰 Payments awaiting review")
         pend = db.pending_payments()
         if not pend:

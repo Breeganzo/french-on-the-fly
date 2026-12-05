@@ -11,7 +11,10 @@ st.set_page_config(
     initial_sidebar_state="expanded",
 )
 
-db.hf_restore()   # restore DB from HF dataset backup if fresh container
+# Turso is the durable production store. Restoring a legacy SQLite backup when
+# Turso is active only adds a blocking network call before the first render.
+if not db.uses_turso():
+    db.hf_restore()
 db.init_db()
 db.purge_expired_accounts()   # hard-delete accounts past the 7-day retention
 ui.inject_css()
