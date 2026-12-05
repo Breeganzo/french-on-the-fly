@@ -1,4 +1,4 @@
-"""Owner-only payment test page — exercise the ₹499 flow without reaching day 20."""
+"""Owner-only payment test page — exercise the access-pass flow."""
 import streamlit as st
 
 from core import db, ui
@@ -18,18 +18,20 @@ st.caption("The exact screen a learner sees at day "
 
 req = db.my_payment_request(user["id"])
 c1, c2, c3 = st.columns(3)
-ui.stat(c1, "Yes" if user.get("premium") else "No", "premium")
+active = db.has_active_access(user)
+ui.stat(c1, "Yes" if active else "No", "active access")
 ui.stat(c2, (req["status"] if req else "none"), "your request")
 ui.stat(c3, len(db.pending_payments()), "awaiting review")
 
-if user.get("premium"):
-    st.success("You currently have premium. Turn it off below to see the paywall again.")
-    if st.button("↩️ Remove premium from my account (test)"):
+if active:
+    expiry = db.access_expires_on(user)
+    st.success(f"Access is active{f' through {expiry}' if expiry else ' for life (legacy)' }.")
+    if st.button("↩️ Remove access from my account (test)"):
         db.set_premium_any(user["email"], False)
         st.session_state["user"] = db.get_user(user["id"])
         st.rerun()
 else:
-    if st.button("⭐ Give myself premium (test)"):
+    if st.button("⭐ Give myself legacy access (test)"):
         db.set_premium_any(user["email"], True)
         st.session_state["user"] = db.get_user(user["id"])
         st.rerun()

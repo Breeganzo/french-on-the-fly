@@ -1,0 +1,88 @@
+"""Absolute-beginner foundations that learners can revisit at any time."""
+
+TRACKS = [
+    {
+        "id": "alphabet",
+        "icon": "🔤",
+        "title": "Alphabet and spelling",
+        "goal": "Recognise French letter names and spell your name, email and address.",
+        "explain": "French uses the same alphabet as English, but letter names differ. Learn the sound of the letter before memorising words.",
+        "items": [
+            ("A, B, C, D", "ah, bay, say, day"),
+            ("E, G, J", "uh, zhay, zhee"),
+            ("H, Q, R", "ahsh, koo, air"),
+            ("W, Y, Z", "doo-bluh-vay, ee-grek, zed"),
+        ],
+        "practice": "Spell your first name, then say: Ça s'écrit…",
+    },
+    {
+        "id": "sounds",
+        "icon": "👂",
+        "title": "Sound map",
+        "goal": "Decode the highest-value French sound patterns before reading full sentences.",
+        "explain": "French spelling is systematic once common letter groups become one sound in your head.",
+        "items": [
+            ("ou", "oo — vous, rouge"),
+            ("u", "rounded ee — tu, rue"),
+            ("on / an / in", "nasal vowels — bon, sans, vin"),
+            ("oi / eau / eu", "wah / oh / rounded uh — moi, beau, deux"),
+        ],
+        "practice": "Listen, repeat slowly, then contrast: tu / tout and beau / bon.",
+    },
+    {
+        "id": "sentence",
+        "icon": "🧱",
+        "title": "Build a sentence",
+        "goal": "Use the basic French order: subject + conjugated verb + information.",
+        "explain": "Start with a person, choose the matching verb form, then add what, where or when.",
+        "items": [
+            ("Je parle français.", "I speak French."),
+            ("Tu habites à Paris.", "You live in Paris."),
+            ("Nous travaillons demain.", "We work tomorrow."),
+            ("Je ne comprends pas.", "I do not understand."),
+        ],
+        "practice": "Swap the subject in one sentence and change the verb ending with it.",
+    },
+    {
+        "id": "verbs",
+        "icon": "⚙️",
+        "title": "Conjugation engine",
+        "goal": "Understand why verbs change instead of memorising isolated forms.",
+        "explain": "The subject selects the verb ending. Learn four reusable anchors first: être, avoir, aller and a regular -er verb.",
+        "items": [
+            ("être", "je suis · tu es · il/elle est · nous sommes · vous êtes · ils sont"),
+            ("avoir", "j'ai · tu as · il/elle a · nous avons · vous avez · ils ont"),
+            ("aller", "je vais · tu vas · il/elle va · nous allons · vous allez · ils vont"),
+            ("parler", "je parle · tu parles · il parle · nous parlons · vous parlez · ils parlent"),
+        ],
+        "practice": "Say one true sentence with each anchor verb.",
+    },
+    {
+        "id": "connectors",
+        "icon": "🔗",
+        "title": "Connect your ideas",
+        "goal": "Move from single sentences to a simple conversation.",
+        "explain": "Connectors buy thinking time and show how one idea relates to the next.",
+        "items": [
+            ("et / mais / ou", "and / but / or"),
+            ("parce que / donc", "because / therefore"),
+            ("d'abord / ensuite / enfin", "first / next / finally"),
+            ("par exemple / en fait", "for example / actually"),
+        ],
+        "practice": "Join two facts about yourself with mais, then explain one with parce que.",
+    },
+    {
+        "id": "reactions",
+        "icon": "💬",
+        "title": "Reactions and interjections",
+        "goal": "Sound responsive even with a small vocabulary.",
+        "explain": "Real conversation needs reactions. These short chunks help you acknowledge, clarify and keep going.",
+        "items": [
+            ("ah bon ? / vraiment ?", "oh really? / really?"),
+            ("d'accord / bien sûr", "okay / of course"),
+            ("euh… / alors…", "um… / so…"),
+            ("mince ! / super ! / dommage !", "oh no! / great! / what a shame!"),
+        ],
+        "practice": "React to three imaginary pieces of news without translating word by word.",
+    },
+]

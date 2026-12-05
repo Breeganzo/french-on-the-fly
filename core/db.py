@@ -33,6 +33,8 @@ CREATE TABLE IF NOT EXISTS users (
     speech_rate TEXT DEFAULT '+0%',
     level TEXT DEFAULT 'A0',
     curriculum_day INTEGER DEFAULT 1,
+    premium INTEGER DEFAULT 0,
+    premium_until TEXT,
     created_at TEXT NOT NULL
 );
 CREATE TABLE IF NOT EXISTS auth_tokens (
@@ -55,7 +57,8 @@ CREATE TABLE IF NOT EXISTS unlock_codes (
     created_at TEXT NOT NULL,
     used_by INTEGER,
     used_at TEXT,
-    issued_to INTEGER              -- bound to one account: sharing the code is useless
+    issued_to INTEGER,             -- bound to one account: sharing the code is useless
+    access_days INTEGER DEFAULT 30
 );
 CREATE TABLE IF NOT EXISTS payment_requests (
     id INTEGER PRIMARY KEY AUTOINCREMENT,
@@ -80,6 +83,12 @@ CREATE TABLE IF NOT EXISTS lesson_progress (
     lesson_id TEXT NOT NULL,
     completed_at TEXT NOT NULL,
     PRIMARY KEY (user_id, lesson_id)
+);
+CREATE TABLE IF NOT EXISTS foundation_progress (
+    user_id INTEGER NOT NULL,
+    track_id TEXT NOT NULL,
+    completed_at TEXT NOT NULL,
+    PRIMARY KEY (user_id, track_id)
 );
 CREATE TABLE IF NOT EXISTS srs_cards (
     id INTEGER PRIMARY KEY AUTOINCREMENT,
@@ -311,9 +320,13 @@ def _init_schema():
             c.execute("ALTER TABLE users ADD COLUMN theme TEXT DEFAULT 'light'")
         if "premium" not in cols:
             c.execute("ALTER TABLE users ADD COLUMN premium INTEGER DEFAULT 0")
+        if "premium_until" not in cols:
+            c.execute("ALTER TABLE users ADD COLUMN premium_until TEXT")
         ucols = {r["name"] for r in c.execute("PRAGMA table_info(unlock_codes)")}
         if ucols and "issued_to" not in ucols:
             c.execute("ALTER TABLE unlock_codes ADD COLUMN issued_to INTEGER")
+        if ucols and "access_days" not in ucols:
+            c.execute("ALTER TABLE unlock_codes ADD COLUMN access_days INTEGER DEFAULT 30")
         # index must come AFTER the migration so the column always exists
         c.execute("CREATE UNIQUE INDEX IF NOT EXISTS idx_users_email"
                   " ON users(email) WHERE email IS NOT NULL")
@@ -875,8 +888,8 @@ def lesson_day_of(lesson_id: str) -> int:
 
 def day_access(user: dict, day: int, completed: set[str]) -> tuple[str, str]:
     """Access status for a curriculum day: ('ok'|'locked'|'paywall', reason)."""
-    if day >= PREMIUM_FROM_DAY and not user.get("premium"):
-        return "paywall", f"Days {PREMIUM_FROM_DAY}+ are premium content."
+    if day >= PREMIUM_FROM_DAY and not has_active_access(user):
+        return "paywall", f"Days {PREMIUM_FROM_DAY}+ require an active access pass."
     if day <= FREE_ROAM_DAYS or day <= int(user.get("curriculum_day", 1)):
         return "ok", ""
     done_days = {lesson_day_of(lid) for lid in completed}
@@ -896,20 +909,76 @@ def get_kv(key: str) -> bytes | None:
     return row["v"] if row else None
 
 
-def generate_unlock_code(user_id: int | None = None) -> str:
+def has_active_access(user: dict | None) -> bool:
+    """Existing premium users without an expiry keep lifetime access."""
+    if not user or not user.get("premium"):
+        return False
+    until = user.get("premium_until")
+    if not until:
+        return True
+    try:
+        return date.fromisoformat(str(until)[:10]) >= date.today()
+    except ValueError:
+        return False
+
+
+def access_expires_on(user: dict | None) -> str | None:
+    return user.get("premium_until") if user and has_active_access(user) else None
+
+
+def grant_access(user_id: int, days: int) -> str:
+    """Grant or extend a fixed-duration pass and return its expiry date."""
+    with conn() as c:
+        row = c.execute("SELECT premium, premium_until FROM users WHERE id=?", (user_id,)).fetchone()
+        if not row:
+            raise ValueError("User not found")
+        today = date.today()
+        current = None
+        if row["premium_until"]:
+            try:
+                current = date.fromisoformat(str(row["premium_until"])[:10])
+            except ValueError:
+                pass
+        start = current if current and current >= today else today
+        expiry = start + timedelta(days=days)
+        c.execute("UPDATE users SET premium=1, premium_until=? WHERE id=?",
+                  (expiry.isoformat(), user_id))
+    return expiry.isoformat()
+
+
+def completed_foundations(user_id: int) -> set[str]:
+    with conn() as c:
+        rows = c.execute(
+            "SELECT track_id FROM foundation_progress WHERE user_id=?", (user_id,)
+        ).fetchall()
+    return {row["track_id"] for row in rows}
+
+
+def complete_foundation(user_id: int, track_id: str) -> None:
+    with conn() as c:
+        c.execute(
+            "INSERT OR IGNORE INTO foundation_progress (user_id, track_id, completed_at)"
+            " VALUES (?,?,?)",
+            (user_id, track_id, datetime.utcnow().isoformat()),
+        )
+
+
+def generate_unlock_code(user_id: int | None = None, access_days: int | None = None) -> str:
     """Create a one-time unlock code. If user_id is given the code is *bound* to
     that account, so forwarding it to a friend does nothing."""
     raw = secrets.token_hex(6).upper()
     code = f"FOF-{raw[:4]}-{raw[4:8]}"
     with conn() as c:
-        c.execute("INSERT INTO unlock_codes (code_hash, created_at, issued_to) VALUES (?,?,?)",
+        c.execute("INSERT INTO unlock_codes (code_hash, created_at, issued_to, access_days) VALUES (?,?,?,?)",
                   (hashlib.sha256(code.encode()).hexdigest(),
-                   datetime.utcnow().isoformat(), user_id))
+               datetime.utcnow().isoformat(), user_id,
+               access_days or config.ACCESS_DAYS))
     return code
 
 
 def redeem_unlock_code(user_id: int, code: str) -> tuple[bool, str]:
     h = hashlib.sha256(code.strip().upper().encode()).hexdigest()
+    access_days = config.ACCESS_DAYS
     with conn() as c:
         row = c.execute("SELECT * FROM unlock_codes WHERE code_hash=?", (h,)).fetchone()
         if not row:
@@ -921,8 +990,9 @@ def redeem_unlock_code(user_id: int, code: str) -> tuple[bool, str]:
                            "email that paid — log in with that account, or buy your own.")
         c.execute("UPDATE unlock_codes SET used_by=?, used_at=? WHERE code_hash=?",
                   (user_id, datetime.utcnow().isoformat(), h))
-        c.execute("UPDATE users SET premium=1 WHERE id=?", (user_id,))
-    return True, "Premium unlocked — the full 9-month journey is yours ! 🎉"
+        access_days = int(row["access_days"] or config.ACCESS_DAYS)
+    expiry = grant_access(user_id, access_days)
+    return True, f"Access active through {expiry}. Keep the momentum going ! 🎉"
 
 
 # ---------------- payment requests (learner claims → owner approves) ----------------
@@ -985,12 +1055,11 @@ def approve_payment(request_id: int) -> tuple[bool, str, str | None]:
         if row["status"] != "pending":
             return False, f"Already {row['status']}.", None
         uid = row["user_id"]
-    code = generate_unlock_code(uid)
+    code = generate_unlock_code(uid, config.ACCESS_DAYS)
     with conn() as c:
         c.execute("UPDATE payment_requests SET status='approved', decided_at=? WHERE id=?",
                   (datetime.utcnow().isoformat(), request_id))
-        c.execute("UPDATE users SET premium=1 WHERE id=?", (uid,))
-    return True, "Approved — premium granted.", code
+    return True, f"Approved — {config.ACCESS_DAYS}-day code created.", code
 
 
 def reject_payment(request_id: int, note: str = "") -> bool:
@@ -1003,7 +1072,7 @@ def reject_payment(request_id: int, note: str = "") -> bool:
 
 def set_premium(username: str, flag: bool) -> bool:
     with conn() as c:
-        cur = c.execute("UPDATE users SET premium=? WHERE username=?",
+        cur = c.execute("UPDATE users SET premium=?, premium_until=NULL WHERE username=?",
                         (1 if flag else 0, username.strip()))
         return cur.rowcount > 0
 
@@ -1014,14 +1083,19 @@ def set_premium_any(identifier: str, flag: bool) -> bool:
     if not row:
         return False
     with conn() as c:
-        c.execute("UPDATE users SET premium=? WHERE id=?", (1 if flag else 0, row["id"]))
+        c.execute("UPDATE users SET premium=?, premium_until=NULL WHERE id=?",
+                  (1 if flag else 0, row["id"]))
     return True
 
 
 def admin_stats() -> dict:
     with conn() as c:
         total = c.execute("SELECT COUNT(*) n FROM users WHERE deleted_at IS NULL").fetchone()["n"]
-        prem = c.execute("SELECT COUNT(*) n FROM users WHERE premium=1").fetchone()["n"]
+        prem = c.execute(
+            "SELECT COUNT(*) n FROM users WHERE premium=1"
+            " AND (premium_until IS NULL OR premium_until>=?)",
+            (date.today().isoformat(),),
+        ).fetchone()["n"]
         codes_unused = c.execute(
             "SELECT COUNT(*) n FROM unlock_codes WHERE used_by IS NULL").fetchone()["n"]
         codes_used = c.execute(

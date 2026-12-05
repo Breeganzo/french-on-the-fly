@@ -154,14 +154,15 @@ def send_otp(to: str, code: str) -> bool:
 
 
 def send_unlock_code(to: str, code: str, name: str = "") -> bool:
+    from core.config import ACCESS_DAYS
     hello = f"Bonjour {name} !" if name else "Bonjour !"
     return send(
         to,
-        "Your French on the Fly unlock code 🎉",
+        f"Your French on the Fly {ACCESS_DAYS}-day access code 🎉",
         f"{hello}\n\nPayment confirmed — merci beaucoup !\n\n"
         f"Your personal unlock code is: {code}\n\n"
-        "Open the app, go to Learn, and enter it on the premium screen. That opens every "
-        "day of the 9-month curriculum, for life.\n\n"
+        "Open the app, go to Learn, and enter it on the access screen. That activates every "
+        f"day of the curriculum for {ACCESS_DAYS} days.\n\n"
         "This code is tied to your account, so it only works when you're logged in with "
         "this email address.\n\n"
         "Bon courage — on se parle bientôt !\nFrench on the Fly",

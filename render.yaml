@@ -1,0 +1,26 @@
+services:
+  - type: web
+    name: french-on-the-fly
+    runtime: docker
+    plan: free
+    autoDeployTrigger: commit
+    healthCheckPath: /_stcore/health
+    envVars:
+      - key: FOF_APP_URL
+        value: https://french-on-the-fly.onrender.com/
+      - key: FOF_ADMIN
+        sync: false
+      - key: UPI_VPA
+        sync: false
+      - key: UPI_PAYEE_NAME
+        value: French on the Fly
+      - key: GROQ_API_KEY
+        sync: false
+      - key: TURSO_DATABASE_URL
+        sync: false
+      - key: TURSO_AUTH_TOKEN
+        sync: false
+      - key: BREVO_API_KEY
+        sync: false
+      - key: EMAIL_FROM
+        sync: false

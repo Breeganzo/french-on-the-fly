@@ -2,6 +2,7 @@
 import streamlit as st
 
 from core import db, ui
+from core.config import APP_URL
 from core.content import curriculum_index, lesson_by_day, all_lessons, month as month_data
 
 user = st.session_state["user"]
@@ -26,7 +27,7 @@ def day_status(d: int) -> str:
     promise access the lesson page then refuses."""
     if d in done_days:
         return "✅"
-    if d >= db.PREMIUM_FROM_DAY and not user.get("premium"):
+    if d >= db.PREMIUM_FROM_DAY and not db.has_active_access(user):
         return "⭐"
     if d <= db.FREE_ROAM_DAYS or d <= int(user["curriculum_day"]) or (d - 1) in done_days:
         return "🔓"
@@ -214,7 +215,7 @@ if lesson.get("checkpoint"):
 
 # ---- share this lesson (clean link — no personal token) ----
 with st.expander("📤 Share this lesson"):
-    share_url = f"https://french-on-the-fly.streamlit.app/learn?day={int(day)}"
+    share_url = f"{APP_URL.rstrip('/')}/learn?day={int(day)}"
     st.code(share_url, language=None)
     st.caption("Anyone opening this link will be asked to log in (or sign up free), "
                "then lands directly on this lesson. Copy the box above — don't share "

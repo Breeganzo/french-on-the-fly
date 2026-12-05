@@ -241,6 +241,7 @@ if st.session_state.get("new_recovery_code"):
 pages = {
     "Daily practice": [
         st.Page("views/dashboard.py", title="Dashboard", icon="🏠", default=True),
+        st.Page("views/foundations.py", title="Foundation Lab", icon="🌱"),
         st.Page("views/learn.py", title="Today's lesson", icon="📖"),
         st.Page("views/talk.py", title="Talk to your partner", icon="💬"),
         st.Page("views/pronounce.py", title="Pronunciation studio", icon="🎙️"),

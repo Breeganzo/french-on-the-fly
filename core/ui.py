@@ -5,8 +5,8 @@ from html import escape
 
 import streamlit as st
 
-from core.config import (ROOT, APP_NAME, VOICES, PRICE_NOW, PRICE_ORIGINAL, UPI_VPA,
-                         is_admin)
+from core.config import (ROOT, APP_NAME, VOICES, ACCESS_DAYS, PRICE_NOW,
+                         PRICE_ORIGINAL, UPI_VPA, is_admin)
 from core import db, emailer, tts
 
 
@@ -91,8 +91,9 @@ def profile_menu(user: dict, key: str = "profile_menu"):
             st.caption(f"✉️ {email}")
         if is_admin(user):
             st.caption("👑 Owner account — admin tools visible")
-        if user.get("premium"):
-            st.caption("⭐ Premium — full curriculum unlocked")
+        if db.has_active_access(user):
+            expiry = db.access_expires_on(user)
+            st.caption(f"⭐ Access active{f' through {expiry}' if expiry else ' · lifetime'}")
         st.divider()
         st.page_link("views/dashboard.py", label="Dashboard", icon="🏠")
         st.page_link("views/progress.py", label="My progress", icon="📊")
@@ -159,21 +160,21 @@ def logout():
 
 
 def paywall(user: dict, last_day: int, test_mode: bool = False):
-    """The ₹499 upgrade screen. Shared by the lesson gate and the owner's
+    """The access-pass screen. Shared by the lesson gate and the owner's
     payment-test page so both always show the identical flow."""
-    st.markdown("### 🌟 You've reached the premium journey")
+    st.markdown("### 🌟 Continue your French journey")
     st.markdown(
         f'<div style="font-size:1.5rem;margin:-6px 0 10px 0">'
         f'<span style="text-decoration:line-through;color:#9ca3af">₹{PRICE_ORIGINAL}</span> '
         f'&nbsp;<b style="color:#15803d">₹{PRICE_NOW}</b> '
-        f'<span style="font-size:0.95rem;color:#6b7280">· one time · lifetime access</span></div>',
+        f'<span style="font-size:0.95rem;color:#6b7280">· {ACCESS_DAYS}-day access pass</span></div>',
         unsafe_allow_html=True,
     )
     card(
         f"Days {db.PREMIUM_FROM_DAY} → {last_day} : the full path to fluency",
         "Months of structured lessons, workplace French, street French deep-dives, regional "
-        "accents and the final 'project in France' simulation — everything stays unlocked "
-        "forever. No subscription, no renewals.",
+        "accents and the final 'project in France' simulation. Renew manually only when you "
+        "want another 30 days — there is no automatic charge.",
         accent="gold",
     )
 
@@ -195,19 +196,21 @@ def paywall(user: dict, last_day: int, test_mode: bool = False):
 
     colq, colc = st.columns([1, 1.3])
     with colq:
-        qr = payment_qr(PRICE_NOW)
+        qr = payment_qr(PRICE_NOW) if UPI_VPA else None
         if qr:
             st.image(qr, caption=f"Scan & pay ₹{PRICE_NOW} — any UPI app", width=240)
-        st.caption(f"UPI ID: `{UPI_VPA}`")
+            st.caption(f"UPI ID: `{UPI_VPA}`")
+        else:
+            st.error("Payment is temporarily unavailable. Please contact support.")
     with colc:
         st.markdown(
             f"**How it works**\n"
             f"1. Scan the QR (the ₹{PRICE_NOW} amount is already filled in)\n"
             "2. Copy the **transaction / UTR ID** from your UPI app\n"
-            "3. Paste it below — we verify and email your personal unlock code\n"
-            "4. Enter the code here and everything opens instantly"
+            "3. Paste it below — we verify and email your personal access code\n"
+            f"4. Enter the code to activate {ACCESS_DAYS} days"
         )
-        if not pending:
+        if not pending and UPI_VPA:
             with st.form(f"pay_claim{sfx}"):
                 txn = st.text_input("UPI transaction / UTR ID",
                                     placeholder="e.g. 412345678901")
@@ -224,7 +227,7 @@ def paywall(user: dict, last_day: int, test_mode: bool = False):
         st.divider()
         code_in = st.text_input("Already have an unlock code?",
                                 placeholder="FOF-XXXX-XXXX", key=f"unlock_in{sfx}")
-        if st.button("🔓 Unlock premium", type="primary", key=f"unlock_btn{sfx}") and code_in:
+        if st.button("🔓 Activate access", type="primary", key=f"unlock_btn{sfx}") and code_in:
             ok, msg = db.redeem_unlock_code(user["id"], code_in)
             if ok:
                 st.session_state["user"] = db.get_user(user["id"])

@@ -68,6 +68,9 @@ with left:
 
 with right:
     st.subheader("🚀 Jump in")
+    if int(user["curriculum_day"]) <= 2:
+        if st.button("🌱 Start with the foundations", use_container_width=True):
+            st.switch_page("views/foundations.py")
     if st.button("📖 Today's lesson", use_container_width=True, type="primary"):
         st.switch_page("views/learn.py")
     if st.button(f"🃏 Review {counts['due']} cards", use_container_width=True):

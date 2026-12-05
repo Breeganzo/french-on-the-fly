@@ -63,17 +63,6 @@ DAILY_BLOCKS = [
 ]
 
 
-# ---- pricing (one-time lifetime unlock) ----
-PRICE_ORIGINAL = 1999      # struck-through "real" price, INR
-PRICE_NOW = 499            # launch offer, INR
-CURRENCY = "INR"
-
-# ---- payment destination (UPI) ----
-UPI_VPA = "9108615757@ptaxis"
-UPI_PAYEE_NAME = "Anthony Breeganzo T"
-UPI_NOTE = "French on the Fly lifetime"
-
-
 def secret(name: str, default: str = "") -> str:
     """Read a setting from the environment first, then Streamlit secrets.
 
@@ -88,6 +77,19 @@ def secret(name: str, default: str = "") -> str:
         except Exception:
             pass
     return (val or default).strip()
+
+
+# ---- access plan ----
+ACCESS_DAYS = 30
+PRICE_ORIGINAL = 299
+PRICE_NOW = 199
+CURRENCY = "INR"
+
+# Payment identity is deployment configuration. A manual UPI address must be
+# visible to a payer at checkout, but it does not belong in public source.
+UPI_VPA = secret("UPI_VPA")
+UPI_PAYEE_NAME = secret("UPI_PAYEE_NAME", "French on the Fly")
+UPI_NOTE = f"French on the Fly {ACCESS_DAYS}-day pass"
 
 
 @lru_cache(maxsize=1)
@@ -113,17 +115,18 @@ def turso_creds() -> tuple[str, str]:
 
 def get_admin_email() -> str:
     """The account that sees the Admin panel (payments, unlock codes, users)."""
-    mail = secret("FOF_ADMIN")
-    return (mail or "anthonybreeganzo02@gmail.com").strip().lower()
+    return secret("FOF_ADMIN").lower()
 
 
 def is_admin(user: dict | None) -> bool:
-    return bool(user and (user.get("email") or "").strip().lower() == get_admin_email())
+    admin_email = get_admin_email()
+    user_email = (user.get("email") or "").strip().lower() if user else ""
+    return bool(admin_email and user_email and user_email == admin_email)
 
 
 # ---- app distribution ----
 # Public URL learners share and install from.
-APP_URL = "https://french-on-the-fly.streamlit.app/"
+APP_URL = secret("FOF_APP_URL", "https://french-on-the-fly.onrender.com/")
 
 
 def apk_url() -> str:

@@ -1,6 +1,7 @@
-# Deployment — Streamlit Community Cloud
+# Deployment — Render
 
-The production app runs on Streamlit Community Cloud from the GitHub `main` branch.
+The production app runs as a public Docker web service on Render from the GitHub
+`main` branch. `render.yaml` is the deployment source of truth.
 
 ## One-time setup (both accounts are free)
 
@@ -14,11 +15,11 @@ The production app runs on Streamlit Community Cloud from the GitHub `main` bran
 
 ## Deploy
 
-Connect `Breeganzo/french-on-the-fly`, branch `main`, entry point `app.py` at
-https://share.streamlit.io. In the app settings, set visibility to **Public**;
-otherwise visitors are redirected to Streamlit's sign-in page before this app loads.
+Open https://dashboard.render.com/select-repo?type=blueprint and select
+`Breeganzo/french-on-the-fly`. Render reads `render.yaml`, creates a free public
+Docker service, and redeploys after each push to `main`.
 
-Add these under App settings → Secrets:
+Enter these values when Render requests the non-synced environment variables:
 
 | Secret | Value | Required |
 |---|---|---|
@@ -29,13 +30,16 @@ Add these under App settings → Secrets:
 | `EMAIL_FROM` | sender verified in Brevo | pairs with BREVO_API_KEY |
 | `SMTP_EMAIL` | Gmail sender | optional local/fallback delivery |
 | `SMTP_APP_PASSWORD` | Gmail App Password | pairs with SMTP_EMAIL |
-| `FOF_ADMIN` | owner email | owner dashboard access |
+| `FOF_ADMIN` | private owner email | owner dashboard and support destination |
+| `UPI_VPA` | payment VPA | shown only at checkout because learners must know where to pay |
+| `UPI_PAYEE_NAME` | payment display name | use `French on the Fly` rather than a personal name |
+| `FOF_APP_URL` | public Render URL | PWA/share links; supplied by render.yaml |
 
 HTTPS delivery is recommended because hosted platforms can block SMTP ports. Without an email
 provider, password login and password-based account creation remain available.
 
 The app redeploys automatically after each push to `main` and lives at
-`https://french-on-the-fly.streamlit.app/`.
+`https://french-on-the-fly.onrender.com/` when the service name is available.
 
 **📱 Phone tip:** open that URL in your phone browser and "Add to Home Screen" — it behaves like an app, mic included.
 
@@ -47,7 +51,7 @@ Push the verified change to `main`; Streamlit rebuilds automatically.
 
 - **Groq**: generous daily request limits per model — comfortably enough for 1–3 people doing 3–4 h/day. If you share the app widely, tell heavy users to paste their own free key in ⚙️ Settings (it overrides the shared key for their session).
 - **edge-tts**: no key, no practical limit for personal use; audio is disk-cached anyway.
-- **Streamlit Community Cloud**: free apps sleep when idle; the first visit wakes the app.
+- **Render free web service**: sleeps when idle; the first visit may need to wake it.
 
 ## Running locally instead
 

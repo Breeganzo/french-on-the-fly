@@ -15,7 +15,8 @@ A free, beautiful French-learning companion built for people who want to *speak*
 | 🗣️ **Street French** | The French they *actually* speak: "chais pas", "du coup", verlan, slang, regional accents — so real France doesn't sound like static |
 | 📊 **Progress** | Streaks, study-time charts, pronunciation trend, weekly report card with a personalized focus plan, export/import |
 | 🏆 **Achievements** | 15 badges — streaks, vocabulary milestones, pronunciation mastery, curriculum progress |
-| 🎟️ **Lifetime unlock** | Days 1-19 are free; one payment opens the full 9-month curriculum forever |
+| 🌱 **Foundation Lab** | Alphabet, sound map, sentence building, conjugation, connectors and natural reactions before day 1 |
+| 🎟️ **30-day pass** | Days 1-19 and Foundation Lab are free; ₹199 activates the complete curriculum for 30 days with no automatic charge |
 | 🌙 **Dark mode** | Deep-navy night theme, toggle in Settings |
 
 ## 🧱 Stack
@@ -26,7 +27,7 @@ A free, beautiful French-learning companion built for people who want to *speak*
 - **Voices**: Microsoft Edge neural voices via edge-tts (free, no key) — 2 male + 2 female French voices
 - **Database**: Turso/libSQL in production; SQLite for local development
 - **Email**: Brevo HTTPS API in production, with Gmail SMTP fallback
-- **Hosting**: Streamlit Community Cloud
+- **Hosting**: Render Docker web service
 
 ## 🚀 Run locally
 
@@ -41,9 +42,9 @@ Voices and lessons work with **no key at all**; the Groq key (free) unlocks conv
 
 ## ☁️ Deploy
 
-Streamlit Community Cloud deploys the `main` branch automatically. The app must
-be marked **Public** in Streamlit settings, and production secrets belong in the
-Streamlit secrets panel, never in Git. Full guide: [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md).
+Render deploys the `main` branch automatically from `render.yaml`. Production
+secrets belong in Render environment variables, never in Git. Full guide:
+[docs/DEPLOYMENT.md](docs/DEPLOYMENT.md).
 
 ## 📚 Docs
 
@@ -55,7 +56,8 @@ Streamlit secrets panel, never in Git. Full guide: [docs/DEPLOYMENT.md](docs/DEP
 ## ⚖️ Honest limits
 
 - Pronunciation analysis is Whisper-based: superb directional coaching, not a phonetics lab.
-- The free Streamlit app sleeps when idle; the first visit may need to wake it.
+- The free Render service sleeps when idle; the first visit may need to wake it.
 - Groq's free tier has daily limits — plenty for a few daily learners; heavy users add their own free key in Settings.
+- The launch payment flow uses manual UPI verification. Automated recurring billing is a later product phase.
 
 Bon courage — et surtout, parle tous les jours ! 🥐
