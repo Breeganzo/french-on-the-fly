@@ -116,11 +116,26 @@ def send(to: str, subject: str, body: str) -> bool:
     if not to:
         _LAST_ERROR = "No recipient address."
         return False
-    try:
-        if api_key and sender:
+    api_error = ""
+    if api_key and sender:
+        try:
             _send_brevo(to, subject, body, api_key, sender)
             _LAST_ERROR = ""
             return True
+        except HTTPError as exc:
+            detail = exc.read().decode("utf-8", errors="replace")[:300]
+            api_error = f"Brevo rejected the request (HTTP {exc.code}): {detail}"
+        except URLError as exc:
+            api_error = f"Could not reach Brevo's HTTPS API: {exc.reason}"
+        except OSError as exc:
+            api_error = f"Could not reach Brevo's HTTPS API: {exc}"
+        except RuntimeError as exc:
+            api_error = str(exc)
+        if not (email and pw):
+            _LAST_ERROR = api_error
+            return False
+
+    try:
         msg = MIMEText(body)
         msg["Subject"] = subject
         msg["From"] = f"French on the Fly <{email}>"
@@ -128,18 +143,14 @@ def send(to: str, subject: str, body: str) -> bool:
         _send_smtp(to, msg, email, pw)
         _LAST_ERROR = ""
         return True
-    except HTTPError as e:
-        detail = e.read().decode("utf-8", errors="replace")[:300]
-        _LAST_ERROR = f"Brevo rejected the request (HTTP {e.code}): {detail}"
-    except URLError as e:
-        _LAST_ERROR = f"Could not reach Brevo's HTTPS API: {e.reason}"
     except smtplib.SMTPAuthenticationError:
-        _LAST_ERROR = ("Gmail rejected the login. The app password is wrong or was "
-                       "revoked — generate a new one and update SMTP_APP_PASSWORD.")
-    except smtplib.SMTPException as e:
-        _LAST_ERROR = f"SMTP error: {type(e).__name__}: {e}"
-    except OSError as e:
-        _LAST_ERROR = f"Could not reach Gmail SMTP on ports 465 or 587: {e}"
+        smtp_error = ("Gmail rejected the login. The app password is wrong or was "
+                      "revoked — generate a new one and update SMTP_APP_PASSWORD.")
+    except smtplib.SMTPException as exc:
+        smtp_error = f"SMTP error: {type(exc).__name__}: {exc}"
+    except OSError as exc:
+        smtp_error = f"Could not reach Gmail SMTP on ports 465 or 587: {exc}"
+    _LAST_ERROR = f"{api_error}; SMTP fallback failed: {smtp_error}" if api_error else smtp_error
     return False
 
 

@@ -48,6 +48,22 @@ class EmailerTests(unittest.TestCase):
             self.assertFalse(emailer.send("learner@example.com", "Code", "123456"))
             self.assertIn("network down", emailer.last_error())
 
+    def test_brevo_failure_falls_back_to_smtp(self):
+        with patch.dict(
+            os.environ,
+            {
+                "BREVO_API_KEY": "key",
+                "EMAIL_FROM": "sender@example.com",
+                "SMTP_EMAIL": "sender@gmail.com",
+                "SMTP_APP_PASSWORD": "app-password",
+            },
+            clear=True,
+        ), patch.object(emailer, "_send_brevo", side_effect=OSError("api down")), patch.object(
+            emailer, "_send_smtp"
+        ) as send_smtp:
+            self.assertTrue(emailer.send("learner@example.com", "Code", "123456"))
+            send_smtp.assert_called_once()
+
 
 if __name__ == "__main__":
     unittest.main()

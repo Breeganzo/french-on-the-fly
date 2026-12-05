@@ -1,8 +1,10 @@
 """Regression tests for fixed-duration access and Foundation Lab content."""
 import os
+import json
 import tempfile
 import unittest
 from datetime import date, timedelta
+from pathlib import Path
 
 import libsql
 
@@ -10,6 +12,7 @@ from core import db
 from core.config import ACCESS_DAYS
 from core import config
 from core.foundations import TRACKS
+from core.content import all_lessons
 
 
 class AccessModelTests(unittest.TestCase):
@@ -98,6 +101,21 @@ class FoundationContentTests(unittest.TestCase):
 			self.assertFalse(config.is_admin({"email": None}))
 		finally:
 			config.get_admin_email = original
+
+	def test_curriculum_has_216_unique_sequenced_lessons(self):
+		lessons = all_lessons()
+		days = [lesson["day"] for lesson in lessons]
+		ids = [lesson["id"] for lesson in lessons]
+		self.assertEqual(len(lessons), 216)
+		self.assertEqual(days, list(range(1, 217)))
+		self.assertEqual(len(ids), len(set(ids)))
+
+	def test_scenarios_span_absolute_beginner_to_b2(self):
+		root = Path(__file__).resolve().parents[1]
+		scenarios = json.loads((root / "content" / "scenarios.json").read_text())
+		levels = {scenario["level"] for scenario in scenarios}
+		self.assertGreaterEqual(len(scenarios), 15)
+		self.assertTrue({"A0", "A1", "A2", "B1", "B2"}.issubset(levels))
 
 
 if __name__ == "__main__":
